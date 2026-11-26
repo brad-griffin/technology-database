@@ -22,7 +22,15 @@ capture-unit_physical-solvent,"CO2 capture, concentrated streams"
 chiller_hvac,HVAC cooling
 combustion-turbine_drive,combustion-turbine
 combustion-turbine_drive_efficiency-moderate,combustion-turbine
+compressor_air-system,compressor
+compressor_air-system-low,compressor
+compressor_air-system_efficiency-moderate,compressor
+compressor_air-system_efficiency-strong,compressor
 cooling-tower_free-evaporative,HVAC cooling
+fan_system,fan
+fan_system-low,fan
+fan_system_efficiency-moderate,fan
+fan_system_efficiency-strong,fan
 grinding-mill_ball,Cement grinding
 grinding-mill_slag,Ground granulated slag
 grinding-mill_vertical-roller,Cement grinding
@@ -53,9 +61,12 @@ lighting_led,Lighting
 lighting_led-controls,Lighting
 lighting_led-high-bay,Lighting
 motor_induction-standard,motor
-motor_induction-standard_efficiency-moderate,motor
 motor_premium-efficiency,motor
 motor_variable-speed,motor
+pump_system,pump
+pump_system-low,pump
+pump_system_efficiency-moderate,pump
+pump_system_efficiency-strong,pump
 reciprocating-engine_drive,reciprocating-engine
 resistance-heater_hvac,HVAC heating
 steam-turbine_drive,steam-turbine

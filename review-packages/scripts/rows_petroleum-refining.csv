@@ -2,7 +2,6 @@ archetype,band
 adsorber_pressure-swing,"CO2 capture, concentrated streams"
 autothermal-reformer_hydrogen,On-site hydrogen production
 autothermal-reformer_hydrogen_ccs-concentrated,On-site hydrogen production
-boiler_electric,"Heat, high temperature (> 400 degC)"
 boiler_electric,"Heat, low temperature (< 150 degC)"
 boiler_electric,"Heat, medium temperature (150-400 degC)"
 boiler_fuel-fired,"Heat, high temperature (> 400 degC)"
@@ -31,6 +30,10 @@ combustion-turbine_chp_ccs-diffuse,"Heat, low temperature (< 150 degC)"
 combustion-turbine_chp_ccs-diffuse,"Heat, medium temperature (150-400 degC)"
 combustion-turbine_drive,combustion-turbine
 combustion-turbine_drive_efficiency-moderate,combustion-turbine
+compressor_air-system,compressor
+compressor_air-system-low,compressor
+compressor_air-system_efficiency-moderate,compressor
+compressor_air-system_efficiency-strong,compressor
 cooling-tower_free-evaporative,HVAC cooling
 direct-heater_electric,"Heat, high temperature (> 400 degC)"
 direct-heater_electric,"Heat, medium temperature (150-400 degC)"
@@ -43,12 +46,16 @@ direct-heater_solid-fuel_efficiency-strong,"Heat, medium temperature (150-400 de
 distillation-column_atmospheric-vacuum,Crude distillation
 distillation-column_atmospheric-vacuum_efficiency-strong,Crude distillation
 electrolyzer_low-temperature,On-site hydrogen production
+fan_system,fan
+fan_system-low,fan
+fan_system_efficiency-moderate,fan
+fan_system_efficiency-strong,fan
 fuel-cell_chp,"Heat, low temperature (< 150 degC)"
 fuel-cell_chp,"Heat, medium temperature (150-400 degC)"
 gas-treatment-unit_sulphur-recovery,"Conversion, upgrading and treating: sulphur recovered (t)"
 gasifier_biomass-chp,"Heat, low temperature (< 150 degC)"
 gasifier_biomass-chp,"Heat, medium temperature (150-400 degC)"
-gasifier_coal-fischer-tropsch,Synthetic fuels
+gasifier_coal-fischer-tropsch,Synthetic fuels: liquid fuels (m3)
 gasifier_coal-petroleum-coke,On-site hydrogen production
 geothermal-well_direct-use,"Heat, low temperature (< 150 degC)"
 geothermal-well_direct-use,"Heat, medium temperature (150-400 degC)"
@@ -72,16 +79,21 @@ lighting_led,Lighting
 lighting_led-controls,Lighting
 lighting_led-high-bay,Lighting
 motor_induction-standard,motor
-motor_induction-standard_efficiency-moderate,motor
 motor_premium-efficiency,motor
 motor_variable-speed,motor
+pump_system,pump
+pump_system-low,pump
+pump_system_efficiency-moderate,pump
+pump_system_efficiency-strong,pump
 reactor_alkylation,"Conversion, upgrading and treating: refined petroleum products (m3)"
 reactor_catalytic-reforming,"Conversion, upgrading and treating: refined petroleum products (m3)"
+reactor_co2-to-gasoline,Synthetic fuels: gasoline (m3)
+reactor_co2-to-higher-alcohols,Synthetic fuels: higher alcohols (GJ)
 reactor_delayed-coking,"Conversion, upgrading and treating: refined petroleum products (m3)"
 reactor_fluid-catalytic-cracking,"Conversion, upgrading and treating: refined petroleum products (m3)"
 reactor_fluid-catalytic-cracking_ccs-diffuse,"Conversion, upgrading and treating: refined petroleum products (m3)"
 reactor_fluid-catalytic-cracking_ccs-oxy-fuel,"Conversion, upgrading and treating: refined petroleum products (m3)"
-reactor_gas-to-liquids,Synthetic fuels
+reactor_gas-to-liquids,Synthetic fuels: liquid fuels (m3)
 reactor_hydroprocessing,"Conversion, upgrading and treating: refined petroleum products (m3)"
 reactor_isomerization,"Conversion, upgrading and treating: refined petroleum products (m3)"
 reactor_small-nuclear,"Heat, high temperature (> 400 degC)"
@@ -92,7 +104,6 @@ reciprocating-engine_chp,"Heat, medium temperature (150-400 degC)"
 reciprocating-engine_drive,reciprocating-engine
 resistance-heater_hvac,HVAC heating
 solar-collector,"Heat, low temperature (< 150 degC)"
-solar-collector,"Heat, medium temperature (150-400 degC)"
 solar-concentrator_line-focus,"Heat, high temperature (> 400 degC)"
 solar-concentrator_line-focus,"Heat, low temperature (< 150 degC)"
 solar-concentrator_line-focus,"Heat, medium temperature (150-400 degC)"

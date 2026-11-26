@@ -1,6 +1,5 @@
 archetype,band
 adsorber_pressure-swing,"CO2 capture, concentrated streams"
-boiler_electric,"Heat, high temperature (> 400 degC)"
 boiler_electric,"Heat, low temperature (< 150 degC)"
 boiler_electric,"Heat, medium temperature (150-400 degC)"
 boiler_fuel-fired,"Heat, high temperature (> 400 degC)"
@@ -67,7 +66,6 @@ reciprocating-engine_gasoline-propane,reciprocating-engine
 separator_produced-water-recycling,Produced water handling
 separator_warm-lime-softening,Produced water handling
 solar-collector,"Heat, low temperature (< 150 degC)"
-solar-collector,"Heat, medium temperature (150-400 degC)"
 solar-concentrator_line-focus,"Heat, high temperature (> 400 degC)"
 solar-concentrator_line-focus,"Heat, low temperature (< 150 degC)"
 solar-concentrator_line-focus,"Heat, medium temperature (150-400 degC)"

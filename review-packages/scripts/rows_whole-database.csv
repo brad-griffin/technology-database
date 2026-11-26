@@ -34,7 +34,6 @@ blast-furnace_ccs-diffuse,Ironmaking: iron (t)
 blast-furnace_efficiency-moderate,Ironmaking: iron (t)
 blast-furnace_efficiency-strong,Ironmaking: iron (t)
 blast-furnace_top-gas-recycling,Ironmaking: iron (t)
-boiler_electric,"Heat, high temperature (> 400 degC)"
 boiler_electric,"Heat, low temperature (< 150 degC)"
 boiler_electric,"Heat, medium temperature (150-400 degC)"
 boiler_fuel-fired,"Heat, high temperature (> 400 degC)"
@@ -49,6 +48,7 @@ boiler_oxy-fuel,"Heat, medium temperature (150-400 degC)"
 boiler_recovery,Black liquor evaporation and recovery
 boiler_recovery-high-solids,Black liquor evaporation and recovery
 boiler_recovery_ccs-diffuse,Black liquor evaporation and recovery
+boiler_recovery_lignin-extraction,Black liquor evaporation and recovery
 boiler_solid-fuel,"Heat, high temperature (> 400 degC)"
 boiler_solid-fuel,"Heat, low temperature (< 150 degC)"
 boiler_solid-fuel,"Heat, medium temperature (150-400 degC)"
@@ -97,6 +97,10 @@ combustion-turbine_drive_efficiency-moderate,"Compressor drive, gas turbine"
 combustion-turbine_drive_efficiency-moderate,combustion-turbine
 combustion-turbine_oxy-fuel,On-site power-only generation
 combustion-turbine_simple-cycle,On-site power-only generation
+compressor_air-system,compressor
+compressor_air-system-low,compressor
+compressor_air-system_efficiency-moderate,compressor
+compressor_air-system_efficiency-strong,compressor
 compressor_blowdown-recovery,Venting: methane (t)
 compressor_co2-dehydration,CO2 transport and storage
 compressor_electric,"Compressor drive, gas turbine"
@@ -202,6 +206,10 @@ evaporator_multiple-effect,Black liquor evaporation and recovery
 fan_activated-sludge,Effluent treatment
 fan_activated-sludge_efficiency-moderate,Effluent treatment
 fan_mine-ventilation,Mine ventilation and air heating
+fan_system,fan
+fan_system-low,fan
+fan_system_efficiency-moderate,fan
+fan_system_efficiency-strong,fan
 fermenter_grain-dry-mill,Ethanol production
 fermenter_grain-dry-mill_ccs-concentrated,Ethanol production
 fermenter_grain-dry-mill_efficiency-moderate,Ethanol production
@@ -249,15 +257,15 @@ gasifier_biomass-ammonia,Ammonia
 gasifier_biomass-chp,"Heat, low temperature (< 150 degC)"
 gasifier_biomass-chp,"Heat, medium temperature (150-400 degC)"
 gasifier_biomass-ethylene,(no connection)
-gasifier_biomass-fischer-tropsch,Renewable diesel and SAF
-gasifier_biomass-fischer-tropsch_ccs-concentrated,Renewable diesel and SAF
+gasifier_biomass-fischer-tropsch,Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)
+gasifier_biomass-fischer-tropsch_ccs-concentrated,Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)
 gasifier_biomass-methanation,Renewable natural gas
 gasifier_biomass-methanol,Methanol
 gasifier_biomass-waste,Centralized hydrogen production
 gasifier_black-liquor,Black liquor evaporation and recovery
 gasifier_black-liquor-fuels,(no connection)
 gasifier_coal-ammonia,Ammonia
-gasifier_coal-fischer-tropsch,Synthetic fuels
+gasifier_coal-fischer-tropsch,Synthetic fuels: liquid fuels (m3)
 gasifier_coal-methanation,(no connection)
 gasifier_coal-methanol,Methanol
 gasifier_coal-methanol_ccs-concentrated,Methanol
@@ -382,7 +390,6 @@ mobile-equipment_hydrogen-fuel-cell,On-site mobile equipment
 mobile-equipment_spark-ignition,On-site mobile equipment
 motor_induction-standard,Field engines
 motor_induction-standard,motor
-motor_induction-standard_efficiency-moderate,motor
 motor_premium-efficiency,motor
 motor_variable-speed,motor
 no-abatement_coal-mine-methane,Coal-mine methane
@@ -399,7 +406,6 @@ paper-machine_efficiency-moderate,"Stock preparation, forming and pressing"
 paper-machine_efficiency-strong,"Stock preparation, forming and pressing"
 paper-machine_waterless,"Stock preparation, forming and pressing"
 paper-machine_with-dryer-section,(no connection)
-paste-plant_soderberg,(no connection)
 pellet-plant_induration,Iron ore pelletizing
 pellet-plant_induration_efficiency-moderate,Iron ore pelletizing
 pellet-plant_plasma-electric,Iron ore pelletizing
@@ -415,7 +421,6 @@ pneumatic-device_gas-driven,Venting: gas handled (1000-m3)
 pneumatic-device_low-bleed,Venting: gas handled (1000-m3)
 pneumatic-device_non-emitting,Venting: gas handled (1000-m3)
 preheater_ladle,Steelmaking
-press_all-electric,(no connection)
 press_high-pressure-processing,"Cooking, pasteurizing and sterilizing"
 press_hot-platen,Forming and pressing: process heat (GJ)
 process-improvement_automatic-shutoff,Fugitive emissions
@@ -438,11 +443,14 @@ pulper_thermomechanical,Mechanical pulping
 pump_artificial-lift,Conventional oil and gas production
 pump_electric-station,Crude pipeline pumping
 pump_electric-station_efficiency-moderate,Crude pipeline pumping
-pump_mine-dewatering,pump
 pump_plunger-lift,Venting: methane (t)
+pump_system,pump
+pump_system-low,pump
+pump_system_efficiency-moderate,pump
+pump_system_efficiency-strong,pump
 radio-frequency-heater_food,"Cooking, pasteurizing and sterilizing"
 reactor_adipic-acid,Nitric and adipic acid: adipic acid (t)
-reactor_alcohol-to-jet,Renewable diesel and SAF
+reactor_alcohol-to-jet,Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)
 reactor_alkylation,"Conversion, upgrading and treating: refined petroleum products (m3)"
 reactor_ammonium-nitrate,Other fertilizers
 reactor_anthraquinone-autoxidation,Hydrogen peroxide
@@ -453,12 +461,12 @@ reactor_catalytic-reforming_electric-heating,(no connection)
 reactor_chemical-depolymerization,(no connection)
 reactor_co2-to-dme,(no connection)
 reactor_co2-to-ethanol,Ethanol production
-reactor_co2-to-fischer-tropsch,Renewable diesel and SAF
-reactor_co2-to-gasoline,(no connection)
-reactor_co2-to-higher-alcohols,(no connection)
+reactor_co2-to-fischer-tropsch,Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)
+reactor_co2-to-gasoline,Synthetic fuels: gasoline (m3)
+reactor_co2-to-higher-alcohols,Synthetic fuels: higher alcohols (GJ)
 reactor_co2-to-methanol,Methanol
-reactor_co2-to-ome1,(no connection)
-reactor_co2-to-ome3-5,(no connection)
+reactor_co2-to-ome1,Renewable diesel and SAF: methylal (GJ)
+reactor_co2-to-ome3-5,Renewable diesel and SAF: oxymethylene dimethyl ethers (GJ)
 reactor_delayed-coking,Bitumen upgrading
 reactor_delayed-coking,"Conversion, upgrading and treating: refined petroleum products (m3)"
 reactor_ebullated-bed-hydrocracking,Bitumen upgrading
@@ -470,17 +478,16 @@ reactor_fluid-catalytic-cracking,"Conversion, upgrading and treating: refined pe
 reactor_fluid-catalytic-cracking_ccs-diffuse,"Conversion, upgrading and treating: refined petroleum products (m3)"
 reactor_fluid-catalytic-cracking_ccs-oxy-fuel,"Conversion, upgrading and treating: refined petroleum products (m3)"
 reactor_fluid-coking,Bitumen upgrading
-reactor_gas-to-liquids,Synthetic fuels
+reactor_gas-to-liquids,Synthetic fuels: liquid fuels (m3)
 reactor_haber-bosch-electrolytic,Ammonia
 reactor_haber-bosch-loop,(no connection)
 reactor_hydroprocessing,Bitumen upgrading
 reactor_hydroprocessing,"Conversion, upgrading and treating: refined petroleum products (m3)"
 reactor_hydroprocessing_electric-heating,(no connection)
 reactor_hydroprocessing_hydrogen-fuel,(no connection)
-reactor_hydrothermal-liquefaction,Renewable diesel and SAF
-reactor_hydrotreating-lipids,Renewable diesel and SAF
+reactor_hydrothermal-liquefaction,Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)
+reactor_hydrotreating-lipids,Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)
 reactor_integrated-upgrader,(no connection)
-reactor_integrated-upgrader_ccs-concentrated,(no connection)
 reactor_isomerization,"Conversion, upgrading and treating: refined petroleum products (m3)"
 reactor_methane-pyrolysis,Centralized hydrogen production
 reactor_methanol-loop,(no connection)
@@ -537,7 +544,6 @@ separator_dry-stack-tailings,Water and tailings management
 separator_gravity-magnetic,Mineral separation and processing: concentrate (t)
 separator_lignin-extraction,(no connection)
 separator_membrane-bioreactor,Effluent treatment
-separator_mine-water-treatment,(no connection)
 separator_naphthenic-froth-treatment,Oil sands mining and extraction: bitumen (m3)
 separator_non-aqueous,Oil sands mining and extraction: bitumen (m3)
 separator_ore-sorting,Crushing and grinding
@@ -566,7 +572,6 @@ smelting-vessel_smelting-reduction,Ironmaking: iron (t)
 smelting-vessel_smelting-reduction_ccs-concentrated,Ironmaking: iron (t)
 smelting-vessel_top-submerged-lance,"Fuel-fired roasting, smelting and refining: metal (t)"
 solar-collector,"Heat, low temperature (< 150 degC)"
-solar-collector,"Heat, medium temperature (150-400 degC)"
 solar-concentrator_line-focus,"Heat, high temperature (> 400 degC)"
 solar-concentrator_line-focus,"Heat, low temperature (< 150 degC)"
 solar-concentrator_line-focus,"Heat, medium temperature (150-400 degC)"

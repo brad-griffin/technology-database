@@ -1,6 +1,5 @@
 archetype,band
 adsorber_pressure-swing,"CO2 capture, concentrated streams"
-boiler_electric,"Heat, high temperature (> 400 degC)"
 boiler_electric,"Heat, low temperature (< 150 degC)"
 boiler_electric,"Heat, medium temperature (150-400 degC)"
 boiler_fuel-fired,"Heat, high temperature (> 400 degC)"
@@ -33,6 +32,10 @@ combustion-turbine_chp_ccs-diffuse,"Heat, low temperature (< 150 degC)"
 combustion-turbine_chp_ccs-diffuse,"Heat, medium temperature (150-400 degC)"
 combustion-turbine_drive,combustion-turbine
 combustion-turbine_drive_efficiency-moderate,combustion-turbine
+compressor_air-system,compressor
+compressor_air-system-low,compressor
+compressor_air-system_efficiency-moderate,compressor
+compressor_air-system_efficiency-strong,compressor
 cooling-tower_free-evaporative,HVAC cooling
 digester_bayer,Alumina digestion
 digester_bayer_electric-heating,Alumina digestion
@@ -40,6 +43,10 @@ electrolysis-cell_inert-anode,Aluminum smelting
 electrolysis-cell_prebaked-anode,Aluminum smelting
 electrolysis-cell_prebaked-anode_ccs-diffuse,Aluminum smelting
 electrolysis-cell_soderberg,Aluminum smelting
+fan_system,fan
+fan_system-low,fan
+fan_system_efficiency-moderate,fan
+fan_system_efficiency-strong,fan
 fuel-cell_chp,"Heat, low temperature (< 150 degC)"
 fuel-cell_chp,"Heat, medium temperature (150-400 degC)"
 furnace_anode-baking,Anode production
@@ -76,9 +83,12 @@ melting-furnace_reverberatory-rotary,"Melting, casting, rolling and extrusion: m
 melting-furnace_reverberatory-rotary_efficiency-strong,"Melting, casting, rolling and extrusion: metal (t)"
 melting-furnace_twin-chamber,"Melting, casting, rolling and extrusion: metal (t)"
 motor_induction-standard,motor
-motor_induction-standard_efficiency-moderate,motor
 motor_premium-efficiency,motor
 motor_variable-speed,motor
+pump_system,pump
+pump_system-low,pump
+pump_system_efficiency-moderate,pump
+pump_system_efficiency-strong,pump
 reactor_small-nuclear,"Heat, low temperature (< 150 degC)"
 reactor_small-nuclear,"Heat, medium temperature (150-400 degC)"
 reciprocating-engine_chp,"Heat, low temperature (< 150 degC)"
@@ -86,7 +96,6 @@ reciprocating-engine_chp,"Heat, medium temperature (150-400 degC)"
 reciprocating-engine_drive,reciprocating-engine
 resistance-heater_hvac,HVAC heating
 solar-collector,"Heat, low temperature (< 150 degC)"
-solar-collector,"Heat, medium temperature (150-400 degC)"
 solar-concentrator_line-focus,"Heat, high temperature (> 400 degC)"
 solar-concentrator_line-focus,"Heat, low temperature (< 150 degC)"
 solar-concentrator_line-focus,"Heat, medium temperature (150-400 degC)"

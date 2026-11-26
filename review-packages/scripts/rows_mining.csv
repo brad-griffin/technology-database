@@ -1,5 +1,4 @@
 archetype,band
-boiler_electric,"Heat, high temperature (> 400 degC)"
 boiler_electric,"Heat, low temperature (< 150 degC)"
 boiler_electric,"Heat, medium temperature (150-400 degC)"
 boiler_fuel-fired,"Heat, high temperature (> 400 degC)"
@@ -26,12 +25,20 @@ combustion-turbine_drive,combustion-turbine
 combustion-turbine_drive_efficiency-moderate,combustion-turbine
 combustion-turbine_oxy-fuel,On-site power-only generation
 combustion-turbine_simple-cycle,On-site power-only generation
+compressor_air-system,compressor
+compressor_air-system-low,compressor
+compressor_air-system_efficiency-moderate,compressor
+compressor_air-system_efficiency-strong,compressor
 conveyor_in-pit-crushing,Extraction and haulage: ore (t)
 cooling-tower_free-evaporative,HVAC cooling
 dryer_electric,Concentrate and product drying
 dryer_rotary-direct-fired,Concentrate and product drying
 evaporator_crystallizer,Mineral separation and processing: potash (K2O basis) (t)
 fan_mine-ventilation,Mine ventilation and air heating
+fan_system,fan
+fan_system-low,fan
+fan_system_efficiency-moderate,fan
+fan_system_efficiency-strong,fan
 flotation-cell_froth,Mineral separation and processing: concentrate (t)
 flotation-cell_potash,Mineral separation and processing: potash (K2O basis) (t)
 fuel-cell_chp,"Heat, low temperature (< 150 degC)"
@@ -77,7 +84,6 @@ mine_open-pit-coal-excavation,Extraction and haulage: coal (t)
 mine_underground-coal,Extraction and haulage: coal (t)
 mine_underground-coal-cutting,Extraction and haulage: coal (t)
 motor_induction-standard,motor
-motor_induction-standard_efficiency-moderate,motor
 motor_premium-efficiency,motor
 motor_variable-speed,motor
 no-abatement_coal-mine-methane,Coal-mine methane
@@ -86,7 +92,10 @@ pellet-plant_induration_efficiency-moderate,Iron ore pelletizing
 pellet-plant_plasma-electric,Iron ore pelletizing
 photovoltaic-array_battery-storage,On-site power-only generation
 process-improvement_coal-mine-methane-drainage,Coal-mine methane
-pump_mine-dewatering,pump
+pump_system,pump
+pump_system-low,pump
+pump_system_efficiency-moderate,pump
+pump_system_efficiency-strong,pump
 reactor_small-nuclear,"Heat, low temperature (< 150 degC)"
 reactor_small-nuclear,"Heat, medium temperature (150-400 degC)"
 reactor_small-nuclear-power,On-site power-only generation
@@ -99,7 +108,6 @@ separator_gravity-magnetic,Mineral separation and processing: concentrate (t)
 separator_ore-sorting,Crushing and grinding
 separator_thickening-filtration,Water and tailings management
 solar-collector,"Heat, low temperature (< 150 degC)"
-solar-collector,"Heat, medium temperature (150-400 degC)"
 solar-concentrator_line-focus,"Heat, high temperature (> 400 degC)"
 solar-concentrator_line-focus,"Heat, low temperature (< 150 degC)"
 solar-concentrator_line-focus,"Heat, medium temperature (150-400 degC)"

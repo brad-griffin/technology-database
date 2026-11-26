@@ -1,7 +1,6 @@
 archetype,band
 anaerobic-digester_chp,"Heat, low temperature (< 150 degC)"
 anaerobic-digester_effluent,Effluent treatment
-boiler_electric,"Heat, high temperature (> 400 degC)"
 boiler_electric,"Heat, low temperature (< 150 degC)"
 boiler_electric,"Heat, medium temperature (150-400 degC)"
 boiler_fuel-fired,"Heat, high temperature (> 400 degC)"
@@ -16,6 +15,7 @@ boiler_oxy-fuel,"Heat, medium temperature (150-400 degC)"
 boiler_recovery,Black liquor evaporation and recovery
 boiler_recovery-high-solids,Black liquor evaporation and recovery
 boiler_recovery_ccs-diffuse,Black liquor evaporation and recovery
+boiler_recovery_lignin-extraction,Black liquor evaporation and recovery
 boiler_solid-fuel,"Heat, high temperature (> 400 degC)"
 boiler_solid-fuel,"Heat, low temperature (< 150 degC)"
 boiler_solid-fuel,"Heat, medium temperature (150-400 degC)"
@@ -30,6 +30,10 @@ combustion-turbine_chp_ccs-diffuse,"Heat, low temperature (< 150 degC)"
 combustion-turbine_chp_ccs-diffuse,"Heat, medium temperature (150-400 degC)"
 combustion-turbine_drive,combustion-turbine
 combustion-turbine_drive_efficiency-moderate,combustion-turbine
+compressor_air-system,compressor
+compressor_air-system-low,compressor
+compressor_air-system_efficiency-moderate,compressor
+compressor_air-system_efficiency-strong,compressor
 cooling-tower_free-evaporative,HVAC cooling
 debarker_drum,Wood preparation
 digester_batch-kraft,Chemical pulping and bleaching
@@ -48,6 +52,10 @@ dryer_through-air,Paper and pulp drying
 evaporator_multiple-effect,Black liquor evaporation and recovery
 fan_activated-sludge,Effluent treatment
 fan_activated-sludge_efficiency-moderate,Effluent treatment
+fan_system,fan
+fan_system-low,fan
+fan_system_efficiency-moderate,fan
+fan_system_efficiency-strong,fan
 fuel-cell_chp,"Heat, low temperature (< 150 degC)"
 fuel-cell_chp,"Heat, medium temperature (150-400 degC)"
 gasifier_biomass-chp,"Heat, low temperature (< 150 degC)"
@@ -79,7 +87,6 @@ lighting_led,Lighting
 lighting_led-controls,Lighting
 lighting_led-high-bay,Lighting
 motor_induction-standard,motor
-motor_induction-standard_efficiency-moderate,motor
 motor_premium-efficiency,motor
 motor_variable-speed,motor
 paper-machine,"Stock preparation, forming and pressing"
@@ -91,6 +98,10 @@ pulper_groundwood,Mechanical pulping
 pulper_recycled-fibre,Recycled-fibre pulping
 pulper_refiner-low-energy,Mechanical pulping
 pulper_thermomechanical,Mechanical pulping
+pump_system,pump
+pump_system-low,pump
+pump_system_efficiency-moderate,pump
+pump_system_efficiency-strong,pump
 reactor_ecf-bleaching,Chemical pulping and bleaching
 reactor_oxygen-delignification,Chemical pulping and bleaching
 reactor_small-nuclear,"Heat, low temperature (< 150 degC)"
@@ -102,7 +113,6 @@ resistance-heater_hvac,HVAC heating
 separator_clarifier,Effluent treatment
 separator_membrane-bioreactor,Effluent treatment
 solar-collector,"Heat, low temperature (< 150 degC)"
-solar-collector,"Heat, medium temperature (150-400 degC)"
 solar-concentrator_line-focus,"Heat, high temperature (> 400 degC)"
 solar-concentrator_line-focus,"Heat, low temperature (< 150 degC)"
 solar-concentrator_line-focus,"Heat, medium temperature (150-400 degC)"

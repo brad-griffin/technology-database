@@ -1,6 +1,6 @@
 {
  "breweries": {
-  "rows": 79,
+  "rows": 77,
   "archetypes": 54,
   "own": 13,
   "cross": 41,
@@ -202,16 +202,16 @@
   "n_examples": 141,
   "cross_families": {
    "heat-supply": 24,
-   "machine-drive": 3,
    "space-conditioning": 7,
-   "lighting": 7
+   "lighting": 7,
+   "machine-drive": 3
   }
  },
  "steel": {
-  "rows": 132,
-  "archetypes": 106,
+  "rows": 141,
+  "archetypes": 117,
   "own": 53,
-  "cross": 53,
+  "cross": 64,
   "table": [
    {
     "band": "Cokemaking",
@@ -691,7 +691,7 @@
     "n": "9",
     "trl": "9",
     "unit": "t",
-    "guesses": 1
+    "guesses": 0
    },
    {
     "band": "Annealing and coating",
@@ -820,17 +820,17 @@
   "n_examples": 881,
   "cross_families": {
    "heat-supply": 23,
-   "co2-capture": 8,
-   "machine-drive": 8,
    "space-conditioning": 7,
-   "lighting": 7
+   "machine-drive": 19,
+   "lighting": 7,
+   "co2-capture": 8
   }
  },
  "pulp-and-paper": {
-  "rows": 115,
-  "archetypes": 90,
-  "own": 40,
-  "cross": 50,
+  "rows": 125,
+  "archetypes": 102,
+  "own": 41,
+  "cross": 61,
   "table": [
    {
     "band": "Wood preparation",
@@ -1004,13 +1004,23 @@
    },
    {
     "band": "Black liquor evaporation and recovery",
+    "archetype": "boiler_recovery_lignin-extraction",
+    "label": "Recovery boiler with lignin extraction",
+    "core": 0,
+    "n": "0",
+    "trl": "9",
+    "unit": "t",
+    "guesses": 2
+   },
+   {
+    "band": "Black liquor evaporation and recovery",
     "archetype": "gasifier_black-liquor",
     "label": "Black liquor gasification",
     "core": 5,
     "n": "20",
     "trl": "6-7",
     "unit": "t",
-    "guesses": 1
+    "guesses": 0
    },
    {
     "band": "Black liquor evaporation and recovery",
@@ -1299,17 +1309,17 @@
   "n_examples": 455,
   "cross_families": {
    "heat-supply": 24,
-   "co2-capture": 4,
-   "machine-drive": 8,
    "space-conditioning": 7,
-   "lighting": 7
+   "machine-drive": 19,
+   "lighting": 7,
+   "co2-capture": 4
   }
  },
  "cement-and-lime": {
-  "rows": 60,
-  "archetypes": 59,
+  "rows": 71,
+  "archetypes": 70,
   "own": 29,
-  "cross": 30,
+  "cross": 41,
   "table": [
    {
     "band": "Clinker production",
@@ -1596,7 +1606,7 @@
     "archetype": "grinding-mill_slag",
     "label": "Slag drying and grinding mill",
     "core": 0,
-    "n": "0",
+    "n": "3",
     "trl": "9",
     "unit": "t",
     "guesses": 8
@@ -1632,6 +1642,12 @@
     "citation": "Institute for Industrial Productivity. 2013. Industrial Efficiency Technology Database (IETD), recovered from Wayback Machine captures (15 Nov 2019). Institute for Industrial Productivity."
    },
    {
+    "short": "Gielen 1997 (ceramics)",
+    "id": "gielen_1997_001",
+    "n": 23,
+    "citation": "Gielen, D.J. 1997. Technology Characterisation for Ceramic and Inorganic Materials: Input data for Western European MARKAL. Report ECN-C--97-064, Netherlands Energy Research Foundation ECN, Petten, September 1997."
+   },
+   {
     "short": "S\u00e1nchez Berriel et al. 2016",
     "id": "sanchez-berriel_2016_001",
     "n": 21,
@@ -1642,12 +1658,6 @@
     "id": "favier_2018_001",
     "n": 20,
     "citation": "Aurelie Favier, Catherine De Wolf, Karen Scrivener, Guillaume Habert. 2018. A sustainable future for the European cement and concrete industry: Technology assessment for full decarbonisation of the industry by 2050. ETH Zurich and EPFL (for the European Climate Foundation); publisher not printed in the text layer."
-   },
-   {
-    "short": "Gielen 1997 (ceramics)",
-    "id": "gielen_1997_001",
-    "n": 20,
-    "citation": "Gielen, D.J. 1997. Technology Characterisation for Ceramic and Inorganic Materials: Input data for Western European MARKAL. Report ECN-C--97-064, Netherlands Energy Research Foundation ECN, Petten, September 1997."
    },
    {
     "short": "US DOE 2017 (cement bandwidth)",
@@ -1675,19 +1685,19 @@
    }
   ],
   "n_sources": 72,
-  "n_examples": 507,
+  "n_examples": 510,
   "cross_families": {
-   "co2-capture": 8,
-   "machine-drive": 8,
    "space-conditioning": 7,
-   "lighting": 7
+   "machine-drive": 19,
+   "lighting": 7,
+   "co2-capture": 8
   }
  },
  "chemicals": {
-  "rows": 126,
-  "archetypes": 101,
+  "rows": 135,
+  "archetypes": 112,
   "own": 48,
-  "cross": 53,
+  "cross": 64,
   "table": [
    {
     "band": "Olefins (high-value chemicals)",
@@ -1747,7 +1757,7 @@
     "n": "18",
     "trl": "9",
     "unit": "t",
-    "guesses": 1
+    "guesses": 0
    },
    {
     "band": "Olefins (high-value chemicals)",
@@ -2077,7 +2087,7 @@
     "n": "1",
     "trl": "9",
     "unit": "t",
-    "guesses": 9
+    "guesses": 8
    },
    {
     "band": "Chlor-alkali and sodium chlorate: water evaporated (t)",
@@ -2236,14 +2246,14 @@
   "n_examples": 883,
   "cross_families": {
    "heat-supply": 23,
-   "co2-capture": 8,
-   "machine-drive": 8,
    "space-conditioning": 7,
-   "lighting": 7
+   "machine-drive": 19,
+   "lighting": 7,
+   "co2-capture": 8
   }
  },
  "conventional-oil": {
-  "rows": 79,
+  "rows": 77,
   "archetypes": 51,
   "own": 17,
   "cross": 34,
@@ -2393,10 +2403,10 @@
     "archetype": "pipeline_crude-oil",
     "label": "Crude oil and liquids transmission pipeline",
     "core": 0,
-    "n": "1",
+    "n": "2",
     "trl": "9",
     "unit": "m3",
-    "guesses": 7
+    "guesses": 6
    },
    {
     "band": "Crude pipeline pumping",
@@ -2445,6 +2455,12 @@
     "citation": "Gas Processors Suppliers Association. 2004. Engineering Data Book, FPS Version, 12th ed., Volumes I & II. GPSA / Gas Processors Association."
    },
    {
+    "short": "Seljom 2011 (ETSAP P03)",
+    "id": "etsap_2011_001",
+    "n": 2,
+    "citation": "Seljom, P. 2011. Oil and Natural Gas Logistics. IEA ETSAP, IEA ETSAP Technology Brief P03."
+   },
+   {
     "short": "AER ST59/ST49 2026",
     "id": "aer_2026_005",
     "n": 1,
@@ -2469,12 +2485,6 @@
     "citation": "U.S. Environmental Protection Agency. 2021. Background Technical Support Document for the Proposed NSPS OOOOb and EG OOOOc. U.S. Environmental Protection Agency."
    },
    {
-    "short": "Seljom 2011 (ETSAP P03)",
-    "id": "etsap_2011_001",
-    "n": 1,
-    "citation": "Seljom, P. 2011. Oil and Natural Gas Logistics. IEA ETSAP, IEA ETSAP Technology Brief P03."
-   },
-   {
     "short": "GEM GOIT 2026",
     "id": "gem_2026_005",
     "n": 1,
@@ -2482,7 +2492,7 @@
    }
   ],
   "n_sources": 11,
-  "n_examples": 60,
+  "n_examples": 61,
   "cross_families": {
    "heat-supply": 23,
    "co2-capture": 8,
@@ -2490,7 +2500,7 @@
   }
  },
  "oil-sands": {
-  "rows": 85,
+  "rows": 83,
   "archetypes": 60,
   "own": 29,
   "cross": 31,
@@ -2989,7 +2999,7 @@
     "n": "20",
     "trl": "9",
     "unit": "1000-m3",
-    "guesses": 2
+    "guesses": 0
    },
    {
     "band": "Natural gas processing: gas processed (1000-m3)",
@@ -3069,7 +3079,7 @@
     "n": "2",
     "trl": "9",
     "unit": "t",
-    "guesses": 1
+    "guesses": 0
    },
    {
     "band": "LNG liquefaction",
@@ -3119,7 +3129,7 @@
     "n": "154",
     "trl": "9",
     "unit": "1000-m3",
-    "guesses": 3
+    "guesses": 0
    },
    {
     "band": "Venting: methane (t)",
@@ -3327,16 +3337,16 @@
   "n_sources": 50,
   "n_examples": 822,
   "cross_families": {
-   "co2-capture": 8,
-   "machine-drive": 10,
    "mobile-equipment": 6,
+   "machine-drive": 10,
+   "co2-capture": 8,
    "heat-supply": 5
   }
  },
  "biofuels": {
   "rows": 79,
-  "archetypes": 54,
-  "own": 22,
+  "archetypes": 56,
+  "own": 24,
   "cross": 32,
   "table": [
    {
@@ -3440,7 +3450,27 @@
     "guesses": 0
    },
    {
-    "band": "Renewable diesel and SAF",
+    "band": "Renewable diesel and SAF: methylal (GJ)",
+    "archetype": "reactor_co2-to-ome1",
+    "label": "CO2-to-OME1 (methylal)",
+    "core": 2,
+    "n": "1",
+    "trl": "5",
+    "unit": "GJ",
+    "guesses": 2
+   },
+   {
+    "band": "Renewable diesel and SAF: oxymethylene dimethyl ethers (GJ)",
+    "archetype": "reactor_co2-to-ome3-5",
+    "label": "CO2-to-OME3-5",
+    "core": 4,
+    "n": "7",
+    "trl": "3-8",
+    "unit": "GJ",
+    "guesses": 0
+   },
+   {
+    "band": "Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)",
     "archetype": "reactor_hydrotreating-lipids",
     "label": "Hydrotreating of oils and fats (HEFA/HVO)",
     "core": 6,
@@ -3450,7 +3480,7 @@
     "guesses": 0
    },
    {
-    "band": "Renewable diesel and SAF",
+    "band": "Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)",
     "archetype": "gasifier_biomass-fischer-tropsch_ccs-concentrated",
     "label": "Biomass or waste gasification to Fischer-Tropsch liquids with capture",
     "core": 1,
@@ -3460,7 +3490,7 @@
     "guesses": 6
    },
    {
-    "band": "Renewable diesel and SAF",
+    "band": "Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)",
     "archetype": "gasifier_biomass-fischer-tropsch",
     "label": "Biomass or waste gasification to Fischer-Tropsch liquids",
     "core": 5,
@@ -3470,7 +3500,7 @@
     "guesses": 0
    },
    {
-    "band": "Renewable diesel and SAF",
+    "band": "Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)",
     "archetype": "reactor_alcohol-to-jet",
     "label": "Alcohol-to-jet",
     "core": 5,
@@ -3480,7 +3510,7 @@
     "guesses": 0
    },
    {
-    "band": "Renewable diesel and SAF",
+    "band": "Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)",
     "archetype": "reactor_co2-to-fischer-tropsch",
     "label": "CO2-to-Fischer-Tropsch fuels",
     "core": 2,
@@ -3490,7 +3520,7 @@
     "guesses": 0
    },
    {
-    "band": "Renewable diesel and SAF",
+    "band": "Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)",
     "archetype": "reactor_hydrothermal-liquefaction",
     "label": "Hydrothermal liquefaction",
     "core": 6,
@@ -3537,7 +3567,7 @@
     "n": "4",
     "trl": "9",
     "unit": "t",
-    "guesses": 6
+    "guesses": 2
    },
    {
     "band": "Solid biofuels (pellets)",
@@ -3616,14 +3646,14 @@
     "citation": "Mueller, S. and Kwik, J. 2013. 2012 Corn Ethanol: Emerging Plant Energy and Environmental Technologies."
    },
    {
-    "short": "Aranda et al. 2014",
-    "id": "aranda_2014_001",
-    "n": 5,
-    "citation": "Aranda, G., van der Drift, A. and Smit, R. 2014. The Economy of Large Scale Biomass to Substitute Natural Gas (bioSNG) plants."
+    "short": "Schemme et al. 2020",
+    "id": "schemme_2020_001",
+    "n": 6,
+    "citation": "Schemme, S., Breuer, J.L., Koller, M., Meschede, S., Walman, F., Samsun, R.C., Peters, R. and Stolten, D. 2020. H2-based synthetic fuels: A techno-economic comparison of alcohol, ether and hydrocarbon production."
    }
   ],
-  "n_sources": 44,
-  "n_examples": 174,
+  "n_sources": 45,
+  "n_examples": 182,
   "cross_families": {
    "heat-supply": 24,
    "co2-capture": 8
@@ -3653,7 +3683,7 @@
     "n": "11",
     "trl": "6",
     "unit": "GJ",
-    "guesses": 6
+    "guesses": 4
    },
    {
     "band": "Centralized hydrogen production",
@@ -3693,7 +3723,7 @@
     "n": "6",
     "trl": "5",
     "unit": "GJ",
-    "guesses": 6
+    "guesses": 4
    },
    {
     "band": "Centralized hydrogen production",
@@ -3743,7 +3773,7 @@
     "n": "9",
     "trl": "9",
     "unit": "GJ",
-    "guesses": 7
+    "guesses": 4
    },
    {
     "band": "Hydrogen distribution",
@@ -3825,10 +3855,10 @@
   }
  },
  "mining": {
-  "rows": 114,
-  "archetypes": 89,
+  "rows": 122,
+  "archetypes": 99,
   "own": 31,
-  "cross": 58,
+  "cross": 68,
   "table": [
    {
     "band": "Extraction and haulage: coal (t)",
@@ -4208,16 +4238,16 @@
   "cross_families": {
    "heat-supply": 23,
    "power-generation": 12,
-   "machine-drive": 9,
    "space-conditioning": 7,
+   "machine-drive": 19,
    "lighting": 7
   }
  },
  "aluminum": {
-  "rows": 98,
-  "archetypes": 73,
+  "rows": 107,
+  "archetypes": 84,
   "own": 20,
-  "cross": 53,
+  "cross": 64,
   "table": [
    {
     "band": "Alumina digestion",
@@ -4387,7 +4417,7 @@
     "n": "1",
     "trl": "9",
     "unit": "t",
-    "guesses": 8
+    "guesses": 7
    },
    {
     "band": "Melting, casting, rolling and extrusion: metal (t)",
@@ -4485,21 +4515,41 @@
   "n_sources": 28,
   "n_examples": 191,
   "cross_families": {
-   "heat-supply": 23,
-   "co2-capture": 8,
-   "machine-drive": 8,
    "space-conditioning": 7,
+   "heat-supply": 23,
+   "machine-drive": 19,
+   "co2-capture": 8,
    "lighting": 7
   }
  },
  "petroleum-refining": {
-  "rows": 111,
-  "archetypes": 81,
-  "own": 21,
-  "cross": 60,
+  "rows": 122,
+  "archetypes": 94,
+  "own": 23,
+  "cross": 71,
   "table": [
    {
-    "band": "Synthetic fuels",
+    "band": "Synthetic fuels: gasoline (m3)",
+    "archetype": "reactor_co2-to-gasoline",
+    "label": "CO2-to-gasoline (methanol-to-gasoline)",
+    "core": 2,
+    "n": "1",
+    "trl": "6-7",
+    "unit": "GJ",
+    "guesses": 2
+   },
+   {
+    "band": "Synthetic fuels: higher alcohols (GJ)",
+    "archetype": "reactor_co2-to-higher-alcohols",
+    "label": "CO2-to-higher alcohols",
+    "core": 2,
+    "n": "3",
+    "trl": "4",
+    "unit": "GJ",
+    "guesses": 2
+   },
+   {
+    "band": "Synthetic fuels: liquid fuels (m3)",
     "archetype": "gasifier_coal-fischer-tropsch",
     "label": "Coal gasification to Fischer-Tropsch liquids",
     "core": 5,
@@ -4509,7 +4559,7 @@
     "guesses": 0
    },
    {
-    "band": "Synthetic fuels",
+    "band": "Synthetic fuels: liquid fuels (m3)",
     "archetype": "reactor_gas-to-liquids",
     "label": "Gas-to-liquids (reforming and Fischer-Tropsch)",
     "core": 4,
@@ -4666,7 +4716,7 @@
     "n": "11",
     "trl": "6",
     "unit": "GJ",
-    "guesses": 6
+    "guesses": 4
    },
    {
     "band": "On-site hydrogen production",
@@ -4696,7 +4746,7 @@
     "n": "6",
     "trl": "5",
     "unit": "GJ",
-    "guesses": 6
+    "guesses": 4
    },
    {
     "band": "On-site hydrogen production",
@@ -4771,21 +4821,21 @@
     "citation": "Worrell, E., Corsten, M. and Galitsky, C.. 2015. Energy Efficiency Improvement and Cost Saving Opportunities for Petroleum Refineries: An ENERGY STAR Guide for Energy and Plant Managers"
    }
   ],
-  "n_sources": 69,
-  "n_examples": 468,
+  "n_sources": 70,
+  "n_examples": 472,
   "cross_families": {
    "heat-supply": 30,
-   "co2-capture": 8,
-   "machine-drive": 8,
    "space-conditioning": 7,
-   "lighting": 7
+   "machine-drive": 19,
+   "lighting": 7,
+   "co2-capture": 8
   }
  },
  "whole-database": {
-  "rows": 624,
-  "archetypes": 538,
-  "own": 446,
-  "cross": 92,
+  "rows": 629,
+  "archetypes": 545,
+  "own": 443,
+  "cross": 102,
   "table": [
    {
     "band": "Ethanol production",
@@ -4888,7 +4938,27 @@
     "guesses": 0
    },
    {
-    "band": "Renewable diesel and SAF",
+    "band": "Renewable diesel and SAF: methylal (GJ)",
+    "archetype": "reactor_co2-to-ome1",
+    "label": "CO2-to-OME1 (methylal)",
+    "core": 2,
+    "n": "1",
+    "trl": "5",
+    "unit": "GJ",
+    "guesses": 2
+   },
+   {
+    "band": "Renewable diesel and SAF: oxymethylene dimethyl ethers (GJ)",
+    "archetype": "reactor_co2-to-ome3-5",
+    "label": "CO2-to-OME3-5",
+    "core": 4,
+    "n": "7",
+    "trl": "3-8",
+    "unit": "GJ",
+    "guesses": 0
+   },
+   {
+    "band": "Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)",
     "archetype": "reactor_hydrotreating-lipids",
     "label": "Hydrotreating of oils and fats (HEFA/HVO)",
     "core": 6,
@@ -4898,7 +4968,7 @@
     "guesses": 0
    },
    {
-    "band": "Renewable diesel and SAF",
+    "band": "Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)",
     "archetype": "gasifier_biomass-fischer-tropsch_ccs-concentrated",
     "label": "Biomass or waste gasification to Fischer-Tropsch liquids with capture",
     "core": 1,
@@ -4908,7 +4978,7 @@
     "guesses": 6
    },
    {
-    "band": "Renewable diesel and SAF",
+    "band": "Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)",
     "archetype": "gasifier_biomass-fischer-tropsch",
     "label": "Biomass or waste gasification to Fischer-Tropsch liquids",
     "core": 5,
@@ -4918,7 +4988,7 @@
     "guesses": 0
    },
    {
-    "band": "Renewable diesel and SAF",
+    "band": "Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)",
     "archetype": "reactor_alcohol-to-jet",
     "label": "Alcohol-to-jet",
     "core": 5,
@@ -4928,7 +4998,7 @@
     "guesses": 0
    },
    {
-    "band": "Renewable diesel and SAF",
+    "band": "Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)",
     "archetype": "reactor_co2-to-fischer-tropsch",
     "label": "CO2-to-Fischer-Tropsch fuels",
     "core": 2,
@@ -4938,7 +5008,7 @@
     "guesses": 0
    },
    {
-    "band": "Renewable diesel and SAF",
+    "band": "Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)",
     "archetype": "reactor_hydrothermal-liquefaction",
     "label": "Hydrothermal liquefaction",
     "core": 6,
@@ -4985,7 +5055,7 @@
     "n": "4",
     "trl": "9",
     "unit": "t",
-    "guesses": 6
+    "guesses": 2
    },
    {
     "band": "Solid biofuels (pellets)",
@@ -5005,16 +5075,6 @@
     "n": "3",
     "trl": "7",
     "unit": "t",
-    "guesses": 2
-   },
-   {
-    "band": "(no connection)",
-    "archetype": "reactor_co2-to-gasoline",
-    "label": "CO2-to-gasoline (methanol-to-gasoline)",
-    "core": 2,
-    "n": "1",
-    "trl": "6-7",
-    "unit": "GJ",
     "guesses": 2
    },
    {
@@ -5059,46 +5119,6 @@
    },
    {
     "band": "(no connection)",
-    "archetype": "reactor_co2-to-dme",
-    "label": "CO2-to-dimethyl ether",
-    "core": 2,
-    "n": "1",
-    "trl": "6-7",
-    "unit": "t",
-    "guesses": 2
-   },
-   {
-    "band": "(no connection)",
-    "archetype": "reactor_co2-to-higher-alcohols",
-    "label": "CO2-to-higher alcohols",
-    "core": 2,
-    "n": "3",
-    "trl": "4",
-    "unit": "t",
-    "guesses": 2
-   },
-   {
-    "band": "(no connection)",
-    "archetype": "reactor_co2-to-ome1",
-    "label": "CO2-to-OME1 (methylal)",
-    "core": 2,
-    "n": "1",
-    "trl": "5",
-    "unit": "t",
-    "guesses": 2
-   },
-   {
-    "band": "(no connection)",
-    "archetype": "reactor_co2-to-ome3-5",
-    "label": "CO2-to-OME3-5",
-    "core": 4,
-    "n": "7",
-    "trl": "3-8",
-    "unit": "t",
-    "guesses": 0
-   },
-   {
-    "band": "(no connection)",
     "archetype": "gas-treatment-unit_thermal-oxidiser",
     "label": "Thermal or catalytic oxidiser",
     "core": 1,
@@ -5126,6 +5146,16 @@
     "trl": "8-9",
     "unit": "t",
     "guesses": 0
+   },
+   {
+    "band": "(no connection)",
+    "archetype": "reactor_co2-to-dme",
+    "label": "CO2-to-dimethyl ether",
+    "core": 2,
+    "n": "1",
+    "trl": "6-7",
+    "unit": "t",
+    "guesses": 2
    },
    {
     "band": "(no connection)",
@@ -5179,16 +5209,6 @@
    },
    {
     "band": "(no connection)",
-    "archetype": "kiln_rotary-expanded-clay",
-    "label": "Rotary kiln for expanded clay aggregate",
-    "core": 0,
-    "n": "1",
-    "trl": "9",
-    "unit": "m3",
-    "guesses": 8
-   },
-   {
-    "band": "(no connection)",
     "archetype": "furnace_tempering",
     "label": "Glass tempering furnace",
     "core": 1,
@@ -5196,6 +5216,16 @@
     "trl": "9",
     "unit": "t",
     "guesses": 7
+   },
+   {
+    "band": "(no connection)",
+    "archetype": "kiln_rotary-expanded-clay",
+    "label": "Rotary kiln for expanded clay aggregate",
+    "core": 0,
+    "n": "1",
+    "trl": "9",
+    "unit": "m3",
+    "guesses": 8
    },
    {
     "band": "(no connection)",
@@ -5249,26 +5279,6 @@
    },
    {
     "band": "(no connection)",
-    "archetype": "separator_mine-water-treatment",
-    "label": "Mine water treatment plant",
-    "core": 0,
-    "n": "0",
-    "trl": "9",
-    "unit": "m3",
-    "guesses": 8
-   },
-   {
-    "band": "(no connection)",
-    "archetype": "separator_reverse-osmosis",
-    "label": "Reverse osmosis mine water treatment",
-    "core": 1,
-    "n": "3",
-    "trl": "9",
-    "unit": "m3",
-    "guesses": 0
-   },
-   {
-    "band": "(no connection)",
     "archetype": "adsorber_direct-lithium",
     "label": "Direct lithium extraction",
     "core": 0,
@@ -5279,13 +5289,13 @@
    },
    {
     "band": "(no connection)",
-    "archetype": "rolling-mill_ring",
-    "label": "Ring rolling with variable wall thickness",
-    "core": 0,
-    "n": "1",
-    "trl": "4",
-    "unit": "t",
-    "guesses": 7
+    "archetype": "separator_reverse-osmosis",
+    "label": "Reverse osmosis mine water treatment",
+    "core": 1,
+    "n": "3",
+    "trl": "9",
+    "unit": "m3",
+    "guesses": 0
    },
    {
     "band": "(no connection)",
@@ -5306,16 +5316,6 @@
     "trl": "9",
     "unit": "t",
     "guesses": 7
-   },
-   {
-    "band": "(no connection)",
-    "archetype": "paste-plant_soderberg",
-    "label": "Soderberg paste plant",
-    "core": 0,
-    "n": "0",
-    "trl": "9",
-    "unit": "t",
-    "guesses": 8
    },
    {
     "band": "(no connection)",
@@ -5349,13 +5349,13 @@
    },
    {
     "band": "(no connection)",
-    "archetype": "reactor_integrated-upgrader_ccs-concentrated",
-    "label": "Integrated bitumen upgrader with capture",
+    "archetype": "rolling-mill_ring",
+    "label": "Ring rolling with variable wall thickness",
     "core": 0,
     "n": "1",
-    "trl": "9",
-    "unit": "m3",
-    "guesses": 6
+    "trl": "4",
+    "unit": "t",
+    "guesses": 7
    },
    {
     "band": "(no connection)",
@@ -5506,16 +5506,6 @@
     "trl": "9",
     "unit": "t",
     "guesses": 0
-   },
-   {
-    "band": "(no connection)",
-    "archetype": "press_all-electric",
-    "label": "All-electric injection moulding and extrusion",
-    "core": 0,
-    "n": "0",
-    "trl": "9",
-    "unit": "t",
-    "guesses": 7
    },
    {
     "band": "Clinker production",
@@ -5802,7 +5792,7 @@
     "archetype": "grinding-mill_slag",
     "label": "Slag drying and grinding mill",
     "core": 0,
-    "n": "0",
+    "n": "3",
     "trl": "9",
     "unit": "t",
     "guesses": 8
@@ -5865,7 +5855,7 @@
     "n": "18",
     "trl": "9",
     "unit": "t",
-    "guesses": 1
+    "guesses": 0
    },
    {
     "band": "Olefins (high-value chemicals)",
@@ -6195,7 +6185,7 @@
     "n": "1",
     "trl": "9",
     "unit": "t",
-    "guesses": 9
+    "guesses": 8
    },
    {
     "band": "Chlor-alkali and sodium chlorate: water evaporated (t)",
@@ -6705,7 +6695,7 @@
     "n": "5",
     "trl": "9",
     "unit": "t",
-    "guesses": 6
+    "guesses": 5
    },
    {
     "band": "Ceramic firing",
@@ -6745,7 +6735,7 @@
     "n": "11",
     "trl": "6",
     "unit": "GJ",
-    "guesses": 6
+    "guesses": 4
    },
    {
     "band": "Centralized hydrogen production",
@@ -6785,7 +6775,7 @@
     "n": "6",
     "trl": "5",
     "unit": "GJ",
-    "guesses": 6
+    "guesses": 4
    },
    {
     "band": "Centralized hydrogen production",
@@ -6835,7 +6825,7 @@
     "n": "9",
     "trl": "9",
     "unit": "GJ",
-    "guesses": 7
+    "guesses": 4
    },
    {
     "band": "Hydrogen distribution",
@@ -7315,7 +7305,7 @@
     "n": "9",
     "trl": "9",
     "unit": "t",
-    "guesses": 1
+    "guesses": 0
    },
    {
     "band": "Annealing and coating",
@@ -7835,7 +7825,7 @@
     "n": "16",
     "trl": "9",
     "unit": "t",
-    "guesses": 4
+    "guesses": 0
    },
    {
     "band": "Fuel-fired roasting, smelting and refining: metal (t)",
@@ -7875,7 +7865,7 @@
     "n": "22",
     "trl": "9",
     "unit": "t",
-    "guesses": 1
+    "guesses": 0
    },
    {
     "band": "Fuel-fired roasting, smelting and refining: metal (t)",
@@ -7905,7 +7895,7 @@
     "n": "0",
     "trl": "9",
     "unit": "t",
-    "guesses": 1
+    "guesses": 0
    },
    {
     "band": "Fuel-fired roasting, smelting and refining: metal (t)",
@@ -7915,7 +7905,7 @@
     "n": "0",
     "trl": "9",
     "unit": "t",
-    "guesses": 1
+    "guesses": 0
    },
    {
     "band": "Fuel-fired roasting, smelting and refining: metal (t)",
@@ -7985,7 +7975,7 @@
     "n": "4",
     "trl": "9",
     "unit": "t",
-    "guesses": 9
+    "guesses": 8
    },
    {
     "band": "Leaching and electrowinning",
@@ -8095,7 +8085,7 @@
     "n": "1",
     "trl": "9",
     "unit": "t",
-    "guesses": 8
+    "guesses": 7
    },
    {
     "band": "Melting, casting, rolling and extrusion: metal (t)",
@@ -8275,7 +8265,7 @@
     "n": "20",
     "trl": "9",
     "unit": "1000-m3",
-    "guesses": 2
+    "guesses": 0
    },
    {
     "band": "Natural gas processing: gas processed (1000-m3)",
@@ -8575,7 +8565,7 @@
     "n": "11",
     "trl": "6",
     "unit": "GJ",
-    "guesses": 6
+    "guesses": 4
    },
    {
     "band": "On-site hydrogen production",
@@ -8585,7 +8575,7 @@
     "n": "6",
     "trl": "5",
     "unit": "GJ",
-    "guesses": 6
+    "guesses": 4
    },
    {
     "band": "Oil sands tailings",
@@ -8675,7 +8665,7 @@
     "n": "2",
     "trl": "9",
     "unit": "t",
-    "guesses": 1
+    "guesses": 0
    },
    {
     "band": "LNG liquefaction",
@@ -8702,10 +8692,10 @@
     "archetype": "pipeline_crude-oil",
     "label": "Crude oil and liquids transmission pipeline",
     "core": 0,
-    "n": "1",
+    "n": "2",
     "trl": "9",
     "unit": "m3",
-    "guesses": 7
+    "guesses": 6
    },
    {
     "band": "Crude pipeline pumping",
@@ -8735,17 +8725,17 @@
     "n": "3",
     "trl": "9",
     "unit": "1000-m3",
-    "guesses": 9
+    "guesses": 8
    },
    {
     "band": "Natural gas transmission and distribution: gas transported 1000 km (1000-m3)",
     "archetype": "pipeline_natural-gas",
     "label": "Natural gas transmission pipeline",
     "core": 0,
-    "n": "1",
+    "n": "2",
     "trl": "9",
     "unit": "1000-m3",
-    "guesses": 7
+    "guesses": 6
    },
    {
     "band": "Venting: gas handled (1000-m3)",
@@ -8775,7 +8765,7 @@
     "n": "154",
     "trl": "9",
     "unit": "1000-m3",
-    "guesses": 3
+    "guesses": 0
    },
    {
     "band": "Venting: methane (t)",
@@ -8938,7 +8928,27 @@
     "guesses": 0
    },
    {
-    "band": "Synthetic fuels",
+    "band": "Synthetic fuels: gasoline (m3)",
+    "archetype": "reactor_co2-to-gasoline",
+    "label": "CO2-to-gasoline (methanol-to-gasoline)",
+    "core": 2,
+    "n": "1",
+    "trl": "6-7",
+    "unit": "GJ",
+    "guesses": 2
+   },
+   {
+    "band": "Synthetic fuels: higher alcohols (GJ)",
+    "archetype": "reactor_co2-to-higher-alcohols",
+    "label": "CO2-to-higher alcohols",
+    "core": 2,
+    "n": "3",
+    "trl": "4",
+    "unit": "GJ",
+    "guesses": 2
+   },
+   {
+    "band": "Synthetic fuels: liquid fuels (m3)",
     "archetype": "gasifier_coal-fischer-tropsch",
     "label": "Coal gasification to Fischer-Tropsch liquids",
     "core": 5,
@@ -8948,7 +8958,7 @@
     "guesses": 0
    },
    {
-    "band": "Synthetic fuels",
+    "band": "Synthetic fuels: liquid fuels (m3)",
     "archetype": "reactor_gas-to-liquids",
     "label": "Gas-to-liquids (reforming and Fischer-Tropsch)",
     "core": 4,
@@ -9239,13 +9249,23 @@
    },
    {
     "band": "Black liquor evaporation and recovery",
+    "archetype": "boiler_recovery_lignin-extraction",
+    "label": "Recovery boiler with lignin extraction",
+    "core": 0,
+    "n": "0",
+    "trl": "9",
+    "unit": "t",
+    "guesses": 2
+   },
+   {
+    "band": "Black liquor evaporation and recovery",
     "archetype": "gasifier_black-liquor",
     "label": "Black liquor gasification",
     "core": 5,
     "n": "20",
     "trl": "6-7",
     "unit": "t",
-    "guesses": 1
+    "guesses": 0
    },
    {
     "band": "Black liquor evaporation and recovery",
@@ -9651,31 +9671,31 @@
    }
   ],
   "n_sources": 422,
-  "n_examples": 5597,
+  "n_examples": 5601,
   "cross_families": {
+   "space-conditioning": 7,
+   "machine-drive": 23,
    "heat-supply": 33,
    "power-generation": 13,
+   "lighting": 7,
    "co2-capture": 13,
-   "mobile-equipment": 6,
-   "machine-drive": 13,
-   "space-conditioning": 7,
-   "lighting": 7
+   "mobile-equipment": 6
   }
  },
  "_totals": {
-  "archetypes": 538,
+  "archetypes": 545,
   "core": {
-   "0": 143,
-   "1": 102,
-   "2": 91,
-   "3": 66,
-   "4": 51,
+   "0": 139,
+   "1": 111,
+   "2": 92,
+   "3": 65,
+   "4": 53,
    "5": 40,
    "6": 40,
    "7": 5
   },
-  "examples": 12374,
-  "mapped": 7848,
-  "sources": 617
+  "examples": 12409,
+  "mapped": 7866,
+  "sources": 618
  }
 }

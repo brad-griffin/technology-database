@@ -20,8 +20,9 @@ from package_map import EXCLUDE_BANDS, OUTPUT, PACKAGES, ROOT, load, row_nodes
 warnings.filterwarnings("ignore")
 FIRST_BODY = 8          # rows 1-7 are the banner and the header block
 HEAD_ROW, GROUP_ROW = 4, 3
-# the main workbook already splits energy, emissions and feedstocks (2026-11-04)
-WIDE = ("archetypes", "energy", "emissions", "feedstocks", "heat")
+# the main workbook's banded sheets, in its order (Brad 2026-11-25)
+WIDE = ("archetypes", "service-requests", "feedstock-requests", "energy-requests", "energy-produced",
+        "emissions-produced")
 # columns left out of the review files (Brad 2026-11-04)
 DROP_COLS = {"families", "end-uses", "discriminator", "modifiers", "applies-to", "external-conversions",
              "source-corrections"}
@@ -130,13 +131,13 @@ SECTOR_FAMILY = {"breweries": "food-and-beverage", "steel": "iron-and-steel", "p
                  "oil-sands": "oil-and-gas", "natural-gas": "oil-and-gas", "biofuels": "biofuels",
                  "hydrogen": "hydrogen", "mining": "mining", "aluminum": "non-ferrous-metals",
                  "petroleum-refining": "petroleum-refining"}
-SPLIT = (("energy", "specific-energy-consumption",
+SPLIT = (("energy-requests", "specific-energy-consumption",
           "Energy use by carrier, per product-unit, for the same rows as the archetypes sheet. The all-carrier "
           "total is on the archetypes sheet. Do not add the columns up: fuel is the sum of the named fuels beside it."),
-         ("emissions", "emissions-",
+         ("emissions-produced", "emissions-",
           "Emissions by type and species, per product-unit, for the same rows as the archetypes sheet. "
           "CO2-equivalent totals are on the archetypes sheet."),
-         ("feedstocks", "feedstock-consumption",
+         ("feedstock-requests", "feedstock-consumption",
           "Feedstock use by carrier (feed whose energy ends up in the product, not counted as energy use), "
           "per product-unit, for the same rows as the archetypes sheet."))
 IDENTITY_COLS = 5        # A spacer, archetype, label, product-unit, product
@@ -250,14 +251,17 @@ def legend_sheet(wb, sheets):
     for r in csv.DictReader(open(OUTPUT / "column-legend.csv", encoding="utf-8-sig")):
         if r["column"] in DROP_COLS:
             continue
-        if r["sheet"] == "archetypes":
-            rows.append(r)
-        elif r["sheet"] == "heat":
+        if r["sheet"] not in sheets and r["sheet"] != "carriers-species":
+            continue
+        if r["sheet"] in ("archetypes", "energy-produced", "service-requests"):
             rows.append(r)
         elif r["sheet"] == "carriers-species":
             for name, prefix, _ in SPLIT:
                 if r["column"].startswith(prefix):
                     rows.append(dict(r, sheet=name))
+    # only the columns the package's sheets still show
+    shown = {n: {c.value for c in wb[n][HEAD_ROW] if c.value} for n in sheets if n in wb.sheetnames}
+    rows = [r for r in rows if r["column"] in shown.get(r["sheet"], set())]
     hdr = ["sheet", "column", "group", "unit", "note"]
     ws.append(["Column legend: every column of the database sheets, its group, unit, and definition. "
                "Columns ending _low, _high, and _n are folded beside their central column."])
@@ -303,11 +307,11 @@ def readme(ws, package, title, build, sheets, n_rows, n_arch):
     ws["B29"].value, ws["B29"]._style = "Sheets", bold
     notes = {"archetypes": "One row per archetype in each end use: the main parameters, with the reviewer-comment column.",
              "column-legend": "Every column, its group, unit, and definition.",
-             "energy": "Energy use by carrier, for the same rows.",
-             "emissions": "Emissions by type and species, for the same rows.",
-             "feedstocks": "Feedstock use by carrier, for the same rows.",
-             "heat": "Process, output, and waste heat: a tier on every archetype and a temperature where sourced.",
-             "service-requests": "What each archetype draws from other parts of the model per unit of its product (an intermediate such as clinker, steam, or CO2 sent to capture), showing how archetypes stack.",
+             "service-requests": "What each archetype asks of other nodes per unit of its product (an intermediate such as clinker, oxygen, or CO2 sent to capture), for the same rows: how archetypes stack.",
+             "feedstock-requests": "Feedstock use by carrier, for the same rows.",
+             "energy-requests": "Energy use by carrier, for the same rows.",
+             "energy-produced": "Each archetype's product and its energy content, then heat delivered and rejected, then electricity and fuels made on the side, per unit of the product, for the same rows.",
+             "emissions-produced": "Emissions by type and species, for the same rows.",
              "source-list": "Every source in the database, by the family it informs."}
     for i, s in enumerate(sheets):
         ws.cell(30 + i, 2).value = s
@@ -343,46 +347,11 @@ def tidy_panes(ws):
     sv.selection = sel
 
 
-def service_requests(ws, archetypes):
-    """The service-requests sheet cut to the package's archetypes (S183, Brad 2026-11-20):
-    a family band stays when a kept row sits beneath it; one blank row separates bands."""
-    kind = {}
-    for r in range(FIRST_BODY, ws.max_row + 1):
-        b, c = ws.cell(r, 2).value, ws.cell(r, 3).value
-        kind[r] = "blank" if b is None else ("family" if c is None else
-                                            ("row" if str(b) in archetypes else "drop"))
-    keep, order = set(range(1, FIRST_BODY)), sorted(kind)
-    for i, r in enumerate(order):
-        if kind[r] == "row":
-            keep.add(r)
-        elif kind[r] == "family":
-            for r2 in order[i + 1:]:
-                if kind[r2] == "family":
-                    break
-                if kind[r2] == "row":
-                    keep.add(r)
-                    break
-    body = [r for r in order if r in keep]
-    for r in order:
-        if kind[r] != "blank":
-            continue
-        before = [x for x in body if x < r]
-        after = [x for x in body if x > r]
-        if before and after and kind[before[-1]] == "row" and kind[after[0]] == "family" \
-                and not any(kind[x] == "blank" for x in keep if before[-1] < x < r):
-            keep.add(r)
-    drop_rows(ws, keep)
-    # the finding and decided columns are internal bookkeeping (Brad 2026-11-20)
-    keep_columns(ws, {j for j in range(1, ws.max_column + 1)
-                      if ws.cell(HEAD_ROW, j).value not in ("finding", "decided")})
-    ws.sheet_view.showGridLines = False
-    return sum(1 for r in keep if kind.get(r) == "row")
-
 def main(package, build):
     title, test = PACKAGES[package]
     ctx = load()
     wb = openpyxl.load_workbook(OUTPUT / "technology-database.xlsx")
-    wanted = ["readme", *WIDE, "service-requests"] + (["source-list"] if package == "whole-database" else [])
+    wanted = ["readme", *WIDE] + (["source-list"] if package == "whole-database" else [])
     for s in list(wb.sheetnames):
         if s not in wanted:
             del wb[s]
@@ -392,6 +361,17 @@ def main(package, build):
         keep, rows = keep_rows(ws, test, ctx, EXCLUDE_BANDS.get(package, set()))
         drop_rows(ws, keep)
         counts[s] = rows
+    # a package shows only the requests its own archetypes make
+    sr = wb["service-requests"]
+    used = {j for j in range(1, sr.max_column + 1)
+            if j <= IDENTITY_COLS or any(sr.cell(r, j).value not in (None, "") and sr.cell(r, 3).value is not None
+                                         for r in range(FIRST_BODY, sr.max_row + 1))}
+    keep_columns(sr, used)
+    ep = wb["energy-produced"]
+    keep_columns(ep, {j for j in range(1, ep.max_column + 1)
+                      if not str(ep.cell(HEAD_ROW, j).value or "").startswith("energy-produced_")
+                      or any(ep.cell(r, j).value not in (None, "") and ep.cell(r, 3).value is not None
+                             for r in range(FIRST_BODY, ep.max_row + 1))})
     if package in SECTOR_FAMILY:
         famlabel = {v: k for k, v in ctx[5].items()}[SECTOR_FAMILY[package]]
         for s in WIDE:
@@ -401,22 +381,23 @@ def main(package, build):
     BAND_LABELS.update(ctx[5])
     insert_comment_column(wa)
     wb["archetypes"]["B1"].value = None           # the comment column; the banner moved to C1
-    wb["archetypes"]["C1"].value = ("One row per archetype in each end use it serves. Capacity is in the unit named in "
-                                    "capacity-unit; energy use by carrier, emissions by species, feedstocks, and heat are "
-                                    "on the energy, emissions, feedstocks, and heat sheets.")
-    split = [name for name, _, _ in SPLIT]
-    legend_sheet(wb, WIDE)
-    widen_notes(wb)
-    for n in ["archetypes", *split, "heat"]:
-        wb[n].sheet_view.showGridLines = False
-    rows = counts["archetypes"]
-    n_req = service_requests(wb["service-requests"], {a for a, _ in rows.values()})
-    sheets = ["column-legend", "archetypes", *split, "heat"] + (["service-requests"] if n_req else []) + (
-        ["source-list"] if package == "whole-database" else [])
+    wb["archetypes"]["C1"].value = ("One row per archetype in each end use it serves, with the heat its process needs. Capacity "
+                                    "is in the unit named in capacity-unit. What it asks of other nodes, its feedstocks, "
+                                    "and its energy by carrier are on the service-requests, feedstock-requests, and "
+                                    "energy-requests sheets; the energy it produces and its emissions on the "
+                                    "energy-produced and emissions-produced sheets.")
+    n_req = sum(1 for j in range(IDENTITY_COLS + 1, sr.max_column + 1) if sr.cell(HEAD_ROW, j).value)
+    shown = [w for w in WIDE if w != "service-requests" or n_req]
     if not n_req:
         del wb["service-requests"]
+    legend_sheet(wb, shown)
+    widen_notes(wb)
+    for n in shown:
+        wb[n].sheet_view.showGridLines = False
+    rows = counts["archetypes"]
+    sheets = ["column-legend", *shown] + (["source-list"] if package == "whole-database" else [])
     readme(wb["readme"], package, title, build, sheets, len(rows), len({a for a, _ in rows.values()}))
-    # sheet order: readme, column-legend, archetypes, energy, emissions, feedstocks[, source-list]
+    # sheet order: readme, column-legend, the banded sheets[, source-list]
     wb._sheets = [wb[s] for s in ["readme"] + sheets]
     # open on the readme: one active, selected sheet
     for ws in wb.worksheets:

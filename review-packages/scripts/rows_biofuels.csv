@@ -2,7 +2,6 @@ archetype,band
 adsorber_pressure-swing,"CO2 capture, concentrated streams"
 anaerobic-digester_biomethane-upgrading,Renewable natural gas
 anaerobic-digester_chp,"Heat, low temperature (< 150 degC)"
-boiler_electric,"Heat, high temperature (> 400 degC)"
 boiler_electric,"Heat, low temperature (< 150 degC)"
 boiler_electric,"Heat, medium temperature (150-400 degC)"
 boiler_fuel-fired,"Heat, high temperature (> 400 degC)"
@@ -37,8 +36,8 @@ fuel-cell_chp,"Heat, low temperature (< 150 degC)"
 fuel-cell_chp,"Heat, medium temperature (150-400 degC)"
 gasifier_biomass-chp,"Heat, low temperature (< 150 degC)"
 gasifier_biomass-chp,"Heat, medium temperature (150-400 degC)"
-gasifier_biomass-fischer-tropsch,Renewable diesel and SAF
-gasifier_biomass-fischer-tropsch_ccs-concentrated,Renewable diesel and SAF
+gasifier_biomass-fischer-tropsch,Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)
+gasifier_biomass-fischer-tropsch_ccs-concentrated,Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)
 gasifier_biomass-methanation,Renewable natural gas
 geothermal-well_direct-use,"Heat, low temperature (< 150 degC)"
 geothermal-well_direct-use,"Heat, medium temperature (150-400 degC)"
@@ -53,18 +52,19 @@ heat-recovery-unit_waste-heat,"Heat, medium temperature (150-400 degC)"
 kiln_charcoal-retort,Solid biofuels (pellets)
 pellet-plant_wood,Solid biofuels (pellets)
 process-improvement_landfill-gas-recovery,Renewable natural gas
-reactor_alcohol-to-jet,Renewable diesel and SAF
+reactor_alcohol-to-jet,Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)
 reactor_co2-to-ethanol,Ethanol production
-reactor_co2-to-fischer-tropsch,Renewable diesel and SAF
-reactor_hydrothermal-liquefaction,Renewable diesel and SAF
-reactor_hydrotreating-lipids,Renewable diesel and SAF
+reactor_co2-to-fischer-tropsch,Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)
+reactor_co2-to-ome1,Renewable diesel and SAF: methylal (GJ)
+reactor_co2-to-ome3-5,Renewable diesel and SAF: oxymethylene dimethyl ethers (GJ)
+reactor_hydrothermal-liquefaction,Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)
+reactor_hydrotreating-lipids,Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)
 reactor_small-nuclear,"Heat, low temperature (< 150 degC)"
 reactor_small-nuclear,"Heat, medium temperature (150-400 degC)"
 reactor_torrefaction,Solid biofuels (pellets)
 reciprocating-engine_chp,"Heat, low temperature (< 150 degC)"
 reciprocating-engine_chp,"Heat, medium temperature (150-400 degC)"
 solar-collector,"Heat, low temperature (< 150 degC)"
-solar-collector,"Heat, medium temperature (150-400 degC)"
 solar-concentrator_line-focus,"Heat, high temperature (> 400 degC)"
 solar-concentrator_line-focus,"Heat, low temperature (< 150 degC)"
 solar-concentrator_line-focus,"Heat, medium temperature (150-400 degC)"

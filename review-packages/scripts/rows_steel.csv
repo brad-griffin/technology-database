@@ -12,7 +12,6 @@ blast-furnace_ccs-diffuse,Ironmaking: iron (t)
 blast-furnace_efficiency-moderate,Ironmaking: iron (t)
 blast-furnace_efficiency-strong,Ironmaking: iron (t)
 blast-furnace_top-gas-recycling,Ironmaking: iron (t)
-boiler_electric,"Heat, high temperature (> 400 degC)"
 boiler_electric,"Heat, low temperature (< 150 degC)"
 boiler_electric,"Heat, medium temperature (150-400 degC)"
 boiler_fuel-fired,"Heat, high temperature (> 400 degC)"
@@ -50,6 +49,10 @@ combustion-turbine_chp_ccs-diffuse,"Heat, low temperature (< 150 degC)"
 combustion-turbine_chp_ccs-diffuse,"Heat, medium temperature (150-400 degC)"
 combustion-turbine_drive,combustion-turbine
 combustion-turbine_drive_efficiency-moderate,combustion-turbine
+compressor_air-system,compressor
+compressor_air-system-low,compressor
+compressor_air-system_efficiency-moderate,compressor
+compressor_air-system_efficiency-strong,compressor
 cooling-tower_free-evaporative,HVAC cooling
 electric-arc-furnace,Foundry melting
 electric-arc-furnace,Steelmaking
@@ -57,6 +60,10 @@ electric-arc-furnace_reduced-iron-charge,Steelmaking
 electric-arc-furnace_scrap-preheating,Steelmaking
 electrolysis-cell_iron-electrowinning,Ironmaking: reduced iron (t)
 electrolysis-cell_molten-oxide,Ironmaking: iron (t)
+fan_system,fan
+fan_system-low,fan
+fan_system_efficiency-moderate,fan
+fan_system_efficiency-strong,fan
 fuel-cell_chp,"Heat, low temperature (< 150 degC)"
 fuel-cell_chp,"Heat, medium temperature (150-400 degC)"
 furnace_ladle-metallurgy,Steelmaking
@@ -94,11 +101,14 @@ melting-furnace_electric-smelting,Ironmaking: iron (t)
 melting-furnace_induction,Foundry melting
 melting-furnace_rotary-oxy-fuel,Foundry melting
 motor_induction-standard,motor
-motor_induction-standard_efficiency-moderate,motor
 motor_premium-efficiency,motor
 motor_variable-speed,motor
 pickling-line_acid,Hot and cold rolling
 preheater_ladle,Steelmaking
+pump_system,pump
+pump_system-low,pump
+pump_system_efficiency-moderate,pump
+pump_system_efficiency-strong,pump
 reactor_small-nuclear,"Heat, low temperature (< 150 degC)"
 reactor_small-nuclear,"Heat, medium temperature (150-400 degC)"
 reciprocating-engine_chp,"Heat, low temperature (< 150 degC)"
@@ -120,7 +130,6 @@ smelting-vessel_low-shaft,Ironmaking: iron (t)
 smelting-vessel_smelting-reduction,Ironmaking: iron (t)
 smelting-vessel_smelting-reduction_ccs-concentrated,Ironmaking: iron (t)
 solar-collector,"Heat, low temperature (< 150 degC)"
-solar-collector,"Heat, medium temperature (150-400 degC)"
 solar-concentrator_line-focus,"Heat, high temperature (> 400 degC)"
 solar-concentrator_line-focus,"Heat, low temperature (< 150 degC)"
 solar-concentrator_line-focus,"Heat, medium temperature (150-400 degC)"

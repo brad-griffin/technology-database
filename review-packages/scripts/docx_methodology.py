@@ -119,6 +119,13 @@ BODY = [('h1', '1. What the database is'),
    'blast furnace, an oven), belongs to a sector archetype. **Supplied heat** from a separable system (a '
    'boiler, CHP, a fired heater) belongs to a heat-supply archetype on the steam or direct-heat nodes. CHP '
    'is a heat-supply archetype; its electricity is an output flow, not a second technology.',
+   '**Machine drive** for pumps, fans and blowers, and compressed air is measured as **useful system '
+   'output**, the work the whole system delivers, not motor shaft work. Each has a low-efficiency, a '
+   'typical, a single-measure, and an optimized archetype, so system losses (oversizing, throttling, leaks) '
+   'and system measures (variable speed drives, right-sizing, leak repair) show in the energy use: a typical '
+   'Canadian pumping or fan system turns about 40% of its electricity into useful output, a compressed-air '
+   'system about 6%. Motors keep the shaft-work basis on materials handling and processing, where the driven '
+   'machine is the process equipment.',
    'Services are kept at the most general level that still captures a real difference in energy use or '
    "emissions. Where an end use's archetypes cover sub-parts of a process (dryers and presses, for example), "
    'the hierarchy was split into step nodes rather than mixing sub-process values. A sector keeps either the '
@@ -342,20 +349,26 @@ BODY = [('h1', '1. What the database is'),
    '**Check `core-sourced`.** It counts how many of the seven core model values (capital cost, fixed and '
    'variable operating cost, energy use, lifetime, annual output, and CO2 emissions) come from sources, 0 to 7; '
    'the rest are filled, not applicable, or missing. `n-examples` counts the examples behind the archetype.',
-   '**Energy use by carrier, emissions by species, and feedstocks** are on the `energy`, `emissions`, and '
-   '`feedstocks` sheets, for the same rows as the `archetypes` sheet. The carriers on the energy sheet are '
-   "one example's shares of the pooled total and add up to it; `fuel` is the sum of the named "
-   'fuels beside it, so add the named fuels or `fuel`, not both.',
-   '**Heat** is on the `heat` sheet: the heat the process needs, the heat the archetype delivers if it is '
-   'meant to supply heat, and the heat it rejects that waste-heat recovery could use. Each has a tier on '
-   'every archetype (low-temp below 150 °C, medium-temp 150–400 °C, high-temp above 400 °C, or not '
-   'applicable) and a temperature where the sources give one. A tier that follows a sourced temperature is '
-   'shaded as sourced; a judgement is shaded as a guess. A boiler shown under the medium- and '
+   '**Service requests** are on the `service-requests` sheet, one row per archetype like the others: '
+   'what each archetype asks of other nodes per unit of its product, such as clinker for a cement, oxygen '
+   'for a furnace, or CO2 sent to capture. They show how the archetypes stack into a whole process.',
+   '**Feedstocks and energy use by carrier** are on the `feedstock-requests` and `energy-requests` sheets, '
+   'for the same rows as the `archetypes` sheet. In the model each energy carrier is a request to that '
+   "carrier's node. The carriers add up to the total on the `archetypes` sheet; `fuel` is the sum of the "
+   'named fuels beside it, so add the named fuels or `fuel`, not both.',
+   '**The heat a process needs** is on the `archetypes` sheet: a tier on every archetype (low-temp below '
+   '150 °C, medium-temp 150–400 °C, high-temp above 400 °C, or not applicable) and a temperature where '
+   'the sources give one. **The energy an archetype produces** is on the `energy-produced` sheet: first its '
+   "product and the product's energy content where it has one; then the heat it delivers and the heat it "
+   'rejects that waste-heat recovery could use; then the electricity and fuels it makes on the side '
+   '(blast-furnace gas, coke-oven gas, steam it gives back to the steam node), each per unit of its '
+   'product. A tier '
+   'that follows a sourced temperature is shaded as sourced; a judgement '
+   'is shaded as a guess. A boiler shown under the medium- and '
    'high-temperature bands carries a judged adjustment for the higher steam pressure: lower efficiency and '
    'higher capital cost than under the low-temperature band.',
-   '**Service requests** are on the `service-requests` sheet: what each archetype draws from other parts of '
-   'the model per unit of its product, such as clinker for a cement, steam for a dryer, or CO2 sent to '
-   'capture. They show how the archetypes stack into a whole process.',
+   '**Emissions by type and species** are on the `emissions-produced` sheet; CO2-equivalent totals are '
+   'on the `archetypes` sheet.',
    '**Some end uses restate an archetype in another unit** (per GJ of process heat, hydrogen per tonne, '
    "liquid fuels per m3). The `filled` column names the factor; the long tables keep the archetype's own "
    'unit.',

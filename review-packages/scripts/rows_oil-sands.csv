@@ -1,6 +1,5 @@
 archetype,band
 adsorber_pressure-swing,"CO2 capture, concentrated streams"
-boiler_electric,"Heat, high temperature (> 400 degC)"
 boiler_electric,"Heat, low temperature (< 150 degC)"
 boiler_electric,"Heat, medium temperature (150-400 degC)"
 boiler_fuel-fired,"Heat, high temperature (> 400 degC)"
@@ -64,7 +63,6 @@ separator_thickening-filtration,Oil sands tailings
 separator_warm-lime-softening,Produced water handling
 separator_warm-water-extraction,Oil sands mining and extraction: bitumen (m3)
 solar-collector,"Heat, low temperature (< 150 degC)"
-solar-collector,"Heat, medium temperature (150-400 degC)"
 solar-concentrator_line-focus,"Heat, high temperature (> 400 degC)"
 solar-concentrator_line-focus,"Heat, low temperature (< 150 degC)"
 solar-concentrator_line-focus,"Heat, medium temperature (150-400 degC)"

@@ -54,10 +54,6 @@ mobile-equipment_diesel-electric,On-site mobile equipment
 mobile-equipment_hydrogen-combustion,On-site mobile equipment
 mobile-equipment_hydrogen-fuel-cell,On-site mobile equipment
 mobile-equipment_spark-ignition,On-site mobile equipment
-motor_induction-standard,motor
-motor_induction-standard_efficiency-moderate,motor
-motor_premium-efficiency,motor
-motor_variable-speed,motor
 no-abatement_methane,Drilling and well services: methane (t)
 no-abatement_methane,Fugitive emissions
 no-abatement_methane,Venting: methane (t)
@@ -69,6 +65,10 @@ process-improvement_low-emission-components,Fugitive emissions
 process-improvement_nru-optimization,Venting: methane (t)
 pump_artificial-lift,Conventional oil and gas production
 pump_plunger-lift,Venting: methane (t)
+pump_system,pump
+pump_system-low,pump
+pump_system_efficiency-moderate,pump
+pump_system_efficiency-strong,pump
 reciprocating-engine_drive,"Compressor drive, reciprocating"
 reciprocating-engine_drive,reciprocating-engine
 reciprocating-engine_drive_efficiency-moderate,"Compressor drive, reciprocating"

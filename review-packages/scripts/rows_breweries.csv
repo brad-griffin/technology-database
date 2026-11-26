@@ -1,6 +1,5 @@
 archetype,band
 anaerobic-digester_chp,"Heat, low temperature (< 150 degC)"
-boiler_electric,"Heat, high temperature (> 400 degC)"
 boiler_electric,"Heat, low temperature (< 150 degC)"
 boiler_electric,"Heat, medium temperature (150-400 degC)"
 boiler_fuel-fired,"Heat, high temperature (> 400 degC)"
@@ -68,7 +67,6 @@ reciprocating-engine_chp,"Heat, low temperature (< 150 degC)"
 reciprocating-engine_chp,"Heat, medium temperature (150-400 degC)"
 resistance-heater_hvac,HVAC heating
 solar-collector,"Heat, low temperature (< 150 degC)"
-solar-collector,"Heat, medium temperature (150-400 degC)"
 solar-concentrator_line-focus,"Heat, high temperature (> 400 degC)"
 solar-concentrator_line-focus,"Heat, low temperature (< 150 degC)"
 solar-concentrator_line-focus,"Heat, medium temperature (150-400 degC)"
