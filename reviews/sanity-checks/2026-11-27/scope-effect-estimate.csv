@@ -1,0 +1,19 @@
+﻿archetype,n before,median before,n after,median after,change
+basic-oxygen-furnace,13,0.097,10,0.094,-3%
+blast-furnace,12,0.169,12,0.161,-5%
+blast-furnace_top-gas-recycling,3,0.78,1,0.307,-61%
+digester_continuous-kraft,6,0.34,4,0.157,-54%
+digester_sulphite,3,2.059,2,1.262,-39%
+electric-arc-furnace,49,1.72,48,1.715,-0%
+furnace_oxy-fuel,13,0.244,10,0.235,-4%
+furnace_reheating,6,0.047,5,0.025,-46%
+kiln_dry-precalciner,16,0.397,16,0.265,-33%
+kiln_legacy,6,0.347,6,0.252,-28%
+kiln_tunnel-roller,10,0.235,9,0.2,-15%
+paper-machine,9,1.116,5,0.857,-23%
+pulper_recycled-fibre,33,1.381,32,1.392,+1%
+reactor_haber-bosch-electrolytic,10,39.05,9,39.7,+2%
+reactor_oxygen-delignification,3,0.486,3,0.216,-56%
+refinery_alumina,4,0.78,3,0.891,+14%
+separator_membrane-bioreactor,3,0.014,2,0.013,-3%
+smelting-vessel_smelting-reduction,6,0.239,5,0.223,-6%

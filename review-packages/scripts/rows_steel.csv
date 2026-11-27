@@ -130,6 +130,7 @@ smelting-vessel_low-shaft,Ironmaking: iron (t)
 smelting-vessel_smelting-reduction,Ironmaking: iron (t)
 smelting-vessel_smelting-reduction_ccs-concentrated,Ironmaking: iron (t)
 solar-collector,"Heat, low temperature (< 150 degC)"
+solar-collector,"Heat, medium temperature (150-400 degC)"
 solar-concentrator_line-focus,"Heat, high temperature (> 400 degC)"
 solar-concentrator_line-focus,"Heat, low temperature (< 150 degC)"
 solar-concentrator_line-focus,"Heat, medium temperature (150-400 degC)"

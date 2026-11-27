@@ -59,7 +59,9 @@ BODY = [('h1', '1. What the database is'),
    'of carriers that adds up to its total, with its fuel on the most likely fuel for Canadian industry (or '
    'every fuel a co-fired process needs, such as coke and coal in a blast furnace); other fuels that could '
    'serve the same end use, and purchased steam against on-site firing, are listed separately in '
-   '`archetype-alternative-carrier.csv`, outside the workbook.',
+   '`archetype-alternative-carrier.csv`, outside the workbook. Where the sources give only a total fuel, '
+   'the fuel is named by judgement (natural gas for most process heating in Canada, the Canadian kiln fuel '
+   'mix for cement kilns) so that its combustion emissions can be calculated.',
    '**Efficiency measures** on one device go into two buckets: `efficiency-moderate` (up to about 15% '
    'saving) and `efficiency-strong` (more). An option a model would choose in its own right, such as a '
    'condensing boiler, a shoe press, or a variable-speed drive, is its own archetype rather than a bucket.',
@@ -89,7 +91,11 @@ BODY = [('h1', '1. What the database is'),
   'fired-heater service instead: its fuel becomes a steam request at the generator\'s efficiency, so the '
   'model can choose how the steam is made. Heat released inside the process itself (a kiln, a blast furnace) '
   'stays with the unit. Anything a unit buys that another node makes (reduced iron, coke, anodes, oxygen, '
-  'hydrogen, methanol, captured CO2) is a request per unit of product. A route that skips a later step asks for '
+  'hydrogen, methanol, captured CO2) is a request per unit of product. Each GJ is counted once: as a fuel or '
+  'electricity the unit uses directly, or as steam or heat it buys from its sector\'s node, never both. '
+  '`energy-delivered` on the archetypes sheet is their sum, the energy delivered to the unit; the steam '
+  'node\'s own fuel and losses sit on the boilers, CHP units, and heat pumps that supply it. Intermediates '
+  '(oxygen, hydrogen, clinker, CO2 to capture) are not counted in it. A route that skips a later step asks for '
   'none of it: a thin-slab caster asks for no reheating. The electrolytic ammonia and methanol routes include '
   'their own electrolysers, as their sources describe.'),
  ('p',
@@ -251,8 +257,8 @@ BODY = [('h1', '1. What the database is'),
     '2025 CAD per (pu per year of nameplate capacity). A per-kW rating is put per year at 8,760 hours.'],
    ['opex-variable, opex-total', '2025 CAD per pu'],
    ['abatement-cost', '2025 CAD per t CO2-eq'],
-   ['specific-energy-consumption', 'GJ per pu, gross input, on a higher heating value (HHV) basis'],
-   ['emissions-*', 't per pu, by species'],
+   ['specific-energy-consumption (energy-delivered on the archetypes sheet)', 'GJ per pu, gross input, on a higher heating value (HHV) basis'],
+   ['emissions-*', 't per pu, by species; the CO2-eq columns at AR5 100-year GWPs'],
    ['capacity', "In each industry's own unit, named in capacity-unit (MW, kt/yr, and so on)"],
    ['efficiencies, shares, rates', '%. A COP is a % efficiency.'],
    ['lifetime, construction-time', 'years']]),
@@ -276,8 +282,11 @@ BODY = [('h1', '1. What the database is'),
    'recovered power) is recorded as an output flow, not netted off. Feedstock whose energy ends up in the '
    'product is recorded as `feedstock-consumption`, not as energy use.',
    '**Emissions** are kept as separate parameters: combustion, process, total (only where a source reports '
-   'them together), and captured. Species stay explicit and are not converted to CO2-eq, except in '
-   '`emissions-reduction-potential`. On a capture variant, total emissions are net; total plus captured '
+   'them together), and captured. Species stay explicit. The CO2-eq columns on the archetypes sheet are the '
+   'species at AR5 100-year GWPs (CH4 28, N2O 265, SF6 23,500, CF4 6,630, C2F6 11,100), the values Canada\'s '
+   'National Inventory Report uses; where a source gives only CO2-eq, it is read as CO2. Combustion CO2 is '
+   'calculated for every archetype from the fuels it burns (zero where it burns no fossil fuel); where a source '
+   'gives only a total, the total is split by a judged process share. On a capture variant, total emissions are net; total plus captured '
    "equals the host's gross. Biogenic CO2 is recorded apart from fossil CO2. Every archetype's CO2 is "
    'checked against a carbon balance: the fossil carbon in its fuels and feedstocks, less the carbon in its '
    'product and the CO2 captured. Where a sourced total is clearly wrong, it is corrected or replaced with '
@@ -350,25 +359,34 @@ BODY = [('h1', '1. What the database is'),
    'variable operating cost, energy use, lifetime, annual output, and CO2 emissions) come from sources, 0 to 7; '
    'the rest are filled, not applicable, or missing. `n-examples` counts the examples behind the archetype.',
    '**Service requests** are on the `service-requests` sheet, one row per archetype like the others: '
-   'what each archetype asks of other nodes per unit of its product, such as clinker for a cement, oxygen '
-   'for a furnace, or CO2 sent to capture. They show how the archetypes stack into a whole process.',
+   'what each archetype asks of other nodes per unit of its product: the steam and heat it buys from its '
+   'sector\'s steam or heat node, and intermediates such as clinker for a cement, oxygen for a furnace, or '
+   'CO2 sent to capture. They show how the archetypes stack into a whole process.',
    '**Feedstocks and energy use by carrier** are on the `feedstock-requests` and `energy-requests` sheets, '
    'for the same rows as the `archetypes` sheet. In the model each energy carrier is a request to that '
-   "carrier's node. The carriers add up to the total on the `archetypes` sheet; `fuel` is the sum of the "
-   'named fuels beside it, so add the named fuels or `fuel`, not both.',
+   "carrier's node. `energy-requests` holds the fuels and electricity the unit uses directly; with the steam "
+   'and heat on `service-requests` they add up to `energy-delivered` on the `archetypes` sheet. `fuel` is the '
+   'sum of the named fuels beside it, so add the named fuels or `fuel`, not both. These sheets name each column '
+   'by its carrier alone (`natural-gas`, not `specific-energy-consumption_natural-gas`); the CSV files keep the '
+   'full names.',
    '**The heat a process needs** is on the `archetypes` sheet: a tier on every archetype (low-temp below '
    '150 °C, medium-temp 150–400 °C, high-temp above 400 °C, or not applicable) and a temperature where '
    'the sources give one. **The energy an archetype produces** is on the `energy-produced` sheet: first its '
-   "product and the product's energy content where it has one; then the heat it delivers and the heat it "
-   'rejects that waste-heat recovery could use; then the electricity and fuels it makes on the side '
-   '(blast-furnace gas, coke-oven gas, steam it gives back to the steam node), each per unit of its '
-   'product. A tier '
+   "product and the product's energy content where it has one; then the heat it delivers, the waste heat "
+   'worth recovering (`waste-heat`), and all the heat it rejects (`heat-rejected`); then, alphabetically, the '
+   'electricity and fuels it makes on the side (blast-furnace gas, coke-oven gas, steam it gives back to the '
+   'steam node), each per unit of its product. Where no source gives them, the heat rejected comes from the '
+   "unit's own energy balance, its thermal efficiency, or a share judged for its equipment class, and the waste "
+   'heat from a recoverable share judged for its heat-waste tier (high 0.6, medium 0.45, low 0.2); CHP '
+   'electricity comes from the heat-to-power ratio. Steam and heat are services when an archetype asks for them '
+   'and energy when it makes them. A tier '
    'that follows a sourced temperature is shaded as sourced; a judgement '
    'is shaded as a guess. A boiler shown under the medium- and '
    'high-temperature bands carries a judged adjustment for the higher steam pressure: lower efficiency and '
    'higher capital cost than under the low-temperature band.',
-   '**Emissions by type and species** are on the `emissions-produced` sheet; CO2-equivalent totals are '
-   'on the `archetypes` sheet.',
+   '**Emissions by type and species** are on the `emissions-produced` sheet, totals first, with columns named '
+   'by type and species (`total_co2`, `combustion_ch4`). The CO2-equivalent columns on the `archetypes` sheet '
+   'are these species at AR5 GWPs. A total below combustion plus process is net of the CO2 captured.',
    '**Some end uses restate an archetype in another unit** (per GJ of process heat, hydrogen per tonne, '
    "liquid fuels per m3). The `filled` column names the factor; the long tables keep the archetype's own "
    'unit.',

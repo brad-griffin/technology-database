@@ -1,6 +1,6 @@
 {
  "breweries": {
-  "rows": 77,
+  "rows": 78,
   "archetypes": 54,
   "own": 13,
   "cross": 41,
@@ -33,7 +33,7 @@
     "n": "14",
     "trl": "9",
     "unit": "GJ",
-    "guesses": 1
+    "guesses": 2
    },
    {
     "band": "Cooking, pasteurizing and sterilizing",
@@ -202,13 +202,13 @@
   "n_examples": 141,
   "cross_families": {
    "heat-supply": 24,
-   "space-conditioning": 7,
    "lighting": 7,
+   "space-conditioning": 7,
    "machine-drive": 3
   }
  },
  "steel": {
-  "rows": 141,
+  "rows": 142,
   "archetypes": 117,
   "own": 53,
   "cross": 64,
@@ -331,7 +331,7 @@
     "n": "17",
     "trl": "9",
     "unit": "t",
-    "guesses": 4
+    "guesses": 5
    },
    {
     "band": "Ironmaking: iron (t)",
@@ -341,7 +341,7 @@
     "n": "7",
     "trl": "7",
     "unit": "t",
-    "guesses": 6
+    "guesses": 9
    },
    {
     "band": "Ironmaking: iron (t)",
@@ -631,7 +631,7 @@
     "n": "36",
     "trl": "9",
     "unit": "t",
-    "guesses": 1
+    "guesses": 2
    },
    {
     "band": "Hot and cold rolling",
@@ -651,7 +651,7 @@
     "n": "4",
     "trl": "9",
     "unit": "t",
-    "guesses": 1
+    "guesses": 2
    },
    {
     "band": "Annealing and coating",
@@ -671,7 +671,7 @@
     "n": "4",
     "trl": "9",
     "unit": "t",
-    "guesses": 1
+    "guesses": 2
    },
    {
     "band": "Annealing and coating",
@@ -820,14 +820,14 @@
   "n_examples": 881,
   "cross_families": {
    "heat-supply": 23,
-   "space-conditioning": 7,
    "machine-drive": 19,
    "lighting": 7,
+   "space-conditioning": 7,
    "co2-capture": 8
   }
  },
  "pulp-and-paper": {
-  "rows": 125,
+  "rows": 126,
   "archetypes": 102,
   "own": 41,
   "cross": 61,
@@ -866,7 +866,7 @@
     "band": "Chemical pulping and bleaching",
     "archetype": "digester_sulphite",
     "label": "Sulphite chemical pulping",
-    "core": 1,
+    "core": 0,
     "n": "4",
     "trl": "9",
     "unit": "t",
@@ -1040,7 +1040,7 @@
     "n": "24",
     "trl": "9",
     "unit": "t",
-    "guesses": 0
+    "guesses": 1
    },
    {
     "band": "Lime kiln",
@@ -1077,7 +1077,7 @@
     "archetype": "paper-machine",
     "label": "Paper machine (forming and press sections)",
     "core": 2,
-    "n": "22",
+    "n": "14",
     "trl": "9",
     "unit": "t",
     "guesses": 2
@@ -1150,7 +1150,7 @@
     "n": "2",
     "trl": "9",
     "unit": "t",
-    "guesses": 7
+    "guesses": 8
    },
    {
     "band": "Paper and pulp drying",
@@ -1247,7 +1247,7 @@
    {
     "short": "Suhr et al. 2015 (PP BREF)",
     "id": "suhr_2015_001",
-    "n": 80,
+    "n": 72,
     "citation": "Suhr, M., Klein, G., Kourti, I., Rodrigo Gonzalo, M., Giner Santonja, G., Roudier, S. and Delgado Sancho, L.. 2015. Best Available Techniques (BAT) Reference Document for the Production of Pulp, Paper and Board. European Commission Joint Research Centre"
    },
    {
@@ -1306,12 +1306,12 @@
    }
   ],
   "n_sources": 54,
-  "n_examples": 455,
+  "n_examples": 447,
   "cross_families": {
    "heat-supply": 24,
-   "space-conditioning": 7,
    "machine-drive": 19,
    "lighting": 7,
+   "space-conditioning": 7,
    "co2-capture": 4
   }
  },
@@ -1349,7 +1349,7 @@
     "n": "20",
     "trl": "9",
     "unit": "t",
-    "guesses": 0
+    "guesses": 1
    },
    {
     "band": "Clinker production",
@@ -1359,7 +1359,7 @@
     "n": "13",
     "trl": "9",
     "unit": "t",
-    "guesses": 0
+    "guesses": 1
    },
    {
     "band": "Clinker production",
@@ -1379,7 +1379,7 @@
     "n": "13",
     "trl": "6",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Clinker production",
@@ -1389,7 +1389,7 @@
     "n": "5",
     "trl": "6",
     "unit": "t",
-    "guesses": 0
+    "guesses": 1
    },
    {
     "band": "Clinker production",
@@ -1399,7 +1399,7 @@
     "n": "0",
     "trl": "6",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Clinker production",
@@ -1409,7 +1409,7 @@
     "n": "2",
     "trl": "4-5",
     "unit": "t",
-    "guesses": 0
+    "guesses": 2
    },
    {
     "band": "Clinker production",
@@ -1489,7 +1489,7 @@
     "n": "13",
     "trl": "6",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Lime and dolime calcination",
@@ -1499,7 +1499,7 @@
     "n": "1",
     "trl": "7",
     "unit": "t",
-    "guesses": 8
+    "guesses": 11
    },
    {
     "band": "Cement binders and blending",
@@ -1549,7 +1549,7 @@
     "n": "6",
     "trl": "8",
     "unit": "t",
-    "guesses": 6
+    "guesses": 9
    },
    {
     "band": "Cement binders and blending",
@@ -1687,14 +1687,14 @@
   "n_sources": 72,
   "n_examples": 510,
   "cross_families": {
-   "space-conditioning": 7,
    "machine-drive": 19,
    "lighting": 7,
+   "space-conditioning": 7,
    "co2-capture": 8
   }
  },
  "chemicals": {
-  "rows": 135,
+  "rows": 136,
   "archetypes": 112,
   "own": 48,
   "cross": 64,
@@ -1767,7 +1767,7 @@
     "n": "5",
     "trl": "9",
     "unit": "t",
-    "guesses": 1
+    "guesses": 2
    },
    {
     "band": "Olefins (high-value chemicals)",
@@ -1967,7 +1967,7 @@
     "n": "1",
     "trl": "7",
     "unit": "t",
-    "guesses": 6
+    "guesses": 8
    },
    {
     "band": "Methanol",
@@ -1987,7 +1987,7 @@
     "n": "9",
     "trl": "9",
     "unit": "t",
-    "guesses": 0
+    "guesses": 2
    },
    {
     "band": "Methanol",
@@ -2007,7 +2007,7 @@
     "n": "39",
     "trl": "9",
     "unit": "t",
-    "guesses": 0
+    "guesses": 2
    },
    {
     "band": "Other fertilizers",
@@ -2127,13 +2127,13 @@
     "n": "14",
     "trl": "9",
     "unit": "t",
-    "guesses": 0
+    "guesses": 1
    },
    {
     "band": "Distillation",
     "archetype": "distillation-column_heat-integrated",
     "label": "Heat-integrated, progressive or divided-wall distillation",
-    "core": 2,
+    "core": 3,
     "n": "18",
     "trl": "9",
     "unit": "t",
@@ -2147,7 +2147,7 @@
     "n": "32",
     "trl": "9",
     "unit": "t",
-    "guesses": 4
+    "guesses": 5
    },
    {
     "band": "N2O abatement",
@@ -2177,7 +2177,7 @@
     "n": "3",
     "trl": "9",
     "unit": "t",
-    "guesses": 3
+    "guesses": 5
    }
   ],
   "top": [
@@ -2246,14 +2246,14 @@
   "n_examples": 883,
   "cross_families": {
    "heat-supply": 23,
-   "space-conditioning": 7,
    "machine-drive": 19,
    "lighting": 7,
+   "space-conditioning": 7,
    "co2-capture": 8
   }
  },
  "conventional-oil": {
-  "rows": 77,
+  "rows": 78,
   "archetypes": 51,
   "own": 17,
   "cross": 34,
@@ -2266,7 +2266,7 @@
     "n": "2",
     "trl": "9",
     "unit": "m",
-    "guesses": 9
+    "guesses": 10
    },
    {
     "band": "Drilling and well services: drilling (m)",
@@ -2276,7 +2276,7 @@
     "n": "1",
     "trl": "8",
     "unit": "m",
-    "guesses": 9
+    "guesses": 10
    },
    {
     "band": "Drilling and well services: drilling (m)",
@@ -2296,7 +2296,7 @@
     "n": "1",
     "trl": "9",
     "unit": "m",
-    "guesses": 5
+    "guesses": 6
    },
    {
     "band": "Drilling and well services: hydraulic work (GJ)",
@@ -2336,7 +2336,7 @@
     "n": "6",
     "trl": "9",
     "unit": "m3",
-    "guesses": 5
+    "guesses": 6
    },
    {
     "band": "Conventional oil and gas production",
@@ -2495,12 +2495,12 @@
   "n_examples": 61,
   "cross_families": {
    "heat-supply": 23,
-   "co2-capture": 8,
-   "machine-drive": 3
+   "machine-drive": 3,
+   "co2-capture": 8
   }
  },
  "oil-sands": {
-  "rows": 83,
+  "rows": 84,
   "archetypes": 60,
   "own": 29,
   "cross": 31,
@@ -2573,7 +2573,7 @@
     "n": "0",
     "trl": "9",
     "unit": "m3",
-    "guesses": 8
+    "guesses": 9
    },
    {
     "band": "Oil sands mining and extraction: bitumen (m3)",
@@ -2603,7 +2603,7 @@
     "n": "1",
     "trl": "9",
     "unit": "m3",
-    "guesses": 8
+    "guesses": 9
    },
    {
     "band": "Oil sands mining and extraction: ore (t)",
@@ -2623,7 +2623,7 @@
     "n": "12",
     "trl": "8",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Oil sands mining and extraction: ore (t)",
@@ -2633,7 +2633,7 @@
     "n": "5",
     "trl": "7-8",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Bitumen upgrading",
@@ -2653,7 +2653,7 @@
     "n": "1",
     "trl": "9",
     "unit": "m3",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Bitumen upgrading",
@@ -2663,7 +2663,7 @@
     "n": "6",
     "trl": "9",
     "unit": "m3",
-    "guesses": 0
+    "guesses": 1
    },
    {
     "band": "Bitumen upgrading",
@@ -2693,7 +2693,7 @@
     "n": "13",
     "trl": "9",
     "unit": "GJ",
-    "guesses": 0
+    "guesses": 2
    },
    {
     "band": "On-site hydrogen production",
@@ -2879,7 +2879,7 @@
     "n": "2",
     "trl": "9",
     "unit": "m",
-    "guesses": 9
+    "guesses": 10
    },
    {
     "band": "Drilling and well services: drilling (m)",
@@ -2889,7 +2889,7 @@
     "n": "1",
     "trl": "8",
     "unit": "m",
-    "guesses": 9
+    "guesses": 10
    },
    {
     "band": "Drilling and well services: drilling (m)",
@@ -2909,7 +2909,7 @@
     "n": "1",
     "trl": "9",
     "unit": "m",
-    "guesses": 5
+    "guesses": 6
    },
    {
     "band": "Drilling and well services: hydraulic work (GJ)",
@@ -2959,7 +2959,7 @@
     "n": "6",
     "trl": "9",
     "unit": "t",
-    "guesses": 2
+    "guesses": 3
    },
    {
     "band": "Conventional oil and gas production",
@@ -2969,7 +2969,7 @@
     "n": "6",
     "trl": "9",
     "unit": "m3",
-    "guesses": 5
+    "guesses": 6
    },
    {
     "band": "Conventional oil and gas production",
@@ -3029,7 +3029,7 @@
     "n": "8",
     "trl": "9",
     "unit": "1000-m3",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Natural gas processing: gas processed (1000-m3)",
@@ -3069,7 +3069,7 @@
     "n": "0",
     "trl": "9",
     "unit": "t",
-    "guesses": 2
+    "guesses": 3
    },
    {
     "band": "LNG liquefaction",
@@ -3089,7 +3089,7 @@
     "n": "9",
     "trl": "8-9",
     "unit": "t",
-    "guesses": 2
+    "guesses": 3
    },
    {
     "band": "LNG liquefaction",
@@ -3209,7 +3209,7 @@
     "n": "11",
     "trl": "9",
     "unit": "t",
-    "guesses": 5
+    "guesses": 6
    },
    {
     "band": "Flaring",
@@ -3344,7 +3344,7 @@
   }
  },
  "biofuels": {
-  "rows": 79,
+  "rows": 80,
   "archetypes": 56,
   "own": 24,
   "cross": 32,
@@ -3377,7 +3377,7 @@
     "n": "5",
     "trl": "9",
     "unit": "GJ",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Ethanol production",
@@ -3487,7 +3487,7 @@
     "n": "1",
     "trl": "5-6",
     "unit": "GJ",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)",
@@ -3693,7 +3693,7 @@
     "n": "21",
     "trl": "5",
     "unit": "GJ",
-    "guesses": 0
+    "guesses": 2
    },
    {
     "band": "Centralized hydrogen production",
@@ -3855,7 +3855,7 @@
   }
  },
  "mining": {
-  "rows": 122,
+  "rows": 123,
   "archetypes": 99,
   "own": 31,
   "cross": 68,
@@ -3868,7 +3868,7 @@
     "n": "3",
     "trl": "9",
     "unit": "t",
-    "guesses": 2
+    "guesses": 4
    },
    {
     "band": "Extraction and haulage: coal (t)",
@@ -3878,7 +3878,7 @@
     "n": "0",
     "trl": "9",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Extraction and haulage: coal (t)",
@@ -3888,7 +3888,7 @@
     "n": "2",
     "trl": "9",
     "unit": "t",
-    "guesses": 6
+    "guesses": 8
    },
    {
     "band": "Extraction and haulage: coal (t)",
@@ -3938,7 +3938,7 @@
     "n": "12",
     "trl": "8",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Extraction and haulage: ore (t)",
@@ -3948,7 +3948,7 @@
     "n": "5",
     "trl": "7-8",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Extraction and haulage: ore (t)",
@@ -3968,7 +3968,7 @@
     "n": "8",
     "trl": "9",
     "unit": "t",
-    "guesses": 7
+    "guesses": 8
    },
    {
     "band": "Mine ventilation and air heating",
@@ -4048,7 +4048,7 @@
     "n": "0",
     "trl": "9",
     "unit": "t",
-    "guesses": 8
+    "guesses": 9
    },
    {
     "band": "Mineral separation and processing: potash (K2O basis) (t)",
@@ -4058,7 +4058,7 @@
     "n": "1",
     "trl": "9",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Mineral separation and processing: potash (K2O basis) (t)",
@@ -4158,7 +4158,7 @@
     "n": "5",
     "trl": "7-9",
     "unit": "t",
-    "guesses": 7
+    "guesses": 8
    },
    {
     "band": "Coal-mine methane",
@@ -4168,7 +4168,7 @@
     "n": "11",
     "trl": "9",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    }
   ],
   "top": [
@@ -4237,14 +4237,14 @@
   "n_examples": 168,
   "cross_families": {
    "heat-supply": 23,
-   "power-generation": 12,
-   "space-conditioning": 7,
    "machine-drive": 19,
-   "lighting": 7
+   "lighting": 7,
+   "power-generation": 12,
+   "space-conditioning": 7
   }
  },
  "aluminum": {
-  "rows": 107,
+  "rows": 108,
   "archetypes": 84,
   "own": 20,
   "cross": 64,
@@ -4267,7 +4267,7 @@
     "n": "3",
     "trl": "9",
     "unit": "t",
-    "guesses": 2
+    "guesses": 3
    },
    {
     "band": "Alumina calcination",
@@ -4337,7 +4337,7 @@
     "n": "0",
     "trl": "6",
     "unit": "t",
-    "guesses": 8
+    "guesses": 9
    },
    {
     "band": "Aluminum smelting",
@@ -4347,7 +4347,7 @@
     "n": "41",
     "trl": "9",
     "unit": "t",
-    "guesses": 3
+    "guesses": 4
    },
    {
     "band": "Aluminum smelting",
@@ -4367,7 +4367,7 @@
     "n": "6",
     "trl": "4",
     "unit": "t",
-    "guesses": 3
+    "guesses": 4
    },
    {
     "band": "Aluminum smelting",
@@ -4515,15 +4515,15 @@
   "n_sources": 28,
   "n_examples": 191,
   "cross_families": {
-   "space-conditioning": 7,
-   "heat-supply": 23,
    "machine-drive": 19,
+   "heat-supply": 23,
+   "space-conditioning": 7,
    "co2-capture": 8,
    "lighting": 7
   }
  },
  "petroleum-refining": {
-  "rows": 122,
+  "rows": 123,
   "archetypes": 94,
   "own": 23,
   "cross": 71,
@@ -4556,7 +4556,7 @@
     "n": "3",
     "trl": "9",
     "unit": "GJ",
-    "guesses": 0
+    "guesses": 2
    },
    {
     "band": "Synthetic fuels: liquid fuels (m3)",
@@ -4586,7 +4586,7 @@
     "n": "4",
     "trl": "9",
     "unit": "m3",
-    "guesses": 0
+    "guesses": 1
    },
    {
     "band": "Conversion, upgrading and treating: refined petroleum products (m3)",
@@ -4666,7 +4666,7 @@
     "n": "3",
     "trl": "5",
     "unit": "m3",
-    "guesses": 7
+    "guesses": 8
    },
    {
     "band": "Conversion, upgrading and treating: sulphur recovered (t)",
@@ -4686,7 +4686,7 @@
     "n": "13",
     "trl": "9",
     "unit": "GJ",
-    "guesses": 0
+    "guesses": 2
    },
    {
     "band": "On-site hydrogen production",
@@ -4825,14 +4825,14 @@
   "n_examples": 472,
   "cross_families": {
    "heat-supply": 30,
-   "space-conditioning": 7,
    "machine-drive": 19,
    "lighting": 7,
+   "space-conditioning": 7,
    "co2-capture": 8
   }
  },
  "whole-database": {
-  "rows": 629,
+  "rows": 630,
   "archetypes": 545,
   "own": 443,
   "cross": 102,
@@ -4865,7 +4865,7 @@
     "n": "5",
     "trl": "9",
     "unit": "GJ",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Ethanol production",
@@ -4975,7 +4975,7 @@
     "n": "1",
     "trl": "5-6",
     "unit": "GJ",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)",
@@ -5125,7 +5125,7 @@
     "n": "10",
     "trl": "9",
     "unit": "1000-m3",
-    "guesses": 2
+    "guesses": 3
    },
    {
     "band": "(no connection)",
@@ -5315,7 +5315,7 @@
     "n": "4",
     "trl": "9",
     "unit": "t",
-    "guesses": 7
+    "guesses": 8
    },
    {
     "band": "(no connection)",
@@ -5355,7 +5355,7 @@
     "n": "1",
     "trl": "4",
     "unit": "t",
-    "guesses": 7
+    "guesses": 8
    },
    {
     "band": "(no connection)",
@@ -5365,7 +5365,7 @@
     "n": "19",
     "trl": "9",
     "unit": "GJ",
-    "guesses": 0
+    "guesses": 2
    },
    {
     "band": "(no connection)",
@@ -5425,7 +5425,7 @@
     "n": "2",
     "trl": "9",
     "unit": "m3",
-    "guesses": 2
+    "guesses": 3
    },
    {
     "band": "(no connection)",
@@ -5435,7 +5435,7 @@
     "n": "4",
     "trl": "9",
     "unit": "m3",
-    "guesses": 1
+    "guesses": 2
    },
    {
     "band": "(no connection)",
@@ -5445,7 +5445,7 @@
     "n": "2",
     "trl": "9",
     "unit": "m3",
-    "guesses": 1
+    "guesses": 2
    },
    {
     "band": "(no connection)",
@@ -5462,7 +5462,7 @@
     "archetype": "paper-machine_with-dryer-section",
     "label": "Paper machine with dryer section (whole papermaking)",
     "core": 2,
-    "n": "10",
+    "n": "18",
     "trl": "9",
     "unit": "t",
     "guesses": 0
@@ -5535,7 +5535,7 @@
     "n": "20",
     "trl": "9",
     "unit": "t",
-    "guesses": 0
+    "guesses": 1
    },
    {
     "band": "Clinker production",
@@ -5545,7 +5545,7 @@
     "n": "13",
     "trl": "9",
     "unit": "t",
-    "guesses": 0
+    "guesses": 1
    },
    {
     "band": "Clinker production",
@@ -5565,7 +5565,7 @@
     "n": "13",
     "trl": "6",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Clinker production",
@@ -5575,7 +5575,7 @@
     "n": "5",
     "trl": "6",
     "unit": "t",
-    "guesses": 0
+    "guesses": 1
    },
    {
     "band": "Clinker production",
@@ -5585,7 +5585,7 @@
     "n": "0",
     "trl": "6",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Clinker production",
@@ -5595,7 +5595,7 @@
     "n": "2",
     "trl": "4-5",
     "unit": "t",
-    "guesses": 0
+    "guesses": 2
    },
    {
     "band": "Clinker production",
@@ -5675,7 +5675,7 @@
     "n": "13",
     "trl": "6",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Lime and dolime calcination",
@@ -5685,7 +5685,7 @@
     "n": "1",
     "trl": "7",
     "unit": "t",
-    "guesses": 8
+    "guesses": 11
    },
    {
     "band": "Cement binders and blending",
@@ -5735,7 +5735,7 @@
     "n": "6",
     "trl": "8",
     "unit": "t",
-    "guesses": 6
+    "guesses": 9
    },
    {
     "band": "Cement binders and blending",
@@ -5865,7 +5865,7 @@
     "n": "5",
     "trl": "9",
     "unit": "t",
-    "guesses": 1
+    "guesses": 2
    },
    {
     "band": "Olefins (high-value chemicals)",
@@ -6065,7 +6065,7 @@
     "n": "1",
     "trl": "7",
     "unit": "t",
-    "guesses": 6
+    "guesses": 8
    },
    {
     "band": "Methanol",
@@ -6085,7 +6085,7 @@
     "n": "9",
     "trl": "9",
     "unit": "t",
-    "guesses": 0
+    "guesses": 2
    },
    {
     "band": "Methanol",
@@ -6105,7 +6105,7 @@
     "n": "39",
     "trl": "9",
     "unit": "t",
-    "guesses": 0
+    "guesses": 2
    },
    {
     "band": "Other fertilizers",
@@ -6225,13 +6225,13 @@
     "n": "14",
     "trl": "9",
     "unit": "t",
-    "guesses": 0
+    "guesses": 1
    },
    {
     "band": "Distillation",
     "archetype": "distillation-column_heat-integrated",
     "label": "Heat-integrated, progressive or divided-wall distillation",
-    "core": 2,
+    "core": 3,
     "n": "18",
     "trl": "9",
     "unit": "t",
@@ -6245,7 +6245,7 @@
     "n": "32",
     "trl": "9",
     "unit": "t",
-    "guesses": 4
+    "guesses": 5
    },
    {
     "band": "N2O abatement",
@@ -6275,7 +6275,7 @@
     "n": "3",
     "trl": "9",
     "unit": "t",
-    "guesses": 3
+    "guesses": 5
    },
    {
     "band": "Petrochemical feedstock",
@@ -6315,7 +6315,7 @@
     "n": "14",
     "trl": "9",
     "unit": "GJ",
-    "guesses": 1
+    "guesses": 2
    },
    {
     "band": "Cooking, pasteurizing and sterilizing",
@@ -6485,7 +6485,7 @@
     "n": "0",
     "trl": "9",
     "unit": "t",
-    "guesses": 9
+    "guesses": 10
    },
    {
     "band": "Drying and curing",
@@ -6505,7 +6505,7 @@
     "n": "1",
     "trl": "9",
     "unit": "t",
-    "guesses": 8
+    "guesses": 9
    },
    {
     "band": "Drying and curing",
@@ -6545,7 +6545,7 @@
     "n": "3",
     "trl": "9",
     "unit": "t",
-    "guesses": 7
+    "guesses": 8
    },
    {
     "band": "Glass melting",
@@ -6575,7 +6575,7 @@
     "n": "3",
     "trl": "7",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Glass melting",
@@ -6595,7 +6595,7 @@
     "n": "2",
     "trl": "4-7",
     "unit": "t",
-    "guesses": 8
+    "guesses": 9
    },
    {
     "band": "Glass forming and finishing",
@@ -6655,7 +6655,7 @@
     "n": "0",
     "trl": "9",
     "unit": "t",
-    "guesses": 8
+    "guesses": 9
    },
    {
     "band": "Ceramic firing",
@@ -6705,7 +6705,7 @@
     "n": "1",
     "trl": "5-7",
     "unit": "t",
-    "guesses": 8
+    "guesses": 9
    },
    {
     "band": "Oxygen supply",
@@ -6745,7 +6745,7 @@
     "n": "21",
     "trl": "5",
     "unit": "GJ",
-    "guesses": 0
+    "guesses": 2
    },
    {
     "band": "Centralized hydrogen production",
@@ -6955,7 +6955,7 @@
     "n": "17",
     "trl": "9",
     "unit": "t",
-    "guesses": 4
+    "guesses": 5
    },
    {
     "band": "Ironmaking: iron (t)",
@@ -6965,7 +6965,7 @@
     "n": "7",
     "trl": "7",
     "unit": "t",
-    "guesses": 6
+    "guesses": 9
    },
    {
     "band": "Ironmaking: iron (t)",
@@ -7245,7 +7245,7 @@
     "n": "36",
     "trl": "9",
     "unit": "t",
-    "guesses": 1
+    "guesses": 2
    },
    {
     "band": "Hot and cold rolling",
@@ -7265,7 +7265,7 @@
     "n": "4",
     "trl": "9",
     "unit": "t",
-    "guesses": 1
+    "guesses": 2
    },
    {
     "band": "Annealing and coating",
@@ -7285,7 +7285,7 @@
     "n": "4",
     "trl": "9",
     "unit": "t",
-    "guesses": 1
+    "guesses": 2
    },
    {
     "band": "Annealing and coating",
@@ -7375,7 +7375,7 @@
     "n": "3",
     "trl": "9",
     "unit": "t",
-    "guesses": 2
+    "guesses": 4
    },
    {
     "band": "Extraction and haulage: coal (t)",
@@ -7385,7 +7385,7 @@
     "n": "0",
     "trl": "9",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Extraction and haulage: coal (t)",
@@ -7395,7 +7395,7 @@
     "n": "2",
     "trl": "9",
     "unit": "t",
-    "guesses": 6
+    "guesses": 8
    },
    {
     "band": "Extraction and haulage: coal (t)",
@@ -7445,7 +7445,7 @@
     "n": "12",
     "trl": "8",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Extraction and haulage: ore (t)",
@@ -7455,7 +7455,7 @@
     "n": "5",
     "trl": "7-8",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Extraction and haulage: ore (t)",
@@ -7475,7 +7475,7 @@
     "n": "8",
     "trl": "9",
     "unit": "t",
-    "guesses": 7
+    "guesses": 8
    },
    {
     "band": "Mine ventilation and air heating",
@@ -7555,7 +7555,7 @@
     "n": "0",
     "trl": "9",
     "unit": "t",
-    "guesses": 8
+    "guesses": 9
    },
    {
     "band": "Mineral separation and processing: potash (K2O basis) (t)",
@@ -7565,7 +7565,7 @@
     "n": "1",
     "trl": "9",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Mineral separation and processing: potash (K2O basis) (t)",
@@ -7665,7 +7665,7 @@
     "n": "5",
     "trl": "7-9",
     "unit": "t",
-    "guesses": 7
+    "guesses": 8
    },
    {
     "band": "Coal-mine methane",
@@ -7675,7 +7675,7 @@
     "n": "11",
     "trl": "9",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Alumina digestion",
@@ -7695,7 +7695,7 @@
     "n": "3",
     "trl": "9",
     "unit": "t",
-    "guesses": 2
+    "guesses": 3
    },
    {
     "band": "Alumina calcination",
@@ -7765,7 +7765,7 @@
     "n": "0",
     "trl": "6",
     "unit": "t",
-    "guesses": 8
+    "guesses": 9
    },
    {
     "band": "Aluminum smelting",
@@ -7775,7 +7775,7 @@
     "n": "41",
     "trl": "9",
     "unit": "t",
-    "guesses": 3
+    "guesses": 4
    },
    {
     "band": "Aluminum smelting",
@@ -7795,7 +7795,7 @@
     "n": "6",
     "trl": "4",
     "unit": "t",
-    "guesses": 3
+    "guesses": 4
    },
    {
     "band": "Aluminum smelting",
@@ -7815,7 +7815,7 @@
     "n": "6",
     "trl": "9",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Fuel-fired roasting, smelting and refining: metal (t)",
@@ -7835,7 +7835,7 @@
     "n": "2",
     "trl": "9",
     "unit": "t",
-    "guesses": 8
+    "guesses": 11
    },
    {
     "band": "Fuel-fired roasting, smelting and refining: metal (t)",
@@ -7855,7 +7855,7 @@
     "n": "5",
     "trl": "9",
     "unit": "t",
-    "guesses": 5
+    "guesses": 6
    },
    {
     "band": "Fuel-fired roasting, smelting and refining: metal (t)",
@@ -7875,7 +7875,7 @@
     "n": "6",
     "trl": "9",
     "unit": "t",
-    "guesses": 8
+    "guesses": 9
    },
    {
     "band": "Fuel-fired roasting, smelting and refining: metal (t)",
@@ -7935,7 +7935,7 @@
     "n": "0",
     "trl": "9",
     "unit": "t",
-    "guesses": 8
+    "guesses": 9
    },
    {
     "band": "Electric smelting (silicon, ferroalloys, titanium slag)",
@@ -7945,7 +7945,7 @@
     "n": "1",
     "trl": "6-7",
     "unit": "t",
-    "guesses": 8
+    "guesses": 9
    },
    {
     "band": "Electric smelting (silicon, ferroalloys, titanium slag)",
@@ -7955,7 +7955,7 @@
     "n": "4",
     "trl": "9",
     "unit": "t",
-    "guesses": 8
+    "guesses": 9
    },
    {
     "band": "Electric smelting (silicon, ferroalloys, titanium slag)",
@@ -7965,7 +7965,7 @@
     "n": "1",
     "trl": "8",
     "unit": "t",
-    "guesses": 8
+    "guesses": 9
    },
    {
     "band": "Leaching and electrowinning",
@@ -7985,7 +7985,7 @@
     "n": "8",
     "trl": "9",
     "unit": "t",
-    "guesses": 4
+    "guesses": 5
    },
    {
     "band": "Leaching and electrowinning",
@@ -8135,7 +8135,7 @@
     "n": "2",
     "trl": "9",
     "unit": "m",
-    "guesses": 9
+    "guesses": 10
    },
    {
     "band": "Drilling and well services: drilling (m)",
@@ -8145,7 +8145,7 @@
     "n": "1",
     "trl": "8",
     "unit": "m",
-    "guesses": 9
+    "guesses": 10
    },
    {
     "band": "Drilling and well services: drilling (m)",
@@ -8165,7 +8165,7 @@
     "n": "1",
     "trl": "9",
     "unit": "m",
-    "guesses": 5
+    "guesses": 6
    },
    {
     "band": "Drilling and well services: hydraulic work (GJ)",
@@ -8215,7 +8215,7 @@
     "n": "6",
     "trl": "9",
     "unit": "t",
-    "guesses": 2
+    "guesses": 3
    },
    {
     "band": "Conventional oil and gas production",
@@ -8225,7 +8225,7 @@
     "n": "6",
     "trl": "9",
     "unit": "m3",
-    "guesses": 5
+    "guesses": 6
    },
    {
     "band": "Conventional oil and gas production",
@@ -8295,7 +8295,7 @@
     "n": "8",
     "trl": "9",
     "unit": "1000-m3",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Natural gas processing: gas processed (1000-m3)",
@@ -8385,7 +8385,7 @@
     "n": "0",
     "trl": "9",
     "unit": "m3",
-    "guesses": 8
+    "guesses": 9
    },
    {
     "band": "Oil sands mining and extraction: bitumen (m3)",
@@ -8415,7 +8415,7 @@
     "n": "1",
     "trl": "9",
     "unit": "m3",
-    "guesses": 8
+    "guesses": 9
    },
    {
     "band": "Oil sands mining and extraction: ore (t)",
@@ -8435,7 +8435,7 @@
     "n": "12",
     "trl": "8",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Oil sands mining and extraction: ore (t)",
@@ -8445,7 +8445,7 @@
     "n": "5",
     "trl": "7-8",
     "unit": "t",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Bitumen upgrading",
@@ -8465,7 +8465,7 @@
     "n": "1",
     "trl": "9",
     "unit": "m3",
-    "guesses": 6
+    "guesses": 7
    },
    {
     "band": "Bitumen upgrading",
@@ -8475,7 +8475,7 @@
     "n": "6",
     "trl": "9",
     "unit": "m3",
-    "guesses": 0
+    "guesses": 1
    },
    {
     "band": "Bitumen upgrading",
@@ -8505,7 +8505,7 @@
     "n": "13",
     "trl": "9",
     "unit": "GJ",
-    "guesses": 0
+    "guesses": 2
    },
    {
     "band": "On-site hydrogen production",
@@ -8655,7 +8655,7 @@
     "n": "0",
     "trl": "9",
     "unit": "t",
-    "guesses": 2
+    "guesses": 3
    },
    {
     "band": "LNG liquefaction",
@@ -8675,7 +8675,7 @@
     "n": "9",
     "trl": "8-9",
     "unit": "t",
-    "guesses": 2
+    "guesses": 3
    },
    {
     "band": "LNG liquefaction",
@@ -8725,7 +8725,7 @@
     "n": "3",
     "trl": "9",
     "unit": "1000-m3",
-    "guesses": 8
+    "guesses": 9
    },
    {
     "band": "Natural gas transmission and distribution: gas transported 1000 km (1000-m3)",
@@ -8845,7 +8845,7 @@
     "n": "11",
     "trl": "9",
     "unit": "t",
-    "guesses": 5
+    "guesses": 6
    },
    {
     "band": "Flaring",
@@ -8955,7 +8955,7 @@
     "n": "3",
     "trl": "9",
     "unit": "GJ",
-    "guesses": 0
+    "guesses": 2
    },
    {
     "band": "Synthetic fuels: liquid fuels (m3)",
@@ -8985,7 +8985,7 @@
     "n": "4",
     "trl": "9",
     "unit": "m3",
-    "guesses": 0
+    "guesses": 1
    },
    {
     "band": "Conversion, upgrading and treating: refined petroleum products (m3)",
@@ -9065,7 +9065,7 @@
     "n": "3",
     "trl": "5",
     "unit": "m3",
-    "guesses": 7
+    "guesses": 8
    },
    {
     "band": "Conversion, upgrading and treating: sulphur recovered (t)",
@@ -9111,7 +9111,7 @@
     "band": "Chemical pulping and bleaching",
     "archetype": "digester_sulphite",
     "label": "Sulphite chemical pulping",
-    "core": 1,
+    "core": 0,
     "n": "4",
     "trl": "9",
     "unit": "t",
@@ -9285,7 +9285,7 @@
     "n": "24",
     "trl": "9",
     "unit": "t",
-    "guesses": 0
+    "guesses": 1
    },
    {
     "band": "Lime kiln",
@@ -9322,7 +9322,7 @@
     "archetype": "paper-machine",
     "label": "Paper machine (forming and press sections)",
     "core": 2,
-    "n": "22",
+    "n": "14",
     "trl": "9",
     "unit": "t",
     "guesses": 2
@@ -9395,7 +9395,7 @@
     "n": "2",
     "trl": "9",
     "unit": "t",
-    "guesses": 7
+    "guesses": 8
    },
    {
     "band": "Paper and pulp drying",
@@ -9673,22 +9673,22 @@
   "n_sources": 422,
   "n_examples": 5601,
   "cross_families": {
-   "space-conditioning": 7,
+   "mobile-equipment": 6,
    "machine-drive": 23,
+   "co2-capture": 13,
    "heat-supply": 33,
    "power-generation": 13,
-   "lighting": 7,
-   "co2-capture": 13,
-   "mobile-equipment": 6
+   "space-conditioning": 7,
+   "lighting": 7
   }
  },
  "_totals": {
   "archetypes": 545,
   "core": {
-   "0": 139,
-   "1": 111,
-   "2": 92,
-   "3": 65,
+   "0": 140,
+   "1": 110,
+   "2": 91,
+   "3": 66,
    "4": 53,
    "5": 40,
    "6": 40,

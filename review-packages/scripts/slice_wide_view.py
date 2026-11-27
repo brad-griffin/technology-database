@@ -131,13 +131,16 @@ SECTOR_FAMILY = {"breweries": "food-and-beverage", "steel": "iron-and-steel", "p
                  "oil-sands": "oil-and-gas", "natural-gas": "oil-and-gas", "biofuels": "biofuels",
                  "hydrogen": "hydrogen", "mining": "mining", "aluminum": "non-ferrous-metals",
                  "petroleum-refining": "petroleum-refining"}
-SPLIT = (("energy-requests", "specific-energy-consumption",
-          "Energy use by carrier, per product-unit, for the same rows as the archetypes sheet. The all-carrier "
-          "total is on the archetypes sheet. Do not add the columns up: fuel is the sum of the named fuels beside it."),
+# the workbook shows these sheets' columns without the shared prefix (Brad 2026-11-27):
+# energy-requests and feedstock-requests by carrier, emissions-produced by type and species;
+# column-legend.csv keeps the full names, so the legend strips the prefix to match
+SPLIT = (("energy-requests", "specific-energy-consumption_",
+          "The fuels and electricity each archetype uses directly, per product-unit, for the same rows as the "
+          "archetypes sheet. Steam and heat it buys are on the service-requests sheet."),
          ("emissions-produced", "emissions-",
-          "Emissions by type and species, per product-unit, for the same rows as the archetypes sheet. "
-          "CO2-equivalent totals are on the archetypes sheet."),
-         ("feedstock-requests", "feedstock-consumption",
+          "Emissions by type and species, per product-unit, for the same rows as the archetypes sheet, totals "
+          "first. The CO2-equivalent columns on the archetypes sheet are these species at AR5 GWPs."),
+         ("feedstock-requests", "feedstock-consumption_",
           "Feedstock use by carrier (feed whose energy ends up in the product, not counted as energy use), "
           "per product-unit, for the same rows as the archetypes sheet."))
 IDENTITY_COLS = 5        # A spacer, archetype, label, product-unit, product
@@ -258,7 +261,7 @@ def legend_sheet(wb, sheets):
         elif r["sheet"] == "carriers-species":
             for name, prefix, _ in SPLIT:
                 if r["column"].startswith(prefix):
-                    rows.append(dict(r, sheet=name))
+                    rows.append(dict(r, sheet=name, column=r["column"][len(prefix):]))
     # only the columns the package's sheets still show
     shown = {n: {c.value for c in wb[n][HEAD_ROW] if c.value} for n in sheets if n in wb.sheetnames}
     rows = [r for r in rows if r["column"] in shown.get(r["sheet"], set())]
@@ -282,12 +285,21 @@ def legend_sheet(wb, sheets):
     ws.sheet_view.zoomScale = 75
 
 
+def _find(ws, start):
+    """The first row whose column B starts with `start` (the main readme grows; Brad 2026-11-27)."""
+    for r in range(1, ws.max_row + 1):
+        if str(ws.cell(r, 2).value or "").startswith(start):
+            return r
+    return None
+
+
 def readme(ws, package, title, build, sheets, n_rows, n_arch):
-    # the main readme's sheet list and CSV section start at row 29; the package
-    # writes its own sheet list there (merged paragraph rows unmerged first)
-    for m in [m for m in ws.merged_cells.ranges if m.min_row >= 29]:
+    # the main readme's sheet list and CSV section start at its "Sheets" heading; the
+    # package writes its own sheet list there (merged paragraph rows unmerged first)
+    top = _find(ws, "Sheets") or 29
+    for m in [m for m in ws.merged_cells.ranges if m.min_row >= top]:
         ws.unmerge_cells(str(m))
-    for row in ws.iter_rows(min_row=29, max_row=ws.max_row):
+    for row in ws.iter_rows(min_row=top, max_row=ws.max_row):
         for c in row:
             c.value = None
     ws["B2"].value = f"Technology database review package: {title}"
@@ -296,27 +308,33 @@ def readme(ws, package, title, build, sheets, n_rows, n_arch):
                       "end uses appears under each). Write comments in the reviewer-comment column of "
                       "the archetypes sheet, and see the reviewer guide for what to check.")
     ws["B4"].alignment = Alignment(wrap_text=True, vertical="top")
-    ws["B12"].value = "Hover over a column heading for its definition, or see the column-legend sheet."
-    if str(ws["B17"].value or "").startswith("The bands break sorting"):
-        ws["B17"].value = ("The bands break sorting and filtering, so the sheets are for reading. Ask us if you "
-                           "would like the values as flat tables.")
-    if package in SECTOR_FAMILY and ws["B15"].value:
-        ws["B15"].value = ("In this file the sector's own family is the top band, followed by the shared services "
-                           "and any other families. " + ws["B15"].value)
-    bold = copy.copy(ws["B19"]._style)
-    ws["B29"].value, ws["B29"]._style = "Sheets", bold
-    notes = {"archetypes": "One row per archetype in each end use: the main parameters, with the reviewer-comment column.",
+    r = _find(ws, "Hover over")
+    if r:
+        ws.cell(r, 2).value = "Hover over a column heading for its definition, or see the column-legend sheet."
+    r = _find(ws, "The bands break sorting")
+    if r:
+        ws.cell(r, 2).value = ("The bands break sorting and filtering, so the sheets are for reading. Ask us if "
+                               "you would like the values as flat tables.")
+    r = _find(ws, "The banded sheets run by family")
+    if package in SECTOR_FAMILY and r:
+        ws.cell(r, 2).value = ("In this file the sector's own family is the top band, followed by the shared "
+                               "services and any other families. " + ws.cell(r, 2).value)
+    r = _find(ws, "The same tables without any fill")
+    if r:
+        ws.cell(r, 2).value = None                  # the CSVs are not in the package
+    bold = copy.copy(ws.cell(_find(ws, "Bands") or 19, 2)._style)
+    ws.cell(top, 2).value, ws.cell(top, 2)._style = "Sheets", bold
+    notes = {"archetypes": "One row per archetype in each end use: the main parameters, with energy-delivered (all the energy delivered to the unit) and the reviewer-comment column.",
              "column-legend": "Every column, its group, unit, and definition.",
-             "service-requests": "What each archetype asks of other nodes per unit of its product (an intermediate such as clinker, oxygen, or CO2 sent to capture), for the same rows: how archetypes stack.",
+             "service-requests": "What each archetype asks of other nodes per unit of its product: the steam and heat it buys, and intermediates such as clinker, oxygen, or CO2 sent to capture, for the same rows: how archetypes stack.",
              "feedstock-requests": "Feedstock use by carrier, for the same rows.",
-             "energy-requests": "Energy use by carrier, for the same rows.",
-             "energy-produced": "Each archetype's product and its energy content, then heat delivered and rejected, then electricity and fuels made on the side, per unit of the product, for the same rows.",
-             "emissions-produced": "Emissions by type and species, for the same rows.",
+             "energy-requests": "The fuels and electricity each archetype uses directly, by carrier, for the same rows.",
+             "energy-produced": "Each archetype's product and its energy content, then the heat it delivers, the waste heat worth recovering, and all the heat it rejects, then electricity and fuels made on the side, per unit of the product, for the same rows.",
+             "emissions-produced": "Emissions by type and species, totals first, for the same rows.",
              "source-list": "Every source in the database, by the family it informs."}
     for i, s in enumerate(sheets):
-        ws.cell(30 + i, 2).value = s
-        ws.cell(30 + i, 3).value = notes[s]
-
+        ws.cell(top + 1 + i, 2).value = s
+        ws.cell(top + 1 + i, 3).value = notes[s]
 
 
 def tidy_panes(ws):
@@ -382,10 +400,11 @@ def main(package, build):
     insert_comment_column(wa)
     wb["archetypes"]["B1"].value = None           # the comment column; the banner moved to C1
     wb["archetypes"]["C1"].value = ("One row per archetype in each end use it serves, with the heat its process needs. Capacity "
-                                    "is in the unit named in capacity-unit. What it asks of other nodes, its feedstocks, "
-                                    "and its energy by carrier are on the service-requests, feedstock-requests, and "
-                                    "energy-requests sheets; the energy it produces and its emissions on the "
-                                    "energy-produced and emissions-produced sheets.")
+                                    "is in the unit named in capacity-unit. energy-delivered is all the energy delivered "
+                                    "to the unit: the fuels and electricity it uses directly (energy-requests sheet) plus "
+                                    "the steam and heat it buys (service-requests sheet), each GJ once. Its feedstocks, the "
+                                    "energy it produces, and its emissions by species are on the feedstock-requests, "
+                                    "energy-produced, and emissions-produced sheets.")
     n_req = sum(1 for j in range(IDENTITY_COLS + 1, sr.max_column + 1) if sr.cell(HEAD_ROW, j).value)
     shown = [w for w in WIDE if w != "service-requests" or n_req]
     if not n_req:

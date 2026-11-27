@@ -113,6 +113,7 @@ resistance-heater_hvac,HVAC heating
 separator_clarifier,Effluent treatment
 separator_membrane-bioreactor,Effluent treatment
 solar-collector,"Heat, low temperature (< 150 degC)"
+solar-collector,"Heat, medium temperature (150-400 degC)"
 solar-concentrator_line-focus,"Heat, high temperature (> 400 degC)"
 solar-concentrator_line-focus,"Heat, low temperature (< 150 degC)"
 solar-concentrator_line-focus,"Heat, medium temperature (150-400 degC)"

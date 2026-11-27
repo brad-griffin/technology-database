@@ -108,6 +108,7 @@ separator_gravity-magnetic,Mineral separation and processing: concentrate (t)
 separator_ore-sorting,Crushing and grinding
 separator_thickening-filtration,Water and tailings management
 solar-collector,"Heat, low temperature (< 150 degC)"
+solar-collector,"Heat, medium temperature (150-400 degC)"
 solar-concentrator_line-focus,"Heat, high temperature (> 400 degC)"
 solar-concentrator_line-focus,"Heat, low temperature (< 150 degC)"
 solar-concentrator_line-focus,"Heat, medium temperature (150-400 degC)"

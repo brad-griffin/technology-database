@@ -484,7 +484,7 @@ SECTORS_MORE = {
                 "The Söderberg paste plant and the chloride cell are kept as reference values only. The paste plant "
                 "has no sourced values and is small, and the chloride cell needs aluminum chloride, which no "
                 "process in the model makes.",
-                "Process emissions include perfluorocarbons, kept by species rather than as CO2-equivalent.",
+                "Process emissions include perfluorocarbons, kept by species on the emissions-produced sheet and summed at AR5 GWPs in the CO2-equivalent columns of the archetypes sheet.",
                 "The value of smelter power modulation (varying amperage to follow the grid) is not represented.",
             ]),
             ("Whole refinery", [

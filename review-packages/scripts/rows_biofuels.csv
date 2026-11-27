@@ -65,6 +65,7 @@ reactor_torrefaction,Solid biofuels (pellets)
 reciprocating-engine_chp,"Heat, low temperature (< 150 degC)"
 reciprocating-engine_chp,"Heat, medium temperature (150-400 degC)"
 solar-collector,"Heat, low temperature (< 150 degC)"
+solar-collector,"Heat, medium temperature (150-400 degC)"
 solar-concentrator_line-focus,"Heat, high temperature (> 400 degC)"
 solar-concentrator_line-focus,"Heat, low temperature (< 150 degC)"
 solar-concentrator_line-focus,"Heat, medium temperature (150-400 degC)"
