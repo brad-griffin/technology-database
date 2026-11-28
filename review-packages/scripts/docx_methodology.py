@@ -286,8 +286,10 @@ BODY = [('h1', '1. What the database is'),
    'species at AR5 100-year GWPs (CH4 28, N2O 265, SF6 23,500, CF4 6,630, C2F6 11,100), the values Canada\'s '
    'National Inventory Report uses; where a source gives only CO2-eq, it is read as CO2. Combustion CO2 is '
    'calculated for every archetype from the fuels it burns (zero where it burns no fossil fuel); where a source '
-   'gives only a total, the total is split by a judged process share. On a capture variant, total emissions are net; total plus captured '
-   "equals the host's gross. Biogenic CO2 is recorded apart from fossil CO2. Every archetype's CO2 is "
+   'gives only a total, the total is split by a judged process share. For every archetype and gas, total = '
+   'combustion + process - captured, so on a capture variant the total is net of the CO2 it captures (shown on '
+   'the archetypes sheet), and a capture unit, whose product is the CO2 it captures, has a negative total. '
+   "Biogenic CO2 is recorded apart from fossil CO2, and a biogenic stream captured (fermentation CO2) comes off it, not the fossil total. Every archetype's CO2 is "
    'checked against a carbon balance: the fossil carbon in its fuels and feedstocks, less the carbon in its '
    'product and the CO2 captured. Where a sourced total is clearly wrong, it is corrected or replaced with '
    'the balance.',

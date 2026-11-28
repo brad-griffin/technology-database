@@ -263,5 +263,35 @@ Rebuilt on 2026-11-27 from this build: all 14 packages, their Word documents, an
 `response_navius_2026-11-25.xlsx` (revised 2026-11-27): the energy-demand answer now describes energy-delivered, steam and heat as service requests, and the planned machine-drive requests; the heat-pump answer notes the recoverable waste heat on the energy-produced sheet.
 
 ### Still open
-- The machine-drive requests (all five footprint end uses as a split of existing electricity) are not yet built.
+- The machine-drive requests are now built (see below); Brad still needs to review the two judgement files.
 - Waste heat is not judged for reactors, separators, blast furnaces, mining and mobile equipment, and other classes whose losses a share cannot describe.
+
+## Machine-drive requests (Brad, 2026-11-27)
+Brad's ruling: split each archetype's electricity, and confirm the electricity scope for every archetype where the split applies.
+
+- The split uses the MECS 2018 footprint shares (`doe_2021_001`) for pumps, fans, compressed air, materials handling, and materials processing, with a judged machine share by sector (`reference/machine-drive-share.csv`).
+- Each request is useful output: 40% for pumps and fans, 6.4% for compressed air, and shaft work at 90.6% for materials handling and processing.
+- `reference/machine-drive-request.csv` records the scope ruling for each archetype with electricity: 182 take all five end uses, 26 take all but materials processing, and 150 take none. Each row gives the scope and its basis.
+- Capture variants take their host's split, or none where the host has none.
+- The energy-delivered total does not change. The service-requests sheet gains a machine-drive-electricity column (the electricity equivalent of each request), and the readme and banners explain it (`pipeline/machine_drive.py`).
+
+## Emissions identity and capture (Brad, 2026-11-27)
+Brad found emissions-total smaller than combustion plus process on some archetypes (boiler_oxy-fuel) and missing on others with combustion. The build now enforces, for every archetype and gas, **total = combustion + process - captured** (`emission_identity` in `build.py`).
+
+- The CO2 captured now appears on the archetypes sheet, so a capture variant's net total can be checked against its parts.
+- 349 totals written from their parts; 10 totals that disagreed set to their parts (the note keeps the old value); 14 process values set as the remainder where a source gave only combustion and a larger total; 2 sets of parts scaled to a total balanced by `carbon-balance-fix.csv`.
+- Capture units capture 1 t of CO2 per t of product, so their total is negative (capture-unit_amine: -0.81 t/t).
+- Biogenic captures come off emissions-biomass, not the fossil total (fermenter_grain-dry-mill_ccs-concentrated, boiler_recovery_ccs-diffuse, and gasifier_biomass-fischer-tropsch_ccs-concentrated).
+- Build check: CO2-eq written for 357 cells, 0 cells differ from the species sum, and no CO2-eq total is missing.
+
+### Fixes found on the way
+- **Double counting of non-CO2 gases**: a total given only as CO2-eq was read as CO2 even where the parts carried N2O or CH4 (nitric acid, thermal-N2O abatement, and coal mines). `fill.py` now subtracts the parts' other gases first. Nitric acid is now 1.325 t CO2-eq/t.
+- **Coal-to-methanol carbon balance** counted process CO2 twice. The balance now takes process CO2 from the fuel carbon (`process-from-fuel`): 0.43 + 2.45 = 2.885 t/t; the capture variant is 0.685 t/t. Carbon-balance exceedances fell from 13 to 7.
+- **Aromatics extraction**: a central of 0.09 t CO2-eq/t (range 0.09-0.19, `boulamanti_2017_001`) for process emissions, so the total is 0.108 t/t.
+- **Amine sweetening**: the host had no process CO2, so its capture variant had nothing to capture. A judged 0.04 t/1000 m3 (0.01-0.15) gives the variant a net 0.002.
+- **Fermenter capture variant**: the biogenic captured CO2 was set against the fossil total; it now comes off emissions-biomass.
+- **Blast furnace (efficiency-moderate)**: 0.44 + 0.67 = 1.11 t/t after the parts were scaled to the balanced total.
+
+### Review packages
+Rebuilt on 2026-11-27 from the 22:55 build: all 14 packages, their Word documents, and the three zips. The methodology summary now states the identity, the capture-unit sign, and the biogenic rule.
+
