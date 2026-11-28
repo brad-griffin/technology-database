@@ -326,7 +326,7 @@ def readme(ws, package, title, build, sheets, n_rows, n_arch):
     ws.cell(top, 2).value, ws.cell(top, 2)._style = "Sheets", bold
     notes = {"archetypes": "One row per archetype in each end use: the main parameters, with energy-delivered (all the energy delivered to the unit) and the reviewer-comment column.",
              "column-legend": "Every column, its group, unit, and definition.",
-             "service-requests": "What each archetype asks of other nodes per unit of its product: the steam and heat it buys, and intermediates such as clinker, oxygen, or CO2 sent to capture, for the same rows: how archetypes stack.",
+             "service-requests": "What each archetype asks of other nodes per unit of its product: the steam and heat it buys, the machine drive split out of its electricity (pumps, fans, compressed air, materials handling and processing), and intermediates such as clinker, oxygen, or CO2 sent to capture, for the same rows: how archetypes stack.",
              "feedstock-requests": "Feedstock use by carrier, for the same rows.",
              "energy-requests": "The fuels and electricity each archetype uses directly, by carrier, for the same rows.",
              "energy-produced": "Each archetype's product and its energy content, then the heat it delivers, the waste heat worth recovering, and all the heat it rejects, then electricity and fuels made on the side, per unit of the product, for the same rows.",
@@ -402,7 +402,7 @@ def main(package, build):
     wb["archetypes"]["C1"].value = ("One row per archetype in each end use it serves, with the heat its process needs. Capacity "
                                     "is in the unit named in capacity-unit. energy-delivered is all the energy delivered "
                                     "to the unit: the fuels and electricity it uses directly (energy-requests sheet) plus "
-                                    "the steam and heat it buys (service-requests sheet), each GJ once. Its feedstocks, the "
+                                    "the steam, heat, and machine drive it asks of other nodes (service-requests sheet), each GJ once. Its feedstocks, the "
                                     "energy it produces, and its emissions by species are on the feedstock-requests, "
                                     "energy-produced, and emissions-produced sheets.")
     n_req = sum(1 for j in range(IDENTITY_COLS + 1, sr.max_column + 1) if sr.cell(HEAD_ROW, j).value)

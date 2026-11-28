@@ -201,9 +201,9 @@
   "n_sources": 22,
   "n_examples": 141,
   "cross_families": {
+   "space-conditioning": 7,
    "heat-supply": 24,
    "lighting": 7,
-   "space-conditioning": 7,
    "machine-drive": 3
   }
  },
@@ -819,10 +819,10 @@
   "n_sources": 87,
   "n_examples": 881,
   "cross_families": {
-   "heat-supply": 23,
    "machine-drive": 19,
-   "lighting": 7,
    "space-conditioning": 7,
+   "heat-supply": 23,
+   "lighting": 7,
    "co2-capture": 8
   }
  },
@@ -1308,10 +1308,10 @@
   "n_sources": 54,
   "n_examples": 447,
   "cross_families": {
-   "heat-supply": 24,
    "machine-drive": 19,
-   "lighting": 7,
    "space-conditioning": 7,
+   "heat-supply": 24,
+   "lighting": 7,
    "co2-capture": 4
   }
  },
@@ -1688,8 +1688,8 @@
   "n_examples": 510,
   "cross_families": {
    "machine-drive": 19,
-   "lighting": 7,
    "space-conditioning": 7,
+   "lighting": 7,
    "co2-capture": 8
   }
  },
@@ -2245,10 +2245,10 @@
   "n_sources": 82,
   "n_examples": 883,
   "cross_families": {
-   "heat-supply": 23,
    "machine-drive": 19,
-   "lighting": 7,
    "space-conditioning": 7,
+   "heat-supply": 23,
+   "lighting": 7,
    "co2-capture": 8
   }
  },
@@ -2495,8 +2495,8 @@
   "n_examples": 61,
   "cross_families": {
    "heat-supply": 23,
-   "machine-drive": 3,
-   "co2-capture": 8
+   "co2-capture": 8,
+   "machine-drive": 3
   }
  },
  "oil-sands": {
@@ -3337,10 +3337,10 @@
   "n_sources": 50,
   "n_examples": 822,
   "cross_families": {
-   "mobile-equipment": 6,
    "machine-drive": 10,
-   "co2-capture": 8,
-   "heat-supply": 5
+   "heat-supply": 5,
+   "mobile-equipment": 6,
+   "co2-capture": 8
   }
  },
  "biofuels": {
@@ -4236,11 +4236,11 @@
   "n_sources": 43,
   "n_examples": 168,
   "cross_families": {
-   "heat-supply": 23,
    "machine-drive": 19,
+   "space-conditioning": 7,
+   "heat-supply": 23,
    "lighting": 7,
-   "power-generation": 12,
-   "space-conditioning": 7
+   "power-generation": 12
   }
  },
  "aluminum": {
@@ -4515,11 +4515,11 @@
   "n_sources": 28,
   "n_examples": 191,
   "cross_families": {
-   "machine-drive": 19,
    "heat-supply": 23,
-   "space-conditioning": 7,
+   "lighting": 7,
+   "machine-drive": 19,
    "co2-capture": 8,
-   "lighting": 7
+   "space-conditioning": 7
   }
  },
  "petroleum-refining": {
@@ -4824,10 +4824,10 @@
   "n_sources": 70,
   "n_examples": 472,
   "cross_families": {
-   "heat-supply": 30,
    "machine-drive": 19,
-   "lighting": 7,
    "space-conditioning": 7,
+   "heat-supply": 30,
+   "lighting": 7,
    "co2-capture": 8
   }
  },
@@ -9673,13 +9673,13 @@
   "n_sources": 422,
   "n_examples": 5601,
   "cross_families": {
-   "mobile-equipment": 6,
-   "machine-drive": 23,
-   "co2-capture": 13,
    "heat-supply": 33,
+   "mobile-equipment": 6,
    "power-generation": 13,
+   "co2-capture": 13,
    "space-conditioning": 7,
-   "lighting": 7
+   "lighting": 7,
+   "machine-drive": 23
   }
  },
  "_totals": {

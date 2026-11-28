@@ -360,12 +360,19 @@ BODY = [('h1', '1. What the database is'),
    'the rest are filled, not applicable, or missing. `n-examples` counts the examples behind the archetype.',
    '**Service requests** are on the `service-requests` sheet, one row per archetype like the others: '
    'what each archetype asks of other nodes per unit of its product: the steam and heat it buys from its '
-   'sector\'s steam or heat node, and intermediates such as clinker for a cement, oxygen for a furnace, or '
-   'CO2 sent to capture. They show how the archetypes stack into a whole process.',
+   'sector\'s steam or heat node, its machine drive, and intermediates such as clinker for a cement, oxygen for '
+   'a furnace, or CO2 sent to capture. They show how the archetypes stack into a whole process.',
+   '**Machine drive** is split out of each process archetype\'s own electricity at its sector\'s shares in the '
+   'US DOE manufacturing energy footprints (2018): pumps, fans and blowers, and compressed air as useful system '
+   'output at the typical system efficiency (40%, 40%, and 6.4%), and materials handling and processing as motor '
+   'shaft work. Materials processing leaves out the motor work the sector\'s own archetypes hold (grinding mills, '
+   'refiners, rolling mills, paper machines), and those machines ask for none. Motor equipment, electric-heating '
+   'and electrolytic units, and sectors with no machine-drive nodes ask for none. The electricity split out is in '
+   '`machine-drive-electricity`, so energy-delivered does not change.',
    '**Feedstocks and energy use by carrier** are on the `feedstock-requests` and `energy-requests` sheets, '
    'for the same rows as the `archetypes` sheet. In the model each energy carrier is a request to that '
    "carrier's node. `energy-requests` holds the fuels and electricity the unit uses directly; with the steam "
-   'and heat on `service-requests` they add up to `energy-delivered` on the `archetypes` sheet. `fuel` is the '
+   'and heat and the `machine-drive-electricity` on `service-requests` they add up to `energy-delivered` on the `archetypes` sheet. `fuel` is the '
    'sum of the named fuels beside it, so add the named fuels or `fuel`, not both. These sheets name each column '
    'by its carrier alone (`natural-gas`, not `specific-energy-consumption_natural-gas`); the CSV files keep the '
    'full names.',

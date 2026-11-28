@@ -2,7 +2,7 @@
 
 Brad chose option 1: each process archetype's electricity measures one scope, and the machine-drive service requests (pumps, fans and blowers, compressed air, materials handling, and materials processing) come on top of it. This review puts each archetype's electricity sources on that one scope where a source states what it covers.
 
-**State:** the record changes are written to the CIMS worktree `techdb-into-cims`. The database has **not** been rebuilt, because the device shell broke partway through. Nothing is committed in either repository.
+**State:** the record changes are in the CIMS worktree `techdb-into-cims` (branch techdb-sector-cop). Brad's builds of 2026-11-27 pass all checks, the last at 15:44, and the review packages were rebuilt from it. Nothing is committed in either repository.
 
 ## The scope rule
 
@@ -211,6 +211,19 @@ These centrals did not move, because their share example is unchanged:
 - the Haber-Bosch loop (MIDDEN 3.24) and fluid coking (DOE 0.679);
 - the pulper (1.33).
 The restated values change their pools, not their centrals.
+
+## Energy delivered to the unit (Brad 2026-11-27)
+
+The rule is that every GJ appears once. An archetype's energy is either a fuel or electricity it uses directly, or steam, heat, or (later) a machine-drive service it buys from another node, never both. The workbook now shows it that way (`build.py`, `pipeline/workbook.py`):
+
+- **Archetypes sheet.** The all-carrier total displays as `energy-delivered`: direct fuels and electricity plus requested steam and heat, as delivered energy. The CSVs keep the name `specific-energy-consumption`.
+  - Machine-drive requests, once added, count at the electricity a typical system uses to deliver them. That is the electricity taken out of the archetype's own figure, so the total doesn't change when the split is made.
+  - Intermediates (oxygen, hydrogen, clinker, CO2 to capture) are not counted; their energy is on their own archetypes.
+- **Energy-requests sheet.** It keeps only the fuels and electricity the unit uses directly.
+- **Service-requests sheet.** Steam and heat move here as the first columns, with their grades and outside-factor flags carried over.
+- **Readme.** It states the once-only rule, and says never to add the steam node's own fuel and losses to a process archetype's energy.
+
+The review packages picked this up in the rebuild of 2026-11-27 (below).
 
 ## Emissions, fuels, waste heat, and sheet layout (Brad, 2026-11-27)
 
