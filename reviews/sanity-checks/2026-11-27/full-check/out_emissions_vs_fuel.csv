@@ -1,0 +1,530 @@
+archetype,expected,fossil,carriers,unknown,fuelrow,comb,proc,tot,capt,grade,rule,type,family,product-unit,r
+adsorber_direct-lithium,0.0,0.0,electricity=25,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,reference,mining,t,
+adsorber_molecular-sieve,0.0,0.0,electricity=0.012;heat=0.158,,,0.0,,0.0,,identity,emission-fix,alternative,oil-and-gas,1000-m3,
+adsorber_pressure-swing,0.0,0.0,electricity=1.19,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,co2-capture,t,
+air-separation-unit,0.0,0.0,electricity=1.39;steam=0.117,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,iron-and-steel,t,
+anaerobic-digester,0.0,0.0,electricity=0.021;heat=0.0619,,,0.0,,0.0,,identity,emission-fix,component,biofuels,GJ,
+anaerobic-digester_biomethane-upgrading,0.0,0.0,electricity=0.04,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,biofuels,GJ,
+anaerobic-digester_chp,0.0,0.0,biomass=3.7,,3.7,0.0,,0.0,,identity,emission-fix,alternative,heat-supply,GJ,
+anaerobic-digester_effluent,0.0,0.0,,,,,,,,,,alternative,pulp-and-paper,m3,
+annealing-furnace_batch-bell,0.04522935,0.904587,electricity=0.0552;natural-gas=0.905,,0.904587,0.0458083,,0.0458083,,estimated,id-combustion-co2-from-fuel,conventional,iron-and-steel,t,1.012800316608574
+annealing-furnace_continuous,0.04000000000000001,0.8,electricity=0.11;natural-gas=0.8,,0.8,0.040512,,0.040512,,estimated,id-combustion-co2-from-fuel,alternative,iron-and-steel,t,1.0127999999999997
+annealing-furnace_hydrogen-bell,0.0,0.0,,,,0.0,,0.0,,identity,emission-fix,alternative,iron-and-steel,t,
+autothermal-reformer_ammonia,0.43442000000000003,8.6884,electricity=0.211;natural-gas=8.69,,8.6884,0.452123,1.71973,2.17185,,sourced,,prospective,chemicals,t,1.0407508862391233
+autothermal-reformer_ammonia_ccs-concentrated,0.43442000000000003,8.6884,electricity=1.44;natural-gas=8.69;steam=0.684,,8.6884,0.452123,1.71973,0.56902,1.60283,estimated,ccs-host-emissions,prospective,chemicals,t,1.0407508862391233
+autothermal-reformer_hydrogen,0.013026450000000002,0.260529,electricity=0.00536;natural-gas=0.261,,0.260529,0.0131932,0.0451325,0.0583257,,identity,emission-fix,prospective,hydrogen,GJ,1.0128008782131739
+autothermal-reformer_hydrogen_ccs-concentrated,0.013026450000000002,0.260529,electricity=0.0475;natural-gas=0.261;steam=0.0235,,0.260529,0.0131932,0.0451325,0.0032135,0.0551122,estimated,ccs-host-emissions,prospective,hydrogen,GJ,1.0128008782131739
+basic-oxygen-furnace,0.018624,0.374,coke-oven-gas=0.008;electricity=0.0565;natural-gas=0.366,,0.374,0.0188214,0.162179,0.181,,identity,id-combustion-co2-from-fuel,conventional,iron-and-steel,t,1.0105992268041235
+basic-oxygen-furnace_efficiency-strong,0.014344296825000002,0.28805665,coke-oven-gas=0.00616;electricity=0.106;natural-gas=0.282,,0.288057,0.0144963,0.126504,0.141,,estimated,id-combustion-co2-from-fuel,efficient variant,iron-and-steel,t,1.0105967672625875
+binder_alkali-activated,0.0,0.0,electricity=0.0125,,,0.0,0.0,0.0,0.0,identity,id-zero-combustion-no-fossil,alternative,cement-and-lime,t,
+binder_blended-cement,0.0,0.0,,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,cement-and-lime,t,
+binder_calcined-clay,0.0,0.0,,,,,,,,,,alternative,cement-and-lime,t,
+binder_carbonated,0.13,2.6,electricity=0.125;natural-gas=2.6,,2.6,0.131664,0.3,0.431664,,guess,id-combustion-co2-from-fuel,prospective,cement-and-lime,t,1.0128
+binder_electrochemical,0.0,0.0,electricity=2.09,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,cement-and-lime,t,
+binder_hydrothermal-silicate,0.0,0.0,,,,0.102631,0.10164,0.204271,0.0,sourced,,prospective,cement-and-lime,t,inf
+binder_portland-cement,0.0,0.0,,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,cement-and-lime,t,
+binder_sulphoaluminate,0.0,0.0,,,,0.200247,0.245981,0.446228,0.0,sourced,,alternative,cement-and-lime,t,inf
+blast-furnace,1.4925127,14.211030000000001,coal=1.65;coke=12.6;electricity=0.0783,,14.211,0.462,0.697,1.159,,sourced,,conventional,iron-and-steel,t,0.30954510470832175
+blast-furnace_biogenic-carbon,1.1448999999999998,10.7,charcoal=4;coke=10.7,,14.7,0.34,0.43,0.77,,guess,,alternative,iron-and-steel,t,0.29696916761289205
+blast-furnace_ccs-diffuse,1.4925127,14.211030000000001,coal=1.65;coke=12.6;electricity=0.236;steam=1.41,,14.211,0.462,0.697,0.782545,0.376455,estimated,ccs-host-emissions,prospective,iron-and-steel,t,0.30954510470832175
+blast-furnace_efficiency-moderate,1.4354737,13.66793,coal=1.59;coke=12.1;electricity=0.0753,,13.6679,0.444344,0.670366,1.11471,,estimated,emission-fix,efficient variant,iron-and-steel,t,0.30954520448546013
+blast-furnace_efficiency-strong,1.1193843,10.65827,coal=1.24;coke=9.42;electricity=0.0587,,10.6583,0.346502,0.857498,1.204,,estimated,emission-fix,efficient variant,iron-and-steel,t,0.30954695362441653
+blast-furnace_top-gas-recycling,1.36698561,14.067703,coal=5.34;coke=7.9;electricity=0.208;natural-gas=0.833;steam=2.04,,14.0677,0.0434,0.7466,0.79,,sourced,,prospective,iron-and-steel,t,0.03174868826892772
+boiler_electric,0.0,0.0,electricity=1.01,,,0.0,,0.0,,sourced,,alternative,heat-supply,GJ,
+boiler_fuel-fired,0.061034000000000005,1.22068,natural-gas=1.22,,1.22068,0.0618152,,0.0618152,,identity,emission-fix,conventional,heat-supply,GJ,1.0127994232722743
+boiler_fuel-fired_ccs-diffuse,0.061034000000000005,1.22068,electricity=0.0233;natural-gas=1.22;steam=0.208,,1.22068,0.0618152,,0.0061815,0.0556337,estimated,ccs-host-emissions,prospective,heat-supply,GJ,1.0127994232722743
+boiler_fuel-fired_efficiency-moderate,0.057329500000000005,1.14659,natural-gas=1.15,,1.14659,0.0580633,,0.0580633,,identity,emission-fix,efficient variant,heat-supply,GJ,1.0127996930027297
+boiler_oxy-fuel,0.0606225,1.21245,electricity=0.0114;natural-gas=1.21,,1.21245,0.0613985,,0.00110517,0.0602933,identity,emission-fix,prospective,heat-supply,GJ,1.0128005278568188
+boiler_recovery,0.0,0.0,black-liquor=15.3;electricity=0.0144;steam=0.759,,15.2716,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,pulp-and-paper,t,
+boiler_recovery-high-solids,0.0,0.0,black-liquor=13.1,,13.125,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,pulp-and-paper,t,
+boiler_recovery_ccs-diffuse,0.0,0.0,black-liquor=15.3;electricity=0.431;steam=4.47,,15.2716,0.0,,0.0,0.993548,estimated,ccs-host-emissions,prospective,pulp-and-paper,t,
+boiler_recovery_lignin-extraction,0.0,0.0,black-liquor=13.4;electricity=0.0191;steam=0.759,,13.39,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,pulp-and-paper,t,
+boiler_solid-fuel,0.0,0.0,biomass=1.19;electricity=0.00962,,1.19048,0.0,,0.0,,identity,emission-fix,conventional,heat-supply,GJ,
+calciner_clay-flash,0.15168250000000003,3.03365,electricity=0.0418;natural-gas=3.03,,3.03365,0.153624,0.033676,0.1873,,estimated,id-combustion-co2-from-fuel,conventional,cement-and-lime,t,1.0127997626621397
+calciner_electric,0.0,0.0,electricity=3.16,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,non-ferrous-metals,t,
+calciner_gas-suspension,0.154789,3.09578,natural-gas=3.1,,3.09578,0.15677,,0.15677,,identity,id-combustion-co2-from-fuel,conventional,non-ferrous-metals,t,1.0127980670461079
+calciner_gas-suspension_ccs-diffuse,0.154789,3.09578,electricity=0.0545;natural-gas=3.1;steam=0.486,,3.09578,0.15677,,0.02677,0.13,estimated,ccs-host-emissions,prospective,non-ferrous-metals,t,1.0127980670461079
+calciner_gypsum,0.0475,0.95,electricity=0.0604;natural-gas=0.95,,0.95,0.048108,,0.048108,,guess,id-combustion-co2-from-fuel,conventional,glass-and-ceramics,t,1.0128
+calciner_hydrogen-fired,0.0,0.0,hydrogen=3.85,,3.8545,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,non-ferrous-metals,t,
+calciner_indirect,0.065,1.3,electricity=1.27;natural-gas=1.3,,1.3,0.065832,0.244168,0.31,,guess,id-combustion-co2-from-fuel,prospective,cement-and-lime,t,1.0128
+capture-unit_advanced-solvent,0.0,0.0,electricity=0.6;heat=2.7,,,0.0,,-1.0,1.0,identity,emission-fix,alternative,co2-capture,t,
+capture-unit_amine,0.1869635,3.73927,electricity=0.419;natural-gas=3.74,,3.73927,0.189357,,-0.810643,1.0,identity,id-combustion-co2-from-fuel,conventional,co2-capture,t,1.012801964019715
+capture-unit_calcium-looping,0.021949,0.43898,electricity=0.331;heat=0.439;natural-gas=0.439,,0.43898,0.0222299,,-0.97777,1.0,guess,id-combustion-co2-from-fuel,prospective,co2-capture,t,1.0127978495603445
+capture-unit_chemical-solvent,0.12113600000000001,2.42272,electricity=0.344;natural-gas=2.42,,2.42272,0.122687,,-0.877313,1.0,identity,id-combustion-co2-from-fuel,conventional,co2-capture,t,1.0128037907806102
+capture-unit_cryogenic-condensation,0.0,0.0,electricity=1.19,,,0.0,,-1.0,1.0,identity,id-zero-combustion-no-fossil,prospective,co2-capture,t,
+capture-unit_dac-liquid-solvent,0.2625,5.25,electricity=1.32;natural-gas=5.25,,5.25,0.26586,,-0.73414,1.0,identity,id-combustion-co2-from-fuel,prospective,co2-capture,t,1.0128
+capture-unit_dac-solid-sorbent,0.0,0.0,electricity=0.9;heat=6.3,,,0.0,,-1.0,1.0,identity,id-zero-combustion-no-fossil,prospective,co2-capture,t,
+capture-unit_membrane-cryogenic,0.0,0.0,electricity=1.2,,,0.0,,-1.0,1.0,identity,id-zero-combustion-no-fossil,prospective,co2-capture,t,
+capture-unit_physical-solvent,0.0,0.0,electricity=0.265;steam=0.335,,,0.0,,-1.0,1.0,identity,id-zero-combustion-no-fossil,conventional,co2-capture,t,
+caster_continuous,0.0037740978,0.0931876,coke-oven-gas=0.0932;electricity=0.0467,,0.0931876,0.0033445,0.00219645,0.00554095,0.0,identity,emission-fix,conventional,iron-and-steel,t,0.8861720541529157
+caster_ingot,0.07035000000000001,1.407,electricity=0.441;natural-gas=1.41,,1.407,0.0712505,,0.0712505,,identity,id-combustion-co2-from-fuel,conventional,iron-and-steel,t,1.0128002842928214
+caster_strip,0.0025000000000000005,0.05,electricity=0.113;natural-gas=0.05,,0.05,0.002532,,0.002532,,estimated,id-combustion-co2-from-fuel,alternative,iron-and-steel,t,1.0127999999999997
+chiller_absorption,0.016,0.32,heat=1.6;natural-gas=0.32;steam=1.28,,0.32,0.0162048,,0.0162048,,guess,id-combustion-co2-from-fuel,alternative,food-and-beverage,GJ,1.0128
+chiller_high-efficiency,0.0,0.0,electricity=0.156,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,food-and-beverage,GJ,
+chiller_hvac,0.0,0.0,electricity=0.263,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,space-conditioning,GJ,
+chiller_vapour-compression,0.0,0.0,electricity=0.244,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,food-and-beverage,GJ,
+cleaning-system,0.0,0.0,electricity=0.0345;steam=0.424,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,food-and-beverage,t,
+cleaning-system_efficiency-strong,0.0,0.0,electricity=0.0276;steam=0.339,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,food-and-beverage,t,
+coating-line_electrolytic,0.02145,0.429,electricity=0.523;natural-gas=0.429,,0.429,0.0217246,,0.0217246,,guess,id-combustion-co2-from-fuel,conventional,iron-and-steel,t,1.0128018648018648
+coating-line_hot-dip,0.0570305,1.14061,electricity=0.526;natural-gas=1.14,,1.14061,0.0577605,0.0012395,0.059,,identity,id-combustion-co2-from-fuel,conventional,iron-and-steel,t,1.0128001683309809
+coke-oven_by-product,0.46125354,3.58567,blast-furnace-gas=1.44;coke-oven-gas=2.15;electricity=0.0832;steam=0.406,,3.58567,0.443298,0.331702,0.775,,identity,emission-fix,conventional,iron-and-steel,t,0.9610722987621949
+coke-oven_by-product_efficiency-moderate,0.44512342000000005,3.46028,blast-furnace-gas=1.39;coke-oven-gas=2.07;electricity=0.0803;steam=0.391,,3.46028,0.427796,,0.427796,,estimated,emission-fix,efficient variant,iron-and-steel,t,0.961072773928633
+coke-oven_by-product_efficiency-strong,0.345939505,2.68925,blast-furnace-gas=1.08;coke-oven-gas=1.61;electricity=0.0624;steam=0.304,,2.68925,0.332473,0.331702,0.664175,,estimated,emission-fix,efficient variant,iron-and-steel,t,0.9610726592211549
+coke-oven_heat-recovery,0.0,0.0,electricity=0.102,,,0.0,1.23,1.23,,identity,emission-fix,alternative,iron-and-steel,t,
+combined-cycle,0.10001,2.0002,natural-gas=2,,2.0002,0.10129,,0.10129,,estimated,id-combustion-co2-from-fuel,conventional,power-generation,GJ,1.0127987201279873
+combined-cycle_ccs-diffuse,0.10001,2.0002,electricity=0.0403;natural-gas=2;steam=0.36,,2.0002,0.10129,,0.0050645,0.0962255,estimated,ccs-host-emissions,prospective,power-generation,GJ,1.0127987201279873
+combined-cycle_efficiency-moderate,0.09200000000000001,1.84,natural-gas=1.84,,1.84,0.0931776,,0.0931776,,guess,id-combustion-co2-from-fuel,efficient variant,power-generation,GJ,1.0128
+combustion-turbine_chp,0.124135,2.4827,natural-gas=2.48,,2.4827,0.125724,,0.125724,,identity,emission-fix,conventional,heat-supply,GJ,1.0128005800136948
+combustion-turbine_chp_ccs-diffuse,0.124135,2.4827,electricity=0.0474;natural-gas=2.48;steam=0.423,,2.4827,0.125724,,0.012572,0.113152,estimated,ccs-host-emissions,prospective,heat-supply,GJ,1.0128005800136948
+combustion-turbine_drive,0.16812000000000002,3.3624,natural-gas=3.36,,3.3624,0.166667,,0.166667,,sourced,,conventional,machine-drive,GJ,0.9913573637877706
+combustion-turbine_drive_efficiency-moderate,0.15467050000000002,3.09341,natural-gas=3.09,,3.09341,0.153334,,0.153334,,proxy,est-variant-host-combustion-co2,efficient variant,machine-drive,GJ,0.9913590503683636
+combustion-turbine_oxy-fuel,0.0943395,1.88679,natural-gas=1.89,,1.88679,0.095547,,0.095547,,identity,id-combustion-co2-from-fuel,prospective,power-generation,GJ,1.0127995166393717
+combustion-turbine_simple-cycle,0.1585145,3.17029,natural-gas=3.17,,3.17029,0.136826,,0.136826,,sourced,,conventional,power-generation,GJ,0.8631765548262147
+compressor_air-system,0.0,0.0,electricity=15.6,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,machine-drive,GJ,
+compressor_air-system-low,0.0,0.0,electricity=28.6,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,machine-drive,GJ,
+compressor_air-system_efficiency-moderate,0.0,0.0,electricity=14.1,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,machine-drive,GJ,
+compressor_air-system_efficiency-strong,0.0,0.0,electricity=9.52,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,machine-drive,GJ,
+compressor_blowdown-recovery,0.029823250000000003,0.596465,natural-gas=0.596,,0.596465,0.030205,,0.030205,,identity,id-combustion-co2-from-fuel,alternative,oil-and-gas,t,1.012800415782988
+compressor_co2-dehydration,0.0,0.0,electricity=0.377,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,co2-capture,t,
+compressor_electric,0.0,0.0,electricity=1.06,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,machine-drive,GJ,
+compressor_flare-gas-recovery,0.0,0.0,electricity=0.4,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,oil-and-gas,t,
+compressor_low-emission-seal,0.0,0.0,electricity=0.05,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,oil-and-gas,t,
+compressor_vapour-recovery,0.0,0.0,electricity=1.2,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,oil-and-gas,t,
+converter_continuous,0.014742,0.29484,electricity=0.306;natural-gas=0.295,,0.29484,0.0149307,,0.0149307,,estimated,id-combustion-co2-from-fuel,efficient variant,non-ferrous-metals,t,1.0128001628001628
+converter_peirce-smith,0.0735,1.0,electricity=0.191;oil=1,,1.0,0.0726,,0.0726,,guess,id-combustion-co2-from-fuel,conventional,non-ferrous-metals,t,0.9877551020408164
+conveyor_in-pit-crushing,0.0,0.0,electricity=0.006,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,mining,t,
+cooling-tower_free-evaporative,0.0,0.0,electricity=0.04,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,space-conditioning,GJ,
+debarker_drum,0.0,0.0,electricity=0.0394;steam=0,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,pulp-and-paper,t,
+digester_batch-kraft,0.0,0.0,electricity=0.0706;steam=4.45,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,pulp-and-paper,t,
+digester_bayer,0.0,0.0,electricity=0.584;steam=5.03,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,non-ferrous-metals,t,
+digester_bayer_electric-heating,0.0,0.0,electricity=2.04,,,0.0,,0.0,,guess,id-combustion-co2-from-fuel,alternative,non-ferrous-metals,t,
+digester_continuous-kraft,0.0,0.0,electricity=0.0381;steam=2.04,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,pulp-and-paper,t,
+digester_deep-eutectic-solvent,0.0,0.0,electricity=0.0772;steam=2,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,pulp-and-paper,t,
+digester_semi-chemical,0.0,0.0,electricity=0.189;steam=2.61,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,pulp-and-paper,t,
+digester_sulphite,0.0,0.0,electricity=0.076;steam=2.31,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,pulp-and-paper,t,
+direct-heater_electric,0.0,0.0,electricity=1.01,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,heat-supply,GJ,
+direct-heater_fuel-fired,0.0630455,1.26091,natural-gas=1.26,,1.26091,0.0638525,,0.0638525,,identity,id-combustion-co2-from-fuel,conventional,heat-supply,GJ,1.0128002791634614
+direct-heater_fuel-fired_efficiency-moderate,0.058002,1.16004,natural-gas=1.16,,1.16004,0.0587444,,0.0587444,,proxy,est-variant-host-combustion-co2,efficient variant,heat-supply,GJ,1.012799558635909
+direct-heater_line-heater,0.0075,0.15,natural-gas=0.15,,0.15,0.007596,,0.007596,,guess,id-combustion-co2-from-fuel,conventional,oil-and-gas,m3,1.0128000000000001
+direct-heater_refinery,0.07000250000000001,1.3146,natural-gas=0.46;refinery-gas=0.855,,1.3146,0.0656912,,0.0656912,,guess,id-combustion-co2-from-fuel,conventional,heat-supply,GJ,0.9384121995643012
+direct-heater_refinery_ccs-diffuse,0.07000250000000001,1.3146,electricity=0.0248;natural-gas=0.46;refinery-gas=0.855;steam=0.221,,1.3146,0.0656912,,0.0065691,0.0591221,guess,ccs-host-emissions,prospective,heat-supply,GJ,0.9384121995643012
+direct-heater_refinery_efficiency-moderate,0.064571,1.2126000000000001,natural-gas=0.424;refinery-gas=0.788,,1.2126,0.0605942,,0.0605942,,guess,id-combustion-co2-from-fuel,efficient variant,heat-supply,GJ,0.9384119806104907
+direct-heater_solid-fuel,0.0,0.0,biomass=1.05,,1.0526,,,,,,,conventional,heat-supply,GJ,
+direct-heater_solid-fuel_efficiency-strong,0.0,0.0,biomass=1.03,,1.03093,,,,,,,efficient variant,heat-supply,GJ,
+distillation-column,0.0,0.0,steam=3.9,,,0.0,,0.0,,guess,id-combustion-co2-from-fuel,conventional,chemicals,t,
+distillation-column_atmospheric-vacuum,0.0,0.0,electricity=0.00271;heat=0.363;steam=0.306,,,0.0,,0.0,,identity,emission-fix,conventional,petroleum-refining,m3,
+distillation-column_atmospheric-vacuum_efficiency-strong,0.0,0.0,electricity=0.00158;heat=0.212;steam=0.179,,,0.0,,0.0,,identity,emission-fix,efficient variant,petroleum-refining,m3,
+distillation-column_heat-integrated,0.0,0.0,steam=2.45,,,0.0,,0.0,,guess,est-variant-host-combustion-co2,alternative,chemicals,t,
+distillation-column_heat-pumped,0.0,0.0,electricity=0.139;heat=0.166,,,0.0,,0.0,,guess,est-variant-host-combustion-co2,alternative,chemicals,t,
+distillery_beverage-spirits,1.01035,20.207,electricity=0.808;natural-gas=20.2;steam=2.95,,20.207,1.02328,,1.02328,,estimated,id-combustion-co2-from-fuel,reference,food-and-beverage,m3,1.0127975454050575
+drilling-rig_battery-hybrid,0.032853,0.47,diesel=0.47;electricity=0.02,,0.47,0.0328577,,0.0328577,,guess,id-combustion-co2-from-fuel,efficient variant,oil-and-gas,m,1.000143061516452
+drilling-rig_diesel,0.040542,0.58,diesel=0.58,,0.58,0.0405478,,0.0405478,,guess,id-combustion-co2-from-fuel,conventional,oil-and-gas,m,1.0001430615164522
+drilling-rig_electric,0.0,0.0,electricity=0.22,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,oil-and-gas,m,
+dryer_ceramic-hot-air,0.023579000000000003,0.47158,electricity=0.0151;natural-gas=0.472,,0.47158,0.0238808,,0.0238808,,identity,id-combustion-co2-from-fuel,conventional,glass-and-ceramics,t,1.0127995250010602
+dryer_direct-fired,0.2804745,5.60949,electricity=0.146;natural-gas=5.61,,5.60949,0.284065,0.059935,0.344,,identity,id-combustion-co2-from-fuel,conventional,other-industry,t,1.0128015202808098
+dryer_direct-fired_efficiency-moderate,0.2580365,5.16073,electricity=0.4;natural-gas=5.16,,5.16073,0.26134,,0.26134,,estimated,est-variant-host-combustion-co2,efficient variant,other-industry,t,1.0128024523662351
+dryer_direct-fired_efficiency-strong,0.210356,4.20712,electricity=0.326;natural-gas=4.21,,4.20712,0.213049,,0.213049,,proxy,est-variant-host-combustion-co2,efficient variant,other-industry,t,1.0128021069044857
+dryer_electric,0.0,0.0,electricity=0.221,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,glass-and-ceramics,t,
+dryer_electric-paper,0.0,0.0,electricity=3.6,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,pulp-and-paper,t,
+dryer_heat-pump,0.0,0.0,electricity=0.144;steam=1.26,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,pulp-and-paper,t,
+dryer_market-pulp,0.0,0.0,electricity=0.0818;steam=3.57,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,pulp-and-paper,t,
+dryer_rotary-direct-fired,0.00970255,0.194051,electricity=0.0171;natural-gas=0.194,,0.194051,0.00982674,0.00267326,0.0125,,identity,id-combustion-co2-from-fuel,conventional,glass-and-ceramics,t,1.0127997279065812
+dryer_solid-fuel,0.0,0.0,biomass=1.5,,1.5,,,,,,,conventional,other-industry,t,
+dryer_solid-fuel_efficiency-strong,0.0,0.0,biomass=1.12,,1.125,,,,,,,efficient variant,other-industry,t,
+dryer_steam-heated,0.0,0.0,electricity=0.0278;steam=3.96,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,pulp-and-paper,t,
+dryer_steam-heated_efficiency-moderate,0.0,0.0,electricity=0.0269;steam=3.84,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,pulp-and-paper,t,
+dryer_steam-heated_efficiency-strong,0.0,0.0,electricity=0.0233;steam=3.32,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,pulp-and-paper,t,
+dryer_superheated-steam,0.015,0.3,electricity=0.0574;natural-gas=0.3;steam=0.5,,0.3,0.015192,,0.015192,,guess,id-combustion-co2-from-fuel,alternative,other-industry,t,1.0128000000000001
+dryer_through-air,0.275,5.5,electricity=0.283;natural-gas=5.5,,5.5,0.27852,,0.27852,,guess,id-combustion-co2-from-fuel,conventional,pulp-and-paper,t,1.0128
+electric-arc-furnace,0.015978720000000002,0.22999999999999998,coal=0.112;electricity=1.89;natural-gas=0.118,,0.23,0.009,0.092,0.101,,sourced,,conventional,iron-and-steel,t,0.5632491213313706
+electric-arc-furnace_reduced-iron-charge,0.06494820000000001,1.10678,coal=0.24;electricity=2.5;natural-gas=0.867,,1.10678,0.0652385,0.0547615,0.12,,identity,id-combustion-co2-from-fuel,alternative,iron-and-steel,t,1.0044697158658746
+electric-arc-furnace_scrap-preheating,0.029393700000000002,0.587874,electricity=1.2;natural-gas=0.588,,0.587874,0.0297699,0.0128307,0.0426006,0.0,identity,emission-fix,efficient variant,iron-and-steel,t,1.0127986609375477
+electric-arc-furnace_smelting-open-arc-dc,0.5949199999999999,5.56,coke=5.56;electricity=8.71,,5.56,0.612156,,0.612156,,guess,id-combustion-co2-from-fuel,alternative,non-ferrous-metals,t,1.0289719626168228
+electric-arc-furnace_smelting-submerged-arc,0.64734786,6.04998,coke=6.05;electricity=9.17,,6.04998,0.666103,,0.666103,,estimated,id-combustion-co2-from-fuel,conventional,non-ferrous-metals,t,1.0289722746592536
+electric-arc-furnace_smelting-submerged-arc_biogenic-carbon,0.0,0.0,charcoal=6.65;electricity=9.17,,6.65,0.0,,0.0,,guess,,alternative,non-ferrous-metals,t,
+electric-arc-furnace_smelting-submerged-arc_efficiency-moderate,0.54025798,5.04914,coke=5.05;electricity=7.65,,5.04914,0.55591,,0.55591,,guess,est-variant-host-combustion-co2,efficient variant,non-ferrous-metals,t,1.0289713814130057
+electric-arc-furnace_smelting-submerged-arc_pre-reduction,0.54,6.0,coal=6;electricity=4.19,,6.0,0.5334,,0.5334,,guess,id-combustion-co2-from-fuel,efficient variant,non-ferrous-metals,t,0.9877777777777776
+electrolysis-cell_advanced-anodes,0.0,0.0,electricity=6.12,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,non-ferrous-metals,t,
+electrolysis-cell_chlor-alkali-diaphragm,0.0,0.0,electricity=10.8,,0.0,0.123,,0.123,,estimated,id-co2e-consistency,conventional,chemicals,t,inf
+electrolysis-cell_chlor-alkali-membrane,0.0,0.0,electricity=9,,,0.036,,0.036,,estimated,id-co2e-consistency,conventional,chemicals,t,inf
+electrolysis-cell_chlor-alkali-mercury,0.0,0.0,electricity=12.2,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,chemicals,t,
+electrolysis-cell_electrolytic-smelting,0.0,0.0,electricity=11,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,non-ferrous-metals,t,
+electrolysis-cell_electrorefining,0.0,0.0,electricity=1.34,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,non-ferrous-metals,t,
+electrolysis-cell_inert-anode,0.0,0.0,electricity=65.6,,0.0,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,non-ferrous-metals,t,
+electrolysis-cell_iron-electrowinning,0.0,0.0,electricity=9.76,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,iron-and-steel,t,
+electrolysis-cell_magnesium-chloride,0.0,0.0,electricity=48.6,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,non-ferrous-metals,t,
+electrolysis-cell_molten-oxide,0.0,0.0,electricity=13,,,0.0,0.0,0.0,,identity,id-zero-combustion-no-fossil,prospective,iron-and-steel,t,
+electrolysis-cell_multipolar-chloride,0.0,0.0,electricity=46,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,reference,non-ferrous-metals,t,
+electrolysis-cell_oxygen-depolarized,0.0,0.0,electricity=7,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,chemicals,t,
+electrolysis-cell_prebaked-anode,0.11130000000000001,2.226,electricity=50.8;natural-gas=2.23,,2.226,0.04,1.54,1.58,,estimated,emission-fix,conventional,non-ferrous-metals,t,0.35938903863432164
+electrolysis-cell_prebaked-anode_ccs-diffuse,0.11130000000000001,2.226,electricity=51.4;natural-gas=2.23;steam=5.32,,2.226,0.04,1.54,0.158,1.422,estimated,ccs-host-emissions,prospective,non-ferrous-metals,t,0.35938903863432164
+electrolysis-cell_soderberg,0.0,0.0,electricity=61,,,0.0,1.83,1.83,,identity,id-zero-combustion-no-fossil,conventional,non-ferrous-metals,t,
+electrolysis-cell_sodium-chlorate,0.0,0.0,electricity=19.8,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,chemicals,t,
+electrolysis-cell_zinc-electrowinning,0.065,1.3,electricity=13.3;natural-gas=1.3,,1.3,0.065832,,0.065832,,estimated,id-combustion-co2-from-fuel,conventional,non-ferrous-metals,t,1.0128
+electrolyzer_low-temperature,0.0,0.0,electricity=1.27,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,petroleum-refining,GJ,
+electrolyzer_low-temperature-central,0.0,0.0,electricity=1.36,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,hydrogen,GJ,
+electrolyzer_solid-oxide,0.0,0.0,electricity=1.02;heat=0.245,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,hydrogen,GJ,
+evaporator_caustic-soda,0.0,0.0,electricity=0.1;steam=1.2,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,chemicals,t,
+evaporator_crystallizer,0.029430696000000003,0.42104,diesel=0.421;electricity=0.0665;steam=5,,0.42104,0.0294349,,0.0294349,,identity,id-combustion-co2-from-fuel,alternative,mining,t,1.000142844056423
+evaporator_crystallizer-produced-water,0.0,0.0,electricity=0.2,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,oil-and-gas,m3,
+evaporator_food,0.0,0.0,electricity=0.171;steam=0.376,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,reference,food-and-beverage,t,
+evaporator_multiple-effect,0.0,0.0,electricity=0.013;steam=2.56,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,pulp-and-paper,t,
+fan_activated-sludge,0.0,0.0,electricity=0.004,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,pulp-and-paper,m3,
+fan_activated-sludge_efficiency-moderate,0.0,0.0,electricity=0.0022,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,pulp-and-paper,m3,
+fan_mine-ventilation,0.0,0.0,electricity=0.15,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,mining,t,
+fan_system,0.0,0.0,electricity=2.5,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,machine-drive,GJ,
+fan_system-low,0.0,0.0,electricity=4.44,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,machine-drive,GJ,
+fan_system_efficiency-moderate,0.0,0.0,electricity=2.25,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,machine-drive,GJ,
+fan_system_efficiency-strong,0.0,0.0,electricity=1.83,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,machine-drive,GJ,
+fermenter_grain-dry-mill,0.0053456,0.106912,electricity=0.0384;natural-gas=0.107;steam=0.161,,0.106912,0.00541402,,0.00541402,,identity,id-combustion-co2-from-fuel,conventional,biofuels,GJ,1.0127993115833585
+fermenter_grain-dry-mill_ccs-concentrated,0.0053456,0.106912,electricity=0.0606;natural-gas=0.107;steam=0.173,,0.106912,0.00541402,,0.00541402,0.029,estimated,ccs-host-emissions,alternative,biofuels,GJ,1.0127993115833585
+fermenter_grain-dry-mill_efficiency-moderate,0.004917950000000001,0.098359,electricity=0.0354;natural-gas=0.0984;steam=0.148,,0.098359,0.0049809,,0.0049809,,proxy,est-variant-host-combustion-co2,efficient variant,biofuels,GJ,1.0128000488008213
+fermenter_syngas,0.0,0.0,biomass=0.741,,0.74115,0.0,,0.0,,identity,emission-fix,prospective,biofuels,GJ,
+flare,0.03,0.6,natural-gas=0.6,,0.6,0.030384,,0.030384,,guess,id-combustion-co2-from-fuel,conventional,oil-and-gas,t,1.0128000000000001
+flotation-cell_froth,0.0,0.0,electricity=0.299,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,mining,t,
+flotation-cell_potash,0.11872700000000001,2.37454,natural-gas=2.37,,2.37454,0.120247,,0.120247,,estimated,id-combustion-co2-from-fuel,conventional,mining,t,1.0128024796381614
+fracturing-fleet_diesel,0.22438249500000002,3.21005,diesel=3.21,,3.21005,0.224415,,0.224415,,identity,id-combustion-co2-from-fuel,conventional,oil-and-gas,GJ,1.0001448642417492
+fracturing-fleet_dual-fuel,0.1847425599,3.346561,diesel=0.875;natural-gas=2.47,,3.34656,0.186333,,0.186333,,identity,id-combustion-co2-from-fuel,alternative,oil-and-gas,GJ,1.0086089534585907
+fracturing-fleet_electric,0.2536495,5.07299,natural-gas=5.07,,5.07299,0.256896,,0.256896,,identity,id-combustion-co2-from-fuel,alternative,oil-and-gas,GJ,1.0127991578930768
+fuel-cell_chp,0.151273,3.02546,natural-gas=3.03,,3.02546,0.153209,,0.153209,,identity,emission-fix,alternative,heat-supply,GJ,1.0127980538496626
+furnace_anode-baking,0.12,2.4,electricity=0.425;natural-gas=2.4,,2.4,0.121536,0.373464,0.495,,identity,id-combustion-co2-from-fuel,conventional,non-ferrous-metals,t,1.0128000000000001
+furnace_anode-baking-electric,0.0,0.0,electricity=2;hydrogen=0.5,,0.5,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,non-ferrous-metals,t,
+furnace_anode-baking_biogenic-carbon,0.182069,3.64138,electricity=0.645;natural-gas=3.64,,3.64138,0.184399,,0.184399,,guess,est-variant-host-combustion-co2,prospective,non-ferrous-metals,t,1.0127973460611086
+furnace_electric,0.0,0.0,electricity=4.2,,,0.0,0.21,0.21,,identity,id-zero-combustion-no-fossil,alternative,glass-and-ceramics,t,
+furnace_heat-treatment,0.15678650000000002,3.13573,electricity=0.0703;natural-gas=3.14,,3.13573,0.158793,,0.158793,,estimated,id-combustion-co2-from-fuel,conventional,other-industry,t,1.0127976579616227
+furnace_homogenizing,0.0465053,0.930106,electricity=0.235;natural-gas=0.93,,0.930106,0.0471006,,0.0471006,,guess,id-combustion-co2-from-fuel,reference,non-ferrous-metals,t,1.0128006915340833
+furnace_hybrid-electric,0.17500000000000002,3.5,electricity=1.2;natural-gas=3.5,,3.5,0.17724,0.26076,0.438,,guess,id-combustion-co2-from-fuel,efficient variant,glass-and-ceramics,t,1.0128
+furnace_hybrid-majority-electric,0.08000000000000002,1.6,electricity=3;natural-gas=1.6,,1.6,0.081024,,0.081024,,guess,id-combustion-co2-from-fuel,alternative,glass-and-ceramics,t,1.0127999999999997
+furnace_ladle-metallurgy,0.017499999999999998,0.35,electricity=0.0881;natural-gas=0.35,,0.35,0.017724,,0.017724,,identity,id-combustion-co2-from-fuel,conventional,iron-and-steel,t,1.0128000000000001
+furnace_lehr,0.09305000000000001,1.861,electricity=0.162;natural-gas=1.86,,1.861,0.094241,,0.094241,,identity,id-combustion-co2-from-fuel,conventional,glass-and-ceramics,t,1.0127995701235895
+furnace_lehr-electric,0.0,0.0,electricity=1,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,glass-and-ceramics,t,
+furnace_oxy-fuel,0.21632150000000003,4.32643,electricity=0.15;natural-gas=4.33,,4.32643,0.21909,0.01841,0.2375,,identity,id-combustion-co2-from-fuel,alternative,glass-and-ceramics,t,1.0127980806346109
+furnace_oxy-fuel-thermochemical,0.15500000000000003,3.1,electricity=0.423;natural-gas=3.1,,3.1,0.156984,,0.156984,,guess,id-combustion-co2-from-fuel,prospective,glass-and-ceramics,t,1.0128
+furnace_regenerative,0.2347165,4.69433,electricity=0.308;natural-gas=4.69,,4.69433,0.23,0.18,0.41,,sourced,,conventional,glass-and-ceramics,t,0.9799055456263195
+furnace_regenerative_ccs-diffuse,0.2347165,4.69433,electricity=0.463;natural-gas=4.69;steam=1.38,,4.69433,0.23,0.18,0.041,0.369,estimated,ccs-host-emissions,prospective,glass-and-ceramics,t,0.9799055456263195
+furnace_reheating,0.08322000000000002,1.6644,electricity=0.0171;natural-gas=1.66,,1.6644,0.0842852,,0.0842852,,identity,emission-fix,conventional,iron-and-steel,t,1.0127998077385243
+furnace_reheating_efficiency-moderate,0.07651350000000001,1.53027,electricity=0.0157;natural-gas=1.53,,1.53027,0.0774929,,0.0774929,,identity,emission-fix,efficient variant,iron-and-steel,t,1.0128003554928213
+furnace_reheating_efficiency-strong,0.0626535,1.25307,electricity=0.0129;natural-gas=1.25,,1.25307,0.0634555,,0.0634555,,identity,emission-fix,efficient variant,iron-and-steel,t,1.0128005618201696
+furnace_rotary-hearth-direct-reduction,1.4472805,17.60321,coal=14.2;electricity=0.269;natural-gas=3.43,,17.6032,0.173453,1.26042,1.43387,,identity,emission-fix,alternative,iron-and-steel,t,0.11984753473842838
+furnace_tempering,0.23260000000000003,4.652,electricity=0.221;natural-gas=4.65,,4.652,0.235577,,0.235577,,identity,id-combustion-co2-from-fuel,reference,glass-and-ceramics,t,1.012798796216681
+gas-treatment-unit_acid-gas-advanced,0.0,0.0,electricity=0.012;heat=0.33,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,petroleum-refining,1000-m3,
+gas-treatment-unit_amine-sweetening,0.0,0.0,electricity=0.0108;heat=0.495,,,0.0,0.04,0.04,,identity,id-zero-combustion-no-fossil,conventional,oil-and-gas,1000-m3,
+gas-treatment-unit_amine-sweetening_ccs-concentrated,0.0,0.0,electricity=0.0398;heat=0.495;steam=0.0162,,,0.0,0.04,0.002,0.038,estimated,ccs-host-emissions,alternative,oil-and-gas,1000-m3,
+gas-treatment-unit_glycol-dehydration,0.0,0.0,heat=0.0103,,,,,,,,,conventional,oil-and-gas,1000-m3,
+gas-treatment-unit_sulphur-recovery,0.067,1.34,electricity=0.211;natural-gas=1.34,,1.34,0.0678576,,0.0678576,,identity,id-combustion-co2-from-fuel,conventional,petroleum-refining,t,1.0128
+gas-treatment-unit_thermal-oxidiser,0.0032,0.064,electricity=0.0162;natural-gas=0.064,,0.064,0.00324096,,0.00324096,,guess,id-combustion-co2-from-fuel,reference,chemicals,1000-m3,1.0128
+gas-treatment-unit_vam-oxidiser,0.0,0.0,electricity=0.62,,,0.0,1.88,1.88,,identity,id-zero-combustion-no-fossil,alternative,mining,t,
+gasifier_biomass-ammonia,0.0,0.0,biomass=42,,42.0,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,chemicals,t,
+gasifier_biomass-chp,0.0,0.0,biomass=1.88,,1.87964,0.0,0.0,0.0,0.0,identity,id-zero-combustion-no-fossil,prospective,heat-supply,GJ,
+gasifier_biomass-ethylene,0.0,0.0,biomass=21.5;electricity=5.04,,21.4716,0.0,,0.0,,identity,emission-fix,reference,chemicals,t,
+gasifier_biomass-fischer-tropsch,0.0,0.0,biomass=1.99,,1.98507,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,biofuels,GJ,
+gasifier_biomass-fischer-tropsch_ccs-concentrated,0.0,0.0,biomass=1.99;electricity=0.0688;steam=0.0384,,1.98507,0.0,,0.0,0.09,estimated,ccs-host-emissions,prospective,biofuels,GJ,
+gasifier_biomass-methanation,0.0,0.0,electricity=0.0258,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,biofuels,GJ,
+gasifier_biomass-methanol,0.0,0.0,biomass=13.5,,13.4803,0.0,,0.0,,identity,emission-fix,prospective,chemicals,t,
+gasifier_biomass-waste,0.0022312300000000003,0.0446246,biomass=0.821;electricity=0.0241;natural-gas=0.0446,,0.865136,0.00225979,,0.00225979,,identity,emission-fix,prospective,hydrogen,GJ,1.0128001147349217
+gasifier_black-liquor,0.0,0.0,black-liquor=22.3;electricity=0.0909,,22.2521,0.0,,0.0,,identity,emission-fix,alternative,pulp-and-paper,t,
+gasifier_black-liquor-fuels,0.0,0.0,biomass=5.1;black-liquor=13.7;electricity=1.4,,18.8004,0.0,,0.0,,identity,emission-fix,reference,pulp-and-paper,t,
+gasifier_coal-ammonia,1.594071,17.7119,coal=17.7;electricity=1.58,,17.7119,1.2,2.0,3.2,,estimated,emission-fix,conventional,chemicals,t,0.7527895557977028
+gasifier_coal-fischer-tropsch,0.0936738,1.04082,coal=1.04,,1.04082,0.016958,0.0960951,0.113053,,guess,emission-fix,alternative,oil-and-gas,GJ,0.18103247653025714
+gasifier_coal-methanation,0.052294499999999994,0.58105,coal=0.581,,0.58105,0.0117,0.0663,0.078,,guess,emission-fix,reference,oil-and-gas,GJ,0.2237328973410206
+gasifier_coal-methanol,2.273616,25.2624,coal=25.3,,25.2624,0.432795,2.4525,2.8853,,guess,emission-fix,alternative,chemicals,t,0.19035536343868092
+gasifier_coal-methanol_ccs-concentrated,2.273616,25.2624,coal=25.3;electricity=1.68;steam=0.939,,25.2624,0.432795,2.45251,0.685301,2.2,guess,ccs-host-emissions,prospective,chemicals,t,0.19035536343868092
+gasifier_coal-petroleum-coke,0.0427878,0.47542,coal=0.475;electricity=0.00406,,0.47542,0.0,0.130122,0.130122,,guess,emission-fix,conventional,petroleum-refining,GJ,0.0
+gasifier_coal-petroleum-coke_ccs-concentrated,0.0427878,0.47542,coal=0.475;electricity=0.113;steam=0.05,,0.47542,0.0,0.130122,0.013012,0.11711,guess,ccs-host-emissions,prospective,hydrogen,GJ,0.0
+geothermal-well_binary-power,0.0,0.0,geothermal=7.14,,,0.00111111,,0.00111111,,estimated,id-co2e-consistency,alternative,power-generation,GJ,inf
+geothermal-well_direct-use,0.0,0.0,electricity=0.03;geothermal=1.05,,,0.0,,0.0,,identity,emission-fix,prospective,heat-supply,GJ,
+geothermal-well_flash-power,0.0,0.0,geothermal=4.22,,,0.0338889,,0.0338889,,estimated,id-co2e-consistency,alternative,power-generation,GJ,inf
+grinding-mill_ball,0.0,0.0,electricity=0.157,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,cement-and-lime,t,
+grinding-mill_hpgr,0.0,0.0,electricity=0.0351,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,mining,t,
+grinding-mill_sag-ball,0.0,0.0,electricity=0.038,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,mining,t,
+grinding-mill_slag,0.029876000000000003,0.59752,electricity=0.117;natural-gas=0.598,,0.59752,0.0302584,,0.0302584,,estimated,id-combustion-co2-from-fuel,conventional,cement-and-lime,t,1.012799571562458
+grinding-mill_stirred,0.0,0.0,electricity=0.0248,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,mining,t,
+grinding-mill_vertical-roller,0.0,0.0,electricity=0.0897,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,cement-and-lime,t,
+haul-truck_battery-electric,6.763524e-05,0.0009676,diesel=0.000968;electricity=0.00774,,0.0009676,6.76449e-05,,6.76449e-05,,guess,id-combustion-co2-from-fuel,prospective,mining,t,1.0001428249533824
+haul-truck_diesel,0.0015688425900000002,0.0224441,diesel=0.0224;electricity=0.000198,,0.0224441,0.00156907,,0.00156907,,identity,id-combustion-co2-from-fuel,conventional,mining,t,1.0001449539943965
+haul-truck_dual-fuel,0.001452137,0.023419000000000002,diesel=0.0141;natural-gas=0.00929,,0.023419,0.00145822,,0.00145822,,guess,id-combustion-co2-from-fuel,alternative,mining,t,1.004188998696404
+haul-truck_hydrogen-fuel-cell,0.0,0.0,hydrogen=0.0135,,0.01355,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,mining,t,
+haul-truck_trolley-assist,0.000798258,0.01142,diesel=0.0114;electricity=0.00406,,0.01142,0.000798372,,0.000798372,,guess,id-combustion-co2-from-fuel,alternative,mining,t,1.000142810970889
+heat-exchanger_aseptic-uht,0.0,0.0,steam=0.774,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,food-and-beverage,t,
+heat-exchanger_steam-heated,0.0,0.0,electricity=0.000149;steam=0.328,,,0.0,0.0,0.0,0.0,sourced,,conventional,food-and-beverage,t,
+heat-exchanger_steam-heated_efficiency-strong,0.0,0.0,electricity=8.22e-05;steam=0.18,,,0.0,,0.0,,estimated,est-variant-host-combustion-co2,efficient variant,food-and-beverage,t,
+heat-pump_heat-transformer,0.0,0.0,waste-heat=2.08,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,heat-supply,GJ,
+heat-pump_hvac,0.0,0.0,electricity=0.286,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,space-conditioning,GJ,
+heat-pump_industrial,0.0,0.0,electricity=0.488,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,heat-supply,GJ,
+heat-pump_oil-treating,0.0,0.0,electricity=0.05,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,oil-and-gas,m3,
+heat-pump_very-high-temperature,0.0,0.0,electricity=0.719,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,heat-supply,GJ,
+heat-recovery-unit_waste-heat,0.0,0.0,waste-heat=1.25,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,heat-supply,GJ,
+hoist,0.0,0.0,electricity=0.0452,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,mining,t,
+hvac-heater_fuel-fired,0.0588965,1.17793,electricity=0.0549;natural-gas=1.18,,1.17793,0.0596504,,0.0596504,,guess,id-combustion-co2-from-fuel,conventional,space-conditioning,GJ,1.0128004210776531
+hvac-heater_fuel-fired_efficiency-moderate,0.05418500000000001,1.0837,electricity=0.0505;natural-gas=1.08,,1.0837,0.0548786,,0.0548786,,guess,id-combustion-co2-from-fuel,efficient variant,space-conditioning,GJ,1.0128005905693456
+hvac-heater_fuel-fired_efficiency-strong,0.049248650000000005,0.984973,electricity=0.0459;natural-gas=0.985,,0.984973,0.049879,,0.049879,,guess,id-combustion-co2-from-fuel,efficient variant,space-conditioning,GJ,1.012799335616306
+induction-heater_reheating,0.0,0.0,electricity=1.8,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,iron-and-steel,t,
+induction-heater_strip-heating,0.0,0.0,electricity=0.6,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,iron-and-steel,t,
+kiln_calcium-looping,0.5149737,5.72193,coal=5.72;electricity=0.223,,5.72193,0.50868,0.5305,0.04218,0.997,identity,id-combustion-co2-from-fuel,prospective,cement-and-lime,t,0.9877785991789484
+kiln_calcium-silicate-feed,0.15000000000000002,3.0,electricity=0.418;natural-gas=3,,3.0,0.15192,,0.15192,,guess,id-combustion-co2-from-fuel,prospective,cement-and-lime,t,1.0128
+kiln_ceramic-electric,0.0,0.0,electricity=2.5,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,glass-and-ceramics,t,
+kiln_ceramic-microwave-assisted,0.10500000000000001,2.1,electricity=0.423;natural-gas=2.1,,2.1,0.106344,,0.106344,,guess,id-combustion-co2-from-fuel,prospective,glass-and-ceramics,t,1.0128
+kiln_charcoal-retort,0.0,0.0,biomass=39.9;electricity=0.1,,39.9,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,other-industry,t,
+kiln_clay-calcination,0.17947800000000003,3.58956,electricity=0.0501;natural-gas=3.59,,3.58956,0.181775,,0.181775,,estimated,id-combustion-co2-from-fuel,conventional,cement-and-lime,t,1.0127982259664134
+kiln_dry-precalciner,0.27424194500000004,3.615195,biomass=0.112;coal=0.884;electricity=0.133;natural-gas=1.04;petroleum-coke=1.34;waste-fuel=0.354,,3.727,0.252879,0.5275,0.780379,0.0,identity,emission-fix,conventional,cement-and-lime,t,0.9221018323801634
+kiln_dry-precalciner_ccs-diffuse,0.27424194500000004,3.615195,biomass=0.112;coal=0.884;electricity=0.427;natural-gas=1.04;petroleum-coke=1.34;steam=2.63;waste-fuel=0.354,,3.727,0.252879,0.5275,0.077484,0.702895,estimated,ccs-host-emissions,prospective,cement-and-lime,t,0.9221018323801634
+kiln_dry-precalciner_efficiency-moderate,0.260529915,3.434435,biomass=0.106;coal=0.84;electricity=0.126;natural-gas=0.987;petroleum-coke=1.27;waste-fuel=0.337,,3.54065,0.240235,0.5275,0.767735,,identity,emission-fix,efficient variant,cement-and-lime,t,0.9221014024435543
+kiln_dry-precalciner_efficiency-strong,0.21731055999999999,2.864697,biomass=0.0886;coal=0.701;electricity=0.105;natural-gas=0.823;petroleum-coke=1.06;waste-fuel=0.281,,2.9533,0.200382,0.5275,0.727882,,identity,emission-fix,efficient variant,cement-and-lime,t,0.922099689955242
+kiln_electric-plasma,0.0,0.0,electricity=4.4,,,0.0,0.5305,0.0155,0.515,identity,id-zero-combustion-no-fossil,prospective,cement-and-lime,t,
+kiln_fluidized-bed,0.23072169000000003,3.041488,biomass=0.0941;coal=0.744;electricity=0.13;natural-gas=0.874;petroleum-coke=1.13;waste-fuel=0.298,,3.13555,0.253659,0.555964,0.809623,0.0,sourced,,reference,cement-and-lime,t,1.0994154905852154
+kiln_intermittent,0.421648,8.43296,natural-gas=8.43,,8.43296,0.427045,,0.427045,,identity,id-combustion-co2-from-fuel,conventional,glass-and-ceramics,t,1.0127997761165712
+kiln_legacy,0.323485895,4.264352000000001,biomass=0.132;coal=1.04;electricity=0.132;natural-gas=1.23;petroleum-coke=1.58;waste-fuel=0.418,,4.39624,0.298287,0.506,0.804287,,identity,emission-fix,conventional,cement-and-lime,t,0.9221020285907675
+kiln_lime-electric,0.0,0.0,electricity=5.49,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,pulp-and-paper,t,
+kiln_lime-long-rotary,0.310688,6.21376,electricity=0.0418;natural-gas=6.21,,6.21376,0.314665,0.785,1.09966,,identity,emission-fix,conventional,cement-and-lime,t,1.0128006231331752
+kiln_lime-oxy-fuel,0.25,5.0,electricity=0.251;natural-gas=5,,5.0,0.2532,0.785,1.0382,,guess,id-combustion-co2-from-fuel,prospective,cement-and-lime,t,1.0128
+kiln_lime-rotary,0.3225,6.45,electricity=0.0446;natural-gas=6.45;steam=0.42,,6.45,0.326628,0.0,0.326628,,identity,emission-fix,conventional,pulp-and-paper,t,1.0128
+kiln_lime-rotary-preheater,0.299592,5.99184,electricity=0.0466;natural-gas=5.99,,5.99184,0.303427,0.785,1.08843,,estimated,id-combustion-co2-from-fuel,conventional,cement-and-lime,t,1.0128007423429197
+kiln_lime-rotary-preheater_ccs-diffuse,0.299592,5.99184,electricity=0.457;natural-gas=5.99;steam=3.66,,5.99184,0.303427,0.785,0.108941,0.979489,estimated,ccs-host-emissions,prospective,cement-and-lime,t,1.0128007423429197
+kiln_lime-rotary_efficiency-strong,0.2490995,4.98199,electricity=0.0344;natural-gas=4.98;steam=0.324,,4.98199,0.252288,,0.252288,,identity,emission-fix,efficient variant,pulp-and-paper,t,1.0128001059817462
+kiln_lime-shaft,0.210824,4.21648,electricity=0.0418;natural-gas=4.22,,4.21648,0.213523,0.785,0.998523,,estimated,id-combustion-co2-from-fuel,conventional,cement-and-lime,t,1.0128021477630629
+kiln_lumber-continuous,0.05500000000000001,1.1,natural-gas=1.1;steam=2.45,,1.1,0.055704,,0.055704,,guess,id-combustion-co2-from-fuel,efficient variant,other-industry,t,1.0127999999999997
+kiln_lumber-heat-pump,0.0,0.0,electricity=0.745,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,other-industry,t,
+kiln_lumber-steam,0.0,0.0,electricity=0.295;steam=3.71,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,other-industry,t,
+kiln_oxy-fuel,0.28304999999999997,3.145,coal=3.15;electricity=0.331,,3.145,0.331864,0.475811,0.0807675,0.726907,sourced,,prospective,cement-and-lime,t,1.1724571630453984
+kiln_rotary-expanded-clay,0.061028000000000006,1.22056,electricity=0.08;natural-gas=1.22,,1.22056,0.0618092,,0.0618092,,estimated,id-combustion-co2-from-fuel,reference,glass-and-ceramics,m3,1.0128006816543225
+kiln_tunnel-roller,0.19897,3.9794,electricity=0.102;natural-gas=3.98,,3.9794,0.201517,,0.201517,,estimated,id-combustion-co2-from-fuel,conventional,glass-and-ceramics,t,1.012800924762527
+kiln_tunnel-roller_efficiency-strong,0.1492275,2.98455,electricity=0.0767;natural-gas=2.98,,2.98455,0.151138,,0.151138,,proxy,est-variant-host-combustion-co2,efficient variant,glass-and-ceramics,t,1.0128026000569599
+leaching-vessel_heap-atmospheric,0.0,0.0,electricity=2.89,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,mining,t,
+leaching-vessel_high-pressure-acid,0.0,0.0,steam=35,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,mining,t,
+leaching-vessel_in-situ,1.8,36.0,electricity=88.6;natural-gas=36,,36.0,1.82304,,1.82304,,guess,id-combustion-co2-from-fuel,alternative,mining,t,1.0128
+lighting_fluorescent-high-bay,0.0,0.0,electricity=0.0477,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,lighting,Mlm-h,
+lighting_fluorescent-t12,0.0,0.0,electricity=0.0585,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,lighting,Mlm-h,
+lighting_fluorescent-t8,0.0,0.0,electricity=0.0455,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,lighting,Mlm-h,
+lighting_hid,0.0,0.0,electricity=0.0636,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,lighting,Mlm-h,
+lighting_led,0.0,0.0,electricity=0.0361,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,lighting,Mlm-h,
+lighting_led-controls,0.0,0.0,electricity=0.019,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,lighting,Mlm-h,
+lighting_led-high-bay,0.0,0.0,electricity=0.0294,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,lighting,Mlm-h,
+liquefaction-train_base-load,0.14675800000000003,2.93516,electricity=0.5;natural-gas=2.94,,2.93516,0.148637,,0.148637,,estimated,id-combustion-co2-from-fuel,conventional,oil-and-gas,t,1.0128033906158436
+liquefaction-train_base-load_efficiency-moderate,0.13501749999999998,2.70035,electricity=0.46;natural-gas=2.7,,2.70035,0.136746,,0.136746,,guess,est-variant-host-combustion-co2,efficient variant,oil-and-gas,t,1.0128020441794583
+liquefaction-train_electric,0.0,0.0,electricity=1.09,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,oil-and-gas,t,
+liquefaction-train_floating,0.17500000000000002,3.5,natural-gas=3.5,,3.5,0.17724,,0.17724,,guess,id-combustion-co2-from-fuel,alternative,oil-and-gas,t,1.0128
+liquefaction-train_hydrogen,0.0,0.0,electricity=0.23,,,0.0,,0.0,,identity,emission-fix,alternative,hydrogen,GJ,
+liquefaction-train_small-scale,0.3854115,7.70823,electricity=1.1;natural-gas=7.71,,7.70823,0.390345,,0.390345,,estimated,id-combustion-co2-from-fuel,alternative,oil-and-gas,t,1.0128006040297188
+melting-furnace_crucible-gas-fired,0.5233500000000001,10.467,natural-gas=10.5,,10.467,0.530049,,0.530049,,estimated,id-combustion-co2-from-fuel,conventional,other-industry,t,1.0128002292920606
+melting-furnace_cupola,0.40546151999999996,3.78936,coke=3.79,,3.78936,0.417209,,0.417209,,estimated,id-combustion-co2-from-fuel,conventional,other-industry,t,1.028973106991756
+melting-furnace_electric-smelting,0.0,0.0,electricity=1.98,,,0.0,0.235,0.235,,identity,id-zero-combustion-no-fossil,prospective,iron-and-steel,t,
+melting-furnace_hot-blast-cupola,0.79966022,7.47346,coke=7.47,,7.47346,0.822828,,0.822828,,estimated,id-combustion-co2-from-fuel,reference,glass-and-ceramics,t,1.0289720301455034
+melting-furnace_induction,0.0,0.0,electricity=1.48,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,other-industry,t,
+melting-furnace_isothermal,0.0,0.0,electricity=1.09,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,other-industry,t,
+melting-furnace_regenerative-oxy-fuel,0.11630000000000001,2.326,natural-gas=2.33,,2.326,0.117789,,0.117789,,identity,id-combustion-co2-from-fuel,alternative,non-ferrous-metals,t,1.0128030954428202
+melting-furnace_reverberatory-rotary,0.24966,4.9932,electricity=0.936;natural-gas=4.99,,4.9932,0.252856,,0.252856,,identity,id-combustion-co2-from-fuel,conventional,non-ferrous-metals,t,1.012801409917488
+melting-furnace_reverberatory-rotary_efficiency-strong,0.203889,4.07778,electricity=0.764;natural-gas=4.08,,4.07778,0.206499,,0.206499,,estimated,id-combustion-co2-from-fuel,efficient variant,other-industry,t,1.0128010829421892
+melting-furnace_rotary-oxy-fuel,0.1398095,2.79619,natural-gas=2.8,,2.79619,0.141599,,0.141599,,estimated,id-combustion-co2-from-fuel,alternative,other-industry,t,1.01279955940047
+melting-furnace_twin-chamber,0.185858,3.71716,natural-gas=3.72,,3.71716,0.188237,,0.188237,,estimated,id-combustion-co2-from-fuel,efficient variant,non-ferrous-metals,t,1.0128000946959506
+mine_open-pit-coal,0.024465,0.35,diesel=0.35;electricity=0.0266,,0.35,0.0244685,0.0,0.0244685,,guess,id-combustion-co2-from-fuel,conventional,mining,t,1.0001430615164522
+mine_open-pit-coal-excavation,0.004194,0.06,diesel=0.06;electricity=0.0266,,0.06,0.0041946,,0.0041946,,guess,id-combustion-co2-from-fuel,conventional,mining,t,1.0001430615164522
+mine_open-pit-oil-sands,0.10670500000000001,2.1341,electricity=0.314;natural-gas=2.13,,2.1341,0.108071,0.074585,0.182656,,identity,id-combustion-co2-from-fuel,reference,oil-and-gas,m3,1.0128016494072443
+mine_underground-coal,0.002097,0.03,diesel=0.03;electricity=0.0576,,0.03,0.0020973,0.0,0.002097,,guess,id-combustion-co2-from-fuel,conventional,mining,t,1.0001430615164522
+mine_underground-coal-cutting,0.0,0.0,electricity=0.0133,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,mining,t,
+mobile-equipment_battery-electric,0.0,0.0,electricity=1.18,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,mobile-equipment,GJ,
+mobile-equipment_diesel,0.272505849,3.89851,diesel=3.9,,3.89851,0.272545,,0.272545,,identity,id-combustion-co2-from-fuel,conventional,mobile-equipment,GJ,1.000143670310724
+mobile-equipment_diesel-electric,0.23276700000000003,3.33,diesel=3.33,,3.33,0.2328,,0.2328,,guess,id-combustion-co2-from-fuel,efficient variant,mobile-equipment,GJ,1.0001417726739614
+mobile-equipment_hydrogen-combustion,0.0,0.0,hydrogen=5.56,,5.55556,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,mobile-equipment,GJ,
+mobile-equipment_hydrogen-fuel-cell,0.0,0.0,hydrogen=3.07,,3.07013,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,mobile-equipment,GJ,
+mobile-equipment_spark-ignition,0.2702705,5.40541,natural-gas=5.41,,5.40541,0.27373,,0.27373,,guess,id-combustion-co2-from-fuel,conventional,mobile-equipment,GJ,1.0128001391198815
+motor_induction-standard,0.0,0.0,electricity=1.1,,,0.0,0.0,0.0,0.0,sourced,,conventional,machine-drive,GJ,
+motor_premium-efficiency,0.0,0.0,electricity=1.07,,,0.0,0.0,0.0,0.0,sourced,,efficient variant,machine-drive,GJ,
+motor_variable-speed,0.0,0.0,electricity=1.1,,,0.0,0.0,0.0,0.0,sourced,,efficient variant,machine-drive,GJ,
+no-abatement_coal-mine-methane,0.0,0.0,,,,,0.0,0.0,,,,conventional,mining,t,
+no-abatement_methane,0.0,0.0,,,,,,,,,,conventional,oil-and-gas,t,
+no-abatement_n2o,0.0,0.0,,,,,0.0,0.0,,,,conventional,chemicals,t,
+no-abatement_sf6,0.0,0.0,,,,,0.0,0.0,,,,conventional,non-ferrous-metals,t,
+oven_electric,0.0,0.0,electricity=0.45,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,food-and-beverage,t,
+oven_fuel-fired,0.042400400000000005,0.848008,electricity=0.0125;natural-gas=0.848,,0.848008,0.0462291,0.0,0.0462291,0.0,sourced,,conventional,food-and-beverage,t,1.0902986764275808
+oven_fuel-fired_efficiency-moderate,0.040456700000000005,0.809134,electricity=0.0119;natural-gas=0.809,,0.809134,0.0441099,,0.0441099,,estimated,est-variant-host-combustion-co2,efficient variant,food-and-beverage,t,1.0902990110414343
+paper-machine,0.0,0.0,electricity=0.612;steam=1.12,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,pulp-and-paper,t,
+paper-machine_efficiency-moderate,0.0,0.0,electricity=0.595;steam=1.09,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,pulp-and-paper,t,
+paper-machine_efficiency-strong,0.0,0.0,electricity=0.516;steam=0.949,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,pulp-and-paper,t,
+paper-machine_waterless,0.26749,5.3498,electricity=1.4;natural-gas=5.35,,5.3498,0.270914,,0.270914,,estimated,id-combustion-co2-from-fuel,prospective,pulp-and-paper,t,1.0128004785225615
+paper-machine_with-dryer-section,0.0,0.0,electricity=2.34;heat=5.25,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,reference,pulp-and-paper,t,
+pellet-plant_induration,0.03319995,0.663999,electricity=0.0742;natural-gas=0.664,,0.663999,0.0336249,0.0233751,0.057,,identity,id-combustion-co2-from-fuel,conventional,iron-and-steel,t,1.0127997180718646
+pellet-plant_induration_efficiency-moderate,0.03054395,0.610879,electricity=0.0683;natural-gas=0.611,,0.610879,0.0309349,,0.0309349,,estimated,emission-fix,efficient variant,iron-and-steel,t,1.0127995887892693
+pellet-plant_plasma-electric,0.0,0.0,electricity=0.65,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,iron-and-steel,t,
+pellet-plant_wood,0.0,0.0,biomass=3;electricity=0.6,,3.0,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,other-industry,t,
+pickling-line_acid,0.0,0.0,electricity=0.0271;steam=0.176,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,iron-and-steel,t,
+pipeline_crude-oil,0.0,0.0,,,,0.0,,0.0,,identity,emission-fix,conventional,oil-and-gas,m3,
+pipeline_hydrogen,0.0,0.0,electricity=0.02,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,hydrogen,GJ,
+pipeline_natural-gas,0.0,0.0,,,,0.0,,0.0,,identity,emission-fix,conventional,oil-and-gas,1000-m3,
+preheater_ladle,0.0011096,0.022192,natural-gas=0.0222,,0.022192,0.0011238,,0.0011238,,identity,id-combustion-co2-from-fuel,conventional,iron-and-steel,t,1.0127974044700794
+press_high-pressure-processing,0.0,0.0,electricity=0.0507,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,food-and-beverage,t,
+press_hot-platen,0.0,0.0,biomass=1.3,,1.3,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,other-industry,t,
+process-improvement_coal-mine-methane-drainage,0.0,0.0,electricity=0.7,,,0.0,1.07,1.07,,identity,id-zero-combustion-no-fossil,alternative,mining,t,
+process-improvement_hydrogen-blending,0.0,0.0,electricity=0.02,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,reference,hydrogen,GJ,
+process-improvement_landfill-gas-recovery,0.0,0.0,electricity=0.06,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,biofuels,GJ,
+process-improvement_log-thawing,0.0,0.0,steam=0.05,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,reference,pulp-and-paper,t,
+process-improvement_magnesium-cover-gas,0.0,0.0,,,,,0.0,0.0,,,,alternative,non-ferrous-metals,t,
+process-improvement_pfc-anode-effect-control,0.0,0.0,electricity=53.2,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,reference,non-ferrous-metals,t,
+pulp-mill_kraft,0.0,0.0,electricity=2.12;heat=12.5,,,0.0,,0.0,,identity,emission-fix,reference,pulp-and-paper,t,
+pulper_chemi-thermomechanical,0.0,0.0,electricity=2.86;heat=0.54,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,pulp-and-paper,t,
+pulper_fibreboard-refiner,0.0,0.0,electricity=0.545;heat=3.28,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,other-industry,t,
+pulper_groundwood,0.0,0.0,electricity=4.2;steam=0,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,pulp-and-paper,t,
+pulper_recycled-fibre,0.0,0.0,electricity=0.657;steam=0.67,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,pulp-and-paper,t,
+pulper_refiner-low-energy,0.0,0.0,electricity=3.52,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,pulp-and-paper,t,
+pulper_thermomechanical,0.0,0.0,electricity=4.11;steam=0.674,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,pulp-and-paper,t,
+pump_artificial-lift,0.0,0.0,electricity=0.17,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,oil-and-gas,m3,
+pump_electric-station,0.0,0.0,electricity=5e-05,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,oil-and-gas,m3-km,
+pump_electric-station_efficiency-moderate,0.0,0.0,electricity=4.6e-05,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,oil-and-gas,m3-km,
+pump_plunger-lift,0.0,0.0,electricity=0.01,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,oil-and-gas,t,
+pump_system,0.0,0.0,electricity=2.5,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,machine-drive,GJ,
+pump_system-low,0.0,0.0,electricity=5,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,machine-drive,GJ,
+pump_system_efficiency-moderate,0.0,0.0,electricity=2.17,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,machine-drive,GJ,
+pump_system_efficiency-strong,0.0,0.0,electricity=1.53,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,efficient variant,machine-drive,GJ,
+radio-frequency-heater_food,0.0,0.0,electricity=0.25,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,food-and-beverage,t,
+reactor_adipic-acid,0.046204,0.92408,electricity=0.193;natural-gas=0.924;steam=17.1,,0.92408,0.0467954,,0.0467954,,guess,id-combustion-co2-from-fuel,conventional,chemicals,t,1.012799757596745
+reactor_alcohol-to-jet,0.0033062300000000003,0.0661246,electricity=0.027;natural-gas=0.0661;steam=0.0366,,0.0661246,0.00334855,,0.00334855,,identity,id-combustion-co2-from-fuel,prospective,biofuels,GJ,1.0128000774295798
+reactor_alkylation,0.0,0.0,electricity=0.0147;steam=1.58,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,petroleum-refining,m3,
+reactor_ammonium-nitrate,0.0,0.0,electricity=0.0118;steam=0.237,,,0.0,,0.0,,identity,emission-fix,conventional,chemicals,t,
+reactor_anthraquinone-autoxidation,0.0,0.0,,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,chemicals,t,
+reactor_biomass-flash-pyrolysis,0.0,0.0,biomass=31;electricity=0.164,,31.0458,0.0,0.0674157,0.0674157,,identity,emission-fix,prospective,chemicals,t,
+reactor_catalytic-n2o,0.0,0.0,electricity=1.46,,,0.0,1.5e-05,1.5e-05,,identity,emission-fix,efficient variant,chemicals,t,
+reactor_catalytic-reforming,0.0,0.0,electricity=0.0294;heat=1.33,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,petroleum-refining,m3,
+reactor_catalytic-reforming_electric-heating,0.0,0.0,electricity=1.33;steam=1.36,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,reference,petroleum-refining,m3,
+reactor_chemical-depolymerization,0.0,0.0,electricity=1.4;heat=8.78,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,reference,chemicals,t,
+reactor_co2-to-dme,0.0,0.0,electricity=1.5,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,reference,chemicals,t,
+reactor_co2-to-ethanol,0.0,0.0,electricity=2,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,biofuels,GJ,
+reactor_co2-to-fischer-tropsch,0.0,0.0,electricity=1.43,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,biofuels,GJ,
+reactor_co2-to-gasoline,0.0,0.0,electricity=0.015,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,biofuels,GJ,
+reactor_co2-to-higher-alcohols,0.0,0.0,electricity=0.00976,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,chemicals,GJ,
+reactor_co2-to-methanol,0.08865,1.773,electricity=15.5;natural-gas=1.77,,1.773,0.0897847,,0.0897847,,estimated,id-combustion-co2-from-fuel,prospective,chemicals,t,1.012799774393683
+reactor_co2-to-ome1,0.0,0.0,electricity=0.0586,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,chemicals,GJ,
+reactor_co2-to-ome3-5,0.0,0.0,electricity=0.119,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,chemicals,GJ,
+reactor_delayed-coking,0.0,0.0,electricity=0.0247;heat=0.586;steam=0.0408,,,0.0,,0.0,,identity,emission-fix,conventional,petroleum-refining,m3,
+reactor_ebullated-bed-hydrocracking,0.04000000000000001,0.8,electricity=0.25;natural-gas=0.8,,0.8,0.040512,,0.040512,,guess,id-combustion-co2-from-fuel,conventional,oil-and-gas,m3,1.0127999999999997
+reactor_ecf-bleaching,0.0,0.0,electricity=0.0525;steam=1.84,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,pulp-and-paper,t,
+reactor_ethanol-to-ethylene,0.043750000000000004,0.875,natural-gas=0.875,,0.875,0.04431,0.0,0.04431,,identity,emission-fix,alternative,chemicals,t,1.0128
+reactor_ethylene-oxidation,0.1688115,3.37623,electricity=0.451;natural-gas=3.38,,3.37623,0.170972,0.54,0.710972,,estimated,id-combustion-co2-from-fuel,conventional,chemicals,t,1.0127982986941055
+reactor_ethylene-oxidation_ccs-concentrated,0.1688115,3.37623,electricity=0.696;natural-gas=3.38;steam=0.137,,3.37623,0.170972,0.54,0.391035,0.319937,estimated,ccs-host-emissions,prospective,chemicals,t,1.0127982986941055
+reactor_fluid-catalytic-cracking,0.013941795,0.2605943,electricity=0.0234;natural-gas=0.0782;refinery-gas=0.182;steam=0.00758,,0.260594,0.147278,0.125968,0.273246,,sourced,,conventional,petroleum-refining,m3,10.563776041750721
+reactor_fluid-catalytic-cracking_ccs-diffuse,0.013941795,0.2605943,electricity=0.126;natural-gas=0.0782;refinery-gas=0.182;steam=0.927,,0.260594,0.147278,0.125968,0.027325,0.245921,estimated,ccs-host-emissions,prospective,petroleum-refining,m3,10.563776041750721
+reactor_fluid-catalytic-cracking_ccs-oxy-fuel,0.013941795,0.2605943,electricity=0.183;natural-gas=0.0782;refinery-gas=0.182;steam=0.0559,,0.260594,0.147278,0.125968,0.160122,0.113124,estimated,ccs-host-emissions,prospective,petroleum-refining,m3,10.563776041750721
+reactor_fluid-coking,0.0,0.0,electricity=0.679;steam=0.182,,,0.17,,0.17,,guess,,conventional,oil-and-gas,m3,inf
+reactor_gas-to-liquids,0.0446276,0.892552,natural-gas=0.893,,0.892552,0.0256508,,0.0256508,,estimated,emission-fix,alternative,oil-and-gas,GJ,0.574774354883525
+reactor_haber-bosch-electrolytic,0.0,0.0,electricity=16.6,,,0.0,,0.0,,identity,emission-fix,prospective,chemicals,t,
+reactor_haber-bosch-loop,0.0,0.0,electricity=3.24,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,component,chemicals,t,
+reactor_hydroprocessing,0.0,0.0,electricity=0.0294;heat=0.719;steam=0.0893,,,0.0,,0.0,,identity,emission-fix,conventional,petroleum-refining,m3,
+reactor_hydroprocessing_electric-heating,0.0,0.0,electricity=2.54;steam=1.15,,,0.0,,0.0,,identity,emission-fix,reference,petroleum-refining,m3,
+reactor_hydroprocessing_hydrogen-fuel,0.0,0.0,electricity=0.0988;hydrogen=0.727;steam=0.186,,0.727204,0.0,,0.0,,identity,emission-fix,reference,petroleum-refining,m3,
+reactor_hydrothermal-liquefaction,0.0,0.0,biomass=0.159;electricity=0.0579,,0.15854,0.0,,0.0,,identity,emission-fix,prospective,biofuels,GJ,
+reactor_hydrotreating-lipids,0.000434063,0.00868126,bioliquid=0.0365;electricity=0.00894;natural-gas=0.00868,,0.0451513,0.000439619,,0.000439619,,identity,emission-fix,conventional,biofuels,GJ,1.0127999852555964
+reactor_integrated-upgrader,0.2078785,4.15757,electricity=0.272;natural-gas=4.16,,4.15757,0.210539,,0.210539,,identity,id-combustion-co2-from-fuel,reference,oil-and-gas,m3,1.0127983413388109
+reactor_isomerization,0.0,0.0,electricity=0.00911;steam=1.11,,,0.0,,0.0,,identity,emission-fix,conventional,petroleum-refining,m3,
+reactor_methane-pyrolysis,0.01241415,0.248283,electricity=0.254;natural-gas=0.248,,0.248283,0.0125731,0.0015323,0.0141054,,identity,id-combustion-co2-from-fuel,prospective,hydrogen,GJ,1.012803937442354
+reactor_methanol-loop,0.0,0.0,electricity=0.36;steam=2.09,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,component,chemicals,t,
+reactor_methanol-to-olefins,0.3574251,6.63326,electricity=0.0594;natural-gas=1.48;process-off-gas=5.15;steam=0.521,,6.63326,0.279621,0.0,0.279621,,sourced,,alternative,chemicals,t,0.7823205477175498
+reactor_nitric-acid,0.0,0.0,electricity=0.0135;steam=0.139,,,0.0,0.0,0.0,,identity,id-zero-combustion-no-fossil,conventional,chemicals,t,
+reactor_oxygen-delignification,0.0,0.0,electricity=0.0242;steam=1,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,pulp-and-paper,t,
+reactor_partial-upgrading,0.013554550000000002,0.271091,electricity=0.0453;natural-gas=0.271,,0.271091,0.013728,,0.013728,,identity,id-combustion-co2-from-fuel,prospective,oil-and-gas,m3,1.012796441047471
+reactor_plastics-pyrolysis,0.216372,4.32744,electricity=2.3;natural-gas=4.33,,4.32744,0.219142,0.023858,0.243,,identity,id-combustion-co2-from-fuel,alternative,chemicals,t,1.012802026140166
+reactor_polymerization-extrusion,0.0,0.0,electricity=0.223;steam=2.13,,,0.0,,0.0,,identity,emission-fix,conventional,chemicals,t,
+reactor_polymerization-extrusion_efficiency-strong,0.0,0.0,electricity=0.201;steam=1.92,,,0.0,,0.0,,identity,emission-fix,efficient variant,chemicals,t,
+reactor_propane-dehydrogenation,0.6950000000000001,13.9,electricity=0.443;natural-gas=13.9,,13.9,0.703896,0.527104,1.231,,guess,id-combustion-co2-from-fuel,alternative,chemicals,t,1.0128
+reactor_pyrolysis-oil,0.00794965,0.158993,electricity=0.0334;natural-gas=0.159,,0.158993,0.00805141,,0.00805141,,identity,id-combustion-co2-from-fuel,reference,biofuels,GJ,1.0128005635468227
+reactor_silicothermic,6.0,120.0,electricity=11.5;natural-gas=120,,120.0,6.0768,5.0,11.0768,,guess,id-combustion-co2-from-fuel,conventional,non-ferrous-metals,t,1.0128000000000001
+reactor_small-nuclear,0.0,0.0,nuclear=1.05,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,heat-supply,GJ,
+reactor_small-nuclear-power,0.0,0.0,nuclear=2.7,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,power-generation,GJ,
+reactor_steel-offgas-chemicals,0.0,0.0,steam=6.25,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,reference,iron-and-steel,t,
+reactor_sulphuric-acid-metallurgical,0.0,0.0,electricity=0.122,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,non-ferrous-metals,t,
+reactor_thermal-n2o-destruction,0.25,5.0,natural-gas=5,,5.0,0.2532,0.0,0.2532,,guess,id-combustion-co2-from-fuel,alternative,chemicals,t,1.0128
+reactor_torrefaction,0.0,0.0,biomass=3;electricity=0.8,,3.0,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,other-industry,t,
+reactor_urea-synthesis,0.0,0.0,electricity=0.165;steam=2.22,,,0.0,-0.695,-0.695,,identity,id-zero-combustion-no-fossil,conventional,chemicals,t,
+reciprocating-engine_chp,0.11999200000000002,2.39984,natural-gas=2.4,,2.39984,0.121528,,0.121528,,identity,emission-fix,conventional,heat-supply,GJ,1.012800853390226
+reciprocating-engine_diesel-field,0.185235,2.65,diesel=2.65,,2.65,0.185261,,0.185261,,guess,id-combustion-co2-from-fuel,conventional,machine-drive,GJ,1.0001403622425566
+reciprocating-engine_drive,0.163743,3.27486,natural-gas=3.27,,3.27486,0.165839,,0.165839,,identity,id-combustion-co2-from-fuel,conventional,machine-drive,GJ,1.012800547198964
+reciprocating-engine_drive_efficiency-moderate,0.1506435,3.01287,natural-gas=3.01,,3.01287,0.152572,,0.152572,,proxy,est-variant-host-combustion-co2,efficient variant,machine-drive,GJ,1.0128017471713018
+reciprocating-engine_dual-fuel,0.034975,0.6,diesel=0.25;natural-gas=0.35,,0.6,0.0352015,,0.0352015,,guess,id-combustion-co2-from-fuel,alternative,oil-and-gas,m,1.0064760543245175
+reciprocating-engine_gasoline-propane,0.23625000000000002,3.5,gasoline=3.5,,3.5,0.230685,,0.230685,,guess,id-combustion-co2-from-fuel,conventional,machine-drive,GJ,0.9764444444444443
+refinery_alumina,0.4615625,9.23125,electricity=0.687;natural-gas=9.23,,9.23125,0.46747,,0.46747,,estimated,id-combustion-co2-from-fuel,reference,non-ferrous-metals,t,1.0127989167230873
+refinery_conversion,0.1495,2.8,natural-gas=0.9;refinery-gas=1.9,,2.8,0.139835,0.038377,0.178212,,guess,id-combustion-co2-from-fuel,reference,petroleum-refining,m3,0.9353511705685619
+refinery_deep-conversion,0.156519097,2.660758,electricity=0.238;natural-gas=0.399;petroleum-coke=0.399;refinery-gas=1.86,,2.66076,0.141192,0.049995,0.191187,,guess,id-combustion-co2-from-fuel,reference,petroleum-refining,m3,0.902075227280413
+refinery_hydroskimming,0.1170811,2.158177,electricity=0.0412;natural-gas=0.324;refinery-gas=1.83,,2.15818,0.107401,0.025012,0.132413,,guess,id-combustion-co2-from-fuel,reference,petroleum-refining,m3,0.9173214122518494
+refinery_nickel-matte,0.0,0.0,electricity=4.82;steam=11.5,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,non-ferrous-metals,t,
+refinery_sugar-beet,0.034723250000000004,0.694465,electricity=0.0987;natural-gas=0.694,,0.694465,0.0351677,,0.0351677,,estimated,id-combustion-co2-from-fuel,reference,food-and-beverage,t,1.0127997811264786
+resistance-heater_hvac,0.0,0.0,electricity=1,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,space-conditioning,GJ,
+rolling-mill_cold,0.010000000000000002,0.2,electricity=0.223;natural-gas=0.2,,0.2,0.010128,,0.010128,,estimated,id-combustion-co2-from-fuel,conventional,iron-and-steel,t,1.0127999999999997
+rolling-mill_cold_efficiency-moderate,0.0092,0.184,electricity=0.205;natural-gas=0.184,,0.184,0.00931776,,0.00931776,,proxy,est-variant-host-combustion-co2,efficient variant,iron-and-steel,t,1.0128
+rolling-mill_continuous-casting,0.203525,4.0705,electricity=0.69;natural-gas=4.07,,4.0705,0.20613,,0.20613,,estimated,id-combustion-co2-from-fuel,reference,non-ferrous-metals,t,1.0127994103918436
+rolling-mill_hot,0.010950000000000001,0.219,electricity=0.169;natural-gas=0.219,,0.219,0.0110902,,0.0110902,,guess,id-combustion-co2-from-fuel,conventional,iron-and-steel,t,1.0128036529680364
+rolling-mill_hot_efficiency-moderate,0.0107398,0.214796,electricity=0.166;natural-gas=0.215,,0.214796,0.0108773,,0.0108773,,guess,id-combustion-co2-from-fuel,efficient variant,iron-and-steel,t,1.0128028454906048
+rolling-mill_ring,0.09000000000000001,1.8,electricity=0.8;natural-gas=1.8,,1.8,0.091152,,0.091152,,guess,id-combustion-co2-from-fuel,reference,non-ferrous-metals,t,1.0128
+rolling-mill_thin-slab,0.0075562500000000005,0.151125,electricity=0.185;natural-gas=0.151,,0.151125,0.00765297,,0.00765297,,estimated,id-combustion-co2-from-fuel,alternative,iron-and-steel,t,1.0128
+separator_aromatics-extraction,0.01815485,0.363097,electricity=0.0144;natural-gas=0.363;steam=3.58,,0.363097,0.0183872,0.09,0.108387,,estimated,id-combustion-co2-from-fuel,conventional,chemicals,t,1.0127982329790661
+separator_aromatics-extraction_efficiency-moderate,0.01149055,0.229811,electricity=0.00908;natural-gas=0.23;steam=2.27,,0.229811,0.0116376,,0.0116376,,estimated,id-combustion-co2-from-fuel,efficient variant,chemicals,t,1.0127974727058322
+separator_biogas-upgrading,0.0,0.0,electricity=0.0174;heat=0.0947,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,component,biofuels,GJ,
+separator_clarifier,0.0,0.0,,,,0.0,,0.0,,identity,emission-fix,conventional,pulp-and-paper,m3,
+separator_dry-stack-tailings,0.0,0.0,electricity=0.00665,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,oil-and-gas,t,
+separator_gravity-magnetic,0.0,0.0,electricity=0.0177,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,mining,t,
+separator_lignin-extraction,0.0,0.0,electricity=0.5,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,reference,pulp-and-paper,t,
+separator_membrane-bioreactor,0.0,0.0,electricity=0.00167,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,pulp-and-paper,m3,
+separator_naphthenic-froth-treatment,0.015,0.3,electricity=0.05;natural-gas=0.3,,0.3,0.015192,,0.015192,,guess,id-combustion-co2-from-fuel,conventional,oil-and-gas,m3,1.0128000000000001
+separator_non-aqueous,0.0,0.0,electricity=0.4;steam=0.5,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,oil-and-gas,m3,
+separator_ore-sorting,0.0,0.0,electricity=0.00319,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,mining,t,
+separator_paraffinic-froth-treatment,0.025,0.5,electricity=0.1;natural-gas=0.5,,0.5,0.02532,,0.02532,,guess,id-combustion-co2-from-fuel,alternative,oil-and-gas,m3,1.0128
+separator_produced-water-recycling,0.0,0.0,electricity=0.01,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,oil-and-gas,m3,
+separator_reduced-emission-completion,0.02097,0.3,diesel=0.3,,0.3,0.020973,,0.020973,,guess,id-combustion-co2-from-fuel,alternative,oil-and-gas,t,1.0001430615164522
+separator_reverse-osmosis,0.0,0.0,electricity=0.0122,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,reference,mining,m3,
+separator_thickening-filtration,0.0,0.0,electricity=0.0035,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,mining,t,
+separator_warm-lime-softening,0.0,0.0,,,,0.0,,0.0,,identity,emission-fix,conventional,oil-and-gas,m3,
+separator_warm-water-extraction,0.0,0.0,electricity=0.35;steam=1.4,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,oil-and-gas,m3,
+shaft-furnace_direct-reduction,0.5277999999999999,10.556,electricity=0.216;natural-gas=10.6,,10.556,0.53,,0.53,,sourced,,conventional,iron-and-steel,t,1.004168245547556
+shaft-furnace_direct-reduction_ccs-concentrated,0.5277999999999999,10.556,electricity=0.399;natural-gas=10.6;steam=0.102,,10.556,0.53,,0.2915,0.2385,estimated,ccs-host-emissions,alternative,iron-and-steel,t,1.004168245547556
+shaft-furnace_electrolytic-hydrogen,0.0,0.0,biomass=1.08;electricity=12.5,,1.07786,0.0,0.051,0.05,,identity,id-zero-combustion-no-fossil,reference,iron-and-steel,t,
+shaft-furnace_hydrogen-direct-reduction,0.099,1.98,electricity=1.23;hydrogen=6.82;natural-gas=1.98,,8.80435,0.04,,0.04,,sourced,,prospective,iron-and-steel,t,0.40404040404040403
+sinter-plant,0.1683043115,1.6045132999999998,by-product-gas=0.065;coke=1.54;electricity=0.069,,1.60451,0.169503,0.030497,0.2,,identity,id-combustion-co2-from-fuel,conventional,iron-and-steel,t,1.0071221496901461
+sinter-plant_efficiency-moderate,0.165149296,1.5744352,by-product-gas=0.0638;coke=1.51;electricity=0.0677,,1.57443,0.166325,,0.166325,,estimated,emission-fix,efficient variant,iron-and-steel,t,1.0071190373103376
+sinter-plant_efficiency-strong,0.142266208,1.3562816,by-product-gas=0.0549;coke=1.3;electricity=0.0583,,1.35628,0.14328,0.04472,0.188,,estimated,id-combustion-co2-from-fuel,efficient variant,iron-and-steel,t,1.0071260210998243
+smelting-vessel_bath-tuyere,0.0,0.0,electricity=0.0957;natural-gas=0,,0.0,0.0,,0.0,,identity,emission-fix,conventional,non-ferrous-metals,t,
+smelting-vessel_bottom-blowing,0.0,0.0,electricity=0.0957,,,0.0,,0.0,,identity,emission-fix,alternative,non-ferrous-metals,t,
+smelting-vessel_flash,0.0099643,0.199286,electricity=0.0615;natural-gas=0.199,,0.199286,0.0100918,,0.0100918,,estimated,id-combustion-co2-from-fuel,conventional,non-ferrous-metals,t,1.0127956805796694
+smelting-vessel_flash_efficiency-moderate,0.00916715,0.183343,electricity=0.0566;natural-gas=0.183,,0.183343,0.00928446,,0.00928446,,proxy,est-variant-host-combustion-co2,efficient variant,non-ferrous-metals,t,1.0127967798061555
+smelting-vessel_flash_efficiency-strong,0.00747325,0.149465,electricity=0.0461;natural-gas=0.149,,0.149465,0.00756885,,0.00756885,,proxy,est-variant-host-combustion-co2,efficient variant,non-ferrous-metals,t,1.0127922925099522
+smelting-vessel_low-shaft,1.5562681499999997,16.99995,coal=15.5;coke=1.55,,16.9999,1.79,,1.79,,sourced,,prospective,iron-and-steel,t,1.1501873889792067
+smelting-vessel_smelting-reduction,1.2028139999999998,13.3646,coal=13.4;electricity=0.16,,13.3646,1.1622,0.1378,1.3,,estimated,emission-fix,alternative,iron-and-steel,t,0.9662341808459164
+smelting-vessel_smelting-reduction_ccs-concentrated,1.2028139999999998,13.3646,coal=13.4;electricity=0.924;steam=0.427,,13.3646,1.1622,0.1378,0.3,1.0,estimated,ccs-host-emissions,prospective,iron-and-steel,t,0.9662341808459164
+smelting-vessel_top-submerged-lance,0.037500000000000006,0.75,electricity=0.0957;natural-gas=0.75,,0.75,0.03798,0.36202,0.4,,guess,id-combustion-co2-from-fuel,conventional,non-ferrous-metals,t,1.0128
+solar-collector,0.0,0.0,solar=2.22,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,heat-supply,GJ,
+solar-concentrator_line-focus,0.0,0.0,solar=1.8,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,heat-supply,GJ,
+solar-concentrator_point-focus,0.0,0.0,solar=2.3,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,heat-supply,GJ,
+steam-cracker_catalytic-naphtha,0.0,0.0,,,,,,,,,,alternative,chemicals,t,
+steam-cracker_electric,0.0,0.0,electricity=12.8;steam=2.94,,,0.0,0.00354379,0.00354379,,sourced,,prospective,chemicals,t,
+steam-cracker_fired-tubular,0.66786755,12.659500000000001,electricity=0.0684;natural-gas=5.68;process-off-gas=6.98,,12.6595,0.598237,0.0,0.598237,,sourced,,conventional,chemicals,t,0.8957419775822317
+steam-cracker_fired-tubular_ccs-diffuse,0.66786755,12.659500000000001,electricity=0.256;natural-gas=5.68;process-off-gas=6.98;steam=1.67,,12.6595,0.598237,0.0,0.151354,0.446883,estimated,ccs-host-emissions,prospective,chemicals,t,0.8957419775822317
+steam-cracker_fired-tubular_efficiency-moderate,0.549778,10.4211,electricity=0.0563;natural-gas=4.68;process-off-gas=5.74,,10.4211,0.492459,,0.492459,,estimated,emission-fix,efficient variant,chemicals,t,0.8957415538635595
+steam-cracker_fired-tubular_hydrogen-fuel,0.0,0.0,electricity=0.26;hydrogen=10.4;steam=4.59,,10.4091,,,0.00354379,,,,alternative,chemicals,t,
+steam-reformer_ammonia,0.8178000000000001,16.356,electricity=0.209;natural-gas=16.4,,16.356,0.68,1.25,1.93,,estimated,emission-fix,conventional,chemicals,t,0.8314991440449988
+steam-reformer_ammonia_ccs-concentrated,0.8178000000000001,16.356,electricity=1.01;natural-gas=16.4;steam=0.445,,16.356,0.68,1.25,0.8878,1.0422,estimated,ccs-host-emissions,alternative,chemicals,t,0.8314991440449988
+steam-reformer_ammonia_efficiency-moderate,0.6772750000000001,13.5455,electricity=0.173;natural-gas=13.5,,13.5455,0.563154,1.22718,1.79033,,estimated,emission-fix,efficient variant,chemicals,t,0.8314997600679193
+steam-reformer_ammonia_efficiency-strong,0.525495,10.5099,electricity=0.134;natural-gas=10.5,,10.5099,0.436949,1.11305,1.55,,estimated,emission-fix,efficient variant,chemicals,t,0.8314998239754896
+steam-reformer_methane,0.015089,0.30178,electricity=0.000586;natural-gas=0.302,,0.30178,0.0293533,0.034537,0.0634742,,sourced,,conventional,petroleum-refining,GJ,1.9453442905427794
+steam-reformer_methane_ccs-concentrated,0.015089,0.30178,electricity=0.0277;natural-gas=0.302;steam=0.0151,,0.30178,0.0293533,0.034537,0.0280556,0.0354186,estimated,ccs-host-emissions,alternative,petroleum-refining,GJ,1.9453442905427794
+steam-reformer_methane_ccs-diffuse,0.015089,0.30178,electricity=0.0245;natural-gas=0.302;steam=0.214,,0.30178,0.0293533,0.034537,0.0067635,0.0571268,estimated,ccs-host-emissions,prospective,petroleum-refining,GJ,1.9453442905427794
+steam-reformer_methane_efficiency-moderate,0.0138819,0.277638,electricity=0.000539;natural-gas=0.278,,0.277638,0.027005,0.035292,0.062297,,proxy,est-variant-host-combustion-co2,efficient variant,petroleum-refining,GJ,1.9453388945317283
+steam-reformer_methanol,0.60274,12.0548,electricity=0.148;natural-gas=12.1,,12.0548,0.610455,,0.610455,,identity,id-combustion-co2-from-fuel,conventional,chemicals,t,1.0127998805455087
+steam-turbine_back-pressure,0.0,0.0,biomass=1.47,,1.47487,0.0,,0.0,,identity,emission-fix,conventional,heat-supply,GJ,
+steam-turbine_condensing,0.0,0.0,steam=2.73,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,power-generation,GJ,
+steam-turbine_drive,0.0,0.0,steam=1.54,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,machine-drive,GJ,
+steam-turbine_waste-heat,0.0,0.0,,,,0.0,,0.0,,identity,emission-fix,alternative,power-generation,GJ,
+storage-cavern_hydrogen,0.0,0.0,electricity=0.03,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,reference,hydrogen,GJ,
+thermal-storage_electric,0.0,0.0,electricity=1.05,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,heat-supply,GJ,
+thermal-storage_heat-charged,0.0,0.0,,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,heat-supply,GJ,
+transesterification-unit_acid-catalyzed,0.0035495400000000003,0.0709908,electricity=0.00919;natural-gas=0.071,,0.0709908,0.00359497,,0.00359497,,identity,id-combustion-co2-from-fuel,alternative,biofuels,GJ,1.0127988415400304
+transesterification-unit_alkali-catalyzed,0.002677235,0.0535447,electricity=0.00421;natural-gas=0.0535,,0.0535447,0.0027115,,0.0027115,,estimated,id-combustion-co2-from-fuel,conventional,biofuels,GJ,1.0127986523409414
+transesterification-unit_heterogeneous-catalyst,0.0,0.0,steam=0.0659,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,biofuels,GJ,
+transesterification-unit_supercritical-methanol,0.0,0.0,steam=0.213,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,biofuels,GJ,
+turboexpander_ngl-recovery,0.0,0.0,electricity=0.0585,,,0.0,,0.0,,identity,emission-fix,conventional,oil-and-gas,1000-m3,
+turboexpander_pressure-let-down,0.052083500000000005,1.04167,natural-gas=1.04,,1.04167,0.0527502,,0.0527502,,identity,emission-fix,efficient variant,power-generation,GJ,1.0128005990380828
+ultraviolet-curer_infrared,0.0,0.0,electricity=0.3,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,other-industry,t,
+valve_pressure-let-down,0.005000000000000001,0.1,natural-gas=0.1,,0.1,0.005064,,0.005064,,guess,id-combustion-co2-from-fuel,conventional,oil-and-gas,1000-m3,1.0127999999999997
+vapour-recompressor_evaporation,0.0,0.0,electricity=0.194;steam=0.0288,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,alternative,pulp-and-paper,t,
+well_co2-storage,0.0,0.0,electricity=0.05,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,conventional,co2-capture,t,
+well_cyclic-steam,0.0,0.0,steam=8.12,,,0.0,,0.0,,identity,emission-fix,conventional,oil-and-gas,m3,
+well_disposal-injection,0.0,0.0,,,,0.0,,0.0,,identity,emission-fix,conventional,oil-and-gas,m3,
+well_electromagnetic-heating,0.0225427,0.450854,electricity=0.688;natural-gas=0.451,,0.450854,0.0228312,,0.0228312,,identity,id-combustion-co2-from-fuel,prospective,oil-and-gas,m3,1.0127979345863627
+well_in-situ-oxy-combustion,0.28241299999999997,5.64826,electricity=0.34;natural-gas=5.65,,5.64826,0.286028,,0.0314491,0.255,estimated,id-combustion-co2-from-fuel,prospective,oil-and-gas,m3,1.012800402247772
+well_sagd,0.0,0.0,electricity=0.256;steam=6.81,,,0.0,,0.0,,identity,emission-fix,conventional,oil-and-gas,m3,
+well_solvent-assisted,0.0,0.0,steam=3.91,,,,,,,,,prospective,oil-and-gas,m3,
+well_solvent-only,0.0,0.0,electricity=0.6,,,0.0,,0.0,,identity,id-zero-combustion-no-fossil,prospective,oil-and-gas,m3,

@@ -5,13 +5,45 @@ autothermal-reformer_hydrogen_ccs-concentrated,Centralized hydrogen production
 capture-unit_chemical-solvent,"CO2 capture, concentrated streams"
 capture-unit_cryogenic-condensation,"CO2 capture, concentrated streams"
 capture-unit_physical-solvent,"CO2 capture, concentrated streams"
+combustion-turbine_drive,Compressed air
+combustion-turbine_drive,Fans and blowers
+combustion-turbine_drive,Pumps
+combustion-turbine_drive,combustion-turbine
+combustion-turbine_drive_efficiency-moderate,Compressed air
+combustion-turbine_drive_efficiency-moderate,Fans and blowers
+combustion-turbine_drive_efficiency-moderate,Pumps
+combustion-turbine_drive_efficiency-moderate,combustion-turbine
+compressor_air-system,compressor
+compressor_air-system-low,compressor
+compressor_air-system_efficiency-moderate,compressor
+compressor_air-system_efficiency-strong,compressor
 electrolyzer_low-temperature-central,Centralized hydrogen production
 electrolyzer_solid-oxide,Centralized hydrogen production
+fan_system,fan
+fan_system-low,fan
+fan_system_efficiency-moderate,fan
+fan_system_efficiency-strong,fan
 gasifier_biomass-waste,Centralized hydrogen production
 gasifier_coal-petroleum-coke_ccs-concentrated,Centralized hydrogen production
 liquefaction-train_hydrogen,Hydrogen distribution
+motor_induction-premium,motor
+motor_induction-standard,motor
+motor_premium-efficiency,motor
+motor_variable-speed,motor
 pipeline_hydrogen,Hydrogen distribution
+pump_system,pump
+pump_system-low,pump
+pump_system_efficiency-moderate,pump
+pump_system_efficiency-strong,pump
 reactor_methane-pyrolysis,Centralized hydrogen production
+reciprocating-engine_drive,Compressed air
+reciprocating-engine_drive,Fans and blowers
+reciprocating-engine_drive,Pumps
+reciprocating-engine_drive,reciprocating-engine
 steam-reformer_methane,Centralized hydrogen production
 steam-reformer_methane_ccs-concentrated,Centralized hydrogen production
 steam-reformer_methane_ccs-diffuse,Centralized hydrogen production
+steam-turbine_drive,Compressed air
+steam-turbine_drive,Fans and blowers
+steam-turbine_drive,Pumps
+steam-turbine_drive,steam-turbine

@@ -40,7 +40,6 @@ haul-truck_dual-fuel,Oil sands mining and extraction: ore (t)
 heat-pump_heat-transformer,"Heat, low temperature (< 150 degC)"
 heat-pump_heat-transformer,"Heat, medium temperature (150-400 degC)"
 heat-pump_industrial,"Heat, low temperature (< 150 degC)"
-heat-pump_industrial,"Heat, medium temperature (150-400 degC)"
 heat-pump_very-high-temperature,"Heat, low temperature (< 150 degC)"
 heat-pump_very-high-temperature,"Heat, medium temperature (150-400 degC)"
 heat-recovery-unit_waste-heat,"Heat, low temperature (< 150 degC)"
@@ -53,7 +52,6 @@ reactor_partial-upgrading,Bitumen upgrading
 reactor_small-nuclear,"Heat, low temperature (< 150 degC)"
 reactor_small-nuclear,"Heat, medium temperature (150-400 degC)"
 reciprocating-engine_chp,"Heat, low temperature (< 150 degC)"
-reciprocating-engine_chp,"Heat, medium temperature (150-400 degC)"
 separator_dry-stack-tailings,Oil sands tailings
 separator_naphthenic-froth-treatment,Oil sands mining and extraction: bitumen (m3)
 separator_non-aqueous,Oil sands mining and extraction: bitumen (m3)
@@ -63,7 +61,6 @@ separator_thickening-filtration,Oil sands tailings
 separator_warm-lime-softening,Produced water handling
 separator_warm-water-extraction,Oil sands mining and extraction: bitumen (m3)
 solar-collector,"Heat, low temperature (< 150 degC)"
-solar-collector,"Heat, medium temperature (150-400 degC)"
 solar-concentrator_line-focus,"Heat, high temperature (> 400 degC)"
 solar-concentrator_line-focus,"Heat, low temperature (< 150 degC)"
 solar-concentrator_line-focus,"Heat, medium temperature (150-400 degC)"
@@ -72,7 +69,6 @@ steam-reformer_methane_ccs-concentrated,On-site hydrogen production
 steam-reformer_methane_ccs-diffuse,On-site hydrogen production
 steam-turbine_back-pressure,"Heat, low temperature (< 150 degC)"
 steam-turbine_back-pressure,"Heat, medium temperature (150-400 degC)"
-steam-turbine_back-pressure_ccs-diffuse,"Heat, low temperature (< 150 degC)"
 thermal-storage_electric,"Heat, low temperature (< 150 degC)"
 thermal-storage_electric,"Heat, medium temperature (150-400 degC)"
 thermal-storage_heat-charged,"Heat, low temperature (< 150 degC)"

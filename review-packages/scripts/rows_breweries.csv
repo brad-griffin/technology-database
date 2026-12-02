@@ -38,7 +38,6 @@ heat-pump_heat-transformer,"Heat, low temperature (< 150 degC)"
 heat-pump_heat-transformer,"Heat, medium temperature (150-400 degC)"
 heat-pump_hvac,HVAC heating
 heat-pump_industrial,"Heat, low temperature (< 150 degC)"
-heat-pump_industrial,"Heat, medium temperature (150-400 degC)"
 heat-pump_very-high-temperature,"Heat, low temperature (< 150 degC)"
 heat-pump_very-high-temperature,"Heat, medium temperature (150-400 degC)"
 heat-recovery-unit_waste-heat,"Heat, low temperature (< 150 degC)"
@@ -53,6 +52,7 @@ lighting_hid,Lighting
 lighting_led,Lighting
 lighting_led-controls,Lighting
 lighting_led-high-bay,Lighting
+motor_induction-premium,motor
 motor_induction-standard,motor
 motor_premium-efficiency,motor
 motor_variable-speed,motor
@@ -64,16 +64,13 @@ radio-frequency-heater_food,"Cooking, pasteurizing and sterilizing"
 reactor_small-nuclear,"Heat, low temperature (< 150 degC)"
 reactor_small-nuclear,"Heat, medium temperature (150-400 degC)"
 reciprocating-engine_chp,"Heat, low temperature (< 150 degC)"
-reciprocating-engine_chp,"Heat, medium temperature (150-400 degC)"
 resistance-heater_hvac,HVAC heating
 solar-collector,"Heat, low temperature (< 150 degC)"
-solar-collector,"Heat, medium temperature (150-400 degC)"
 solar-concentrator_line-focus,"Heat, high temperature (> 400 degC)"
 solar-concentrator_line-focus,"Heat, low temperature (< 150 degC)"
 solar-concentrator_line-focus,"Heat, medium temperature (150-400 degC)"
 steam-turbine_back-pressure,"Heat, low temperature (< 150 degC)"
 steam-turbine_back-pressure,"Heat, medium temperature (150-400 degC)"
-steam-turbine_back-pressure_ccs-diffuse,"Heat, low temperature (< 150 degC)"
 thermal-storage_electric,"Heat, low temperature (< 150 degC)"
 thermal-storage_electric,"Heat, medium temperature (150-400 degC)"
 thermal-storage_heat-charged,"Heat, low temperature (< 150 degC)"

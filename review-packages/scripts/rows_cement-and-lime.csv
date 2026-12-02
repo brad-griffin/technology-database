@@ -20,7 +20,13 @@ capture-unit_cryogenic-condensation,"CO2 capture, concentrated streams"
 capture-unit_membrane-cryogenic,"CO2 capture, diffuse (dilute) streams"
 capture-unit_physical-solvent,"CO2 capture, concentrated streams"
 chiller_hvac,HVAC cooling
+combustion-turbine_drive,Compressed air
+combustion-turbine_drive,Fans and blowers
+combustion-turbine_drive,Pumps
 combustion-turbine_drive,combustion-turbine
+combustion-turbine_drive_efficiency-moderate,Compressed air
+combustion-turbine_drive_efficiency-moderate,Fans and blowers
+combustion-turbine_drive_efficiency-moderate,Pumps
 combustion-turbine_drive_efficiency-moderate,combustion-turbine
 compressor_air-system,compressor
 compressor_air-system-low,compressor
@@ -60,6 +66,7 @@ lighting_hid,Lighting
 lighting_led,Lighting
 lighting_led-controls,Lighting
 lighting_led-high-bay,Lighting
+motor_induction-premium,motor
 motor_induction-standard,motor
 motor_premium-efficiency,motor
 motor_variable-speed,motor
@@ -67,6 +74,12 @@ pump_system,pump
 pump_system-low,pump
 pump_system_efficiency-moderate,pump
 pump_system_efficiency-strong,pump
+reciprocating-engine_drive,Compressed air
+reciprocating-engine_drive,Fans and blowers
+reciprocating-engine_drive,Pumps
 reciprocating-engine_drive,reciprocating-engine
 resistance-heater_hvac,HVAC heating
+steam-turbine_drive,Compressed air
+steam-turbine_drive,Fans and blowers
+steam-turbine_drive,Pumps
 steam-turbine_drive,steam-turbine

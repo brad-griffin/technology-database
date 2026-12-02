@@ -1,8 +1,8 @@
 # Electricity scope review, 2026-11-27
 
-Brad chose option 1: each process archetype's electricity measures one scope, and the machine-drive service requests (pumps, fans and blowers, compressed air, materials handling, and materials processing) come on top of it. This review puts each archetype's electricity sources on that one scope where a source states what it covers.
+Brad chose option 1: each process archetype's electricity measures one scope, and the machine-drive service requests (pumps, fans and blowers, compressed air, materials handling, and materials processing) are then split out of it (Brad's later ruling; see the machine-drive section). This review puts each archetype's electricity sources on that one scope where a source states what it covers.
 
-**State:** the record changes are in the CIMS worktree `techdb-into-cims` (branch techdb-sector-cop). Brad's builds of 2026-11-27 pass all checks, the last at 15:44, and the review packages were rebuilt from it. Nothing is committed in either repository.
+**State:** the record changes are in the CIMS worktree `techdb-into-cims` (branch techdb-sector-cop). Brad's build of 2026-11-30 (10:38) passes all checks, and the review packages were rebuilt from it. Brad commits.
 
 ## The scope rule
 
@@ -262,18 +262,21 @@ Rebuilt on 2026-11-27 from this build: all 14 packages, their Word documents, an
 ### Response to Navius
 `response_navius_2026-11-25.xlsx` (revised 2026-11-27): the energy-demand answer now describes energy-delivered, steam and heat as service requests, and the planned machine-drive requests; the heat-pump answer notes the recoverable waste heat on the energy-produced sheet.
 
+## Machine-drive requests (Brad 2026-11-27)
+
+Brad ruled: a split of each archetype's electricity, not on top, with the electricity scope confirmed for every archetype it applies to. Built in `pipeline/machine_drive.py`; the build of 16:42 passes all checks.
+
+- **Shares** (`reference/machine-drive-share.csv`, doe_2021_001, MECS 2018 footprints): machine-drive electricity over process electricity, and the components (pumps, fans, compressed air, materials handling, materials processing with "other systems") of all machine-drive energy. Mining, non-aluminum metals, and gas processing take proxy shares.
+- **Sector machines:** materials processing leaves out the share the sector's own archetypes hold, taken out of the base too (judgement): cement 0.95, steel and aluminum 0.8, pulp and paper 0.7, glass 0.5, chemicals, food, and other manufacturing 0.3, refining and gas 0.2, mining 0.9.
+- **Rulings** (`reference/machine-drive-request.csv`, one row per archetype with electricity): 182 `all`, 26 `no-processing` (mills, refiners, paper machines, casters, presses), 150 `none` (motor equipment, electric-heating and electrolytic units, measures and field operations, sectors with no machine-drive nodes: biofuels, hydrogen, crude oil). Each row gives the scope and how it was confirmed: one scope where the pool is within 2.5x; read source by source in this review where it spreads more; filled values follow their host or class.
+- **Units:** pumps, fans, and compressed air as useful output at the typical system efficiency (40%, 40%, 6.4%); handling and processing as shaft work at the motor's 90.6%; light industry's single node as shaft work. Capture variants take their host's split.
+- **Result:** 904 requests on 206 archetypes. The archetype keeps the rest of its electricity; the service-requests sheet shows `machine-drive-electricity`, so energy-requests + steam + heat + it = energy-delivered (checked on five archetypes). Median split 56% of the electricity (8 to 87%): precalciner kiln 0.318 to 0.133 GJ/t, kraft digester 0.296 to 0.038, paper machine 1.23 to 0.61.
+- **For CIMS:** the sector machine-drive nodes now get the process archetypes' requests, so their calibration covers only the rest.
+- The review packages and the response to Navius were rebuilt and revised after this build.
+
 ### Still open
-- The machine-drive requests are now built (see below); Brad still needs to review the two judgement files.
+- Brad to review the rulings and the sector-machine shares.
 - Waste heat is not judged for reactors, separators, blast furnaces, mining and mobile equipment, and other classes whose losses a share cannot describe.
-
-## Machine-drive requests (Brad, 2026-11-27)
-Brad's ruling: split each archetype's electricity, and confirm the electricity scope for every archetype where the split applies.
-
-- The split uses the MECS 2018 footprint shares (`doe_2021_001`) for pumps, fans, compressed air, materials handling, and materials processing, with a judged machine share by sector (`reference/machine-drive-share.csv`).
-- Each request is useful output: 40% for pumps and fans, 6.4% for compressed air, and shaft work at 90.6% for materials handling and processing.
-- `reference/machine-drive-request.csv` records the scope ruling for each archetype with electricity: 182 take all five end uses, 26 take all but materials processing, and 150 take none. Each row gives the scope and its basis.
-- Capture variants take their host's split, or none where the host has none.
-- The energy-delivered total does not change. The service-requests sheet gains a machine-drive-electricity column (the electricity equivalent of each request), and the readme and banners explain it (`pipeline/machine_drive.py`).
 
 ## Emissions identity and capture (Brad, 2026-11-27)
 Brad found emissions-total smaller than combustion plus process on some archetypes (boiler_oxy-fuel) and missing on others with combustion. The build now enforces, for every archetype and gas, **total = combustion + process - captured** (`emission_identity` in `build.py`).
@@ -294,4 +297,35 @@ Brad found emissions-total smaller than combustion plus process on some archetyp
 
 ### Review packages
 Rebuilt on 2026-11-27 from the 22:55 build: all 14 packages, their Word documents, and the three zips. The methodology summary now states the identity, the capture-unit sign, and the biogenic rule.
+
+## Machine-drive base on each archetype's own scope (Brad, 2026-11-28 and 2026-11-29)
+Brad asked to walk through the cement split, then to base the shares on each archetype's own scope, explain the judgements, check mining against the bandwidth study, and rewrite the share file so it is easy to follow. The rewrite (`reference/machine-drive-share.csv`, `pipeline/machine_drive.py`):
+
+- **Rulings renamed** (`machine-drive-request.csv`): `process-unit` (was `all`), `sector-machine` (was `no-processing`), and `no-split` (was `none`). A process unit (kiln, furnace, reactor, digester, mine) has its pumps, fans, compressed air, and handling split out and requested. A sector machine (mill, refiner, paper machine, rolling mill, caster, press, extruder) keeps its main drive, which is the process, and requests only its auxiliaries. A no-split archetype's electricity is heat, electrolysis, or motor equipment itself.
+- **Twelve rulings changed**, each with its reason in `basis`. To `no-split`: induction melting, the electrolytic coating line, electrolytic Haber-Bosch (its 39.7 GJ/t includes the electrolyzers, which the old split took as 23.1 GJ/t of motor drive), the ladle furnace, the microwave-assisted kiln, the electrochemical binder, CO2-to-methanol, the heat-pump dryer, the heat-pump lumber kiln, and the heat-pumped column. To `sector-machine`: the two polymerization-extrusion archetypes.
+- **The share file** has one row per footprint and end use. `end-use-share_of-sector` is the end use's share of the sector's process electricity, read from the MECS 2018 footprint (`doe_2021_mecs-2018-energy-footprint.csv`, now in tech_data's `.scratch`). Six group columns (process units requested and kept, sector machines requested and kept, no-split archetypes, and no archetype) divide it and add to 1, with the reasoning in `allocation-basis`. Each footprint's `total` row names the archetypes in each group and shows the division behind the result.
+- **Cement**: the clinker line follows CSI-ECRA's points; raw and coal grinding stay in the kiln. A kiln requests 47% of its electricity and keeps 0.169 of 0.318 GJ/t (its grinding); a mill requests 10%.
+- **Mining** now uses BCS (2007) Exhibits 23 and 24, not the all-manufacturing proxy: crushing and grinding are 79% of metal-mining electricity, and fans are eight times pumps. Metal-mining units request 63% and the mills 3%; coal mines 91%.
+- **MECS changed several guesses**: electric heating is 19 of 41 TBtu in glass, refrigeration 97 of 279 in food, electrolysis 57 in aluminum and 137 in chemicals. Outside heat, electrolysis, and cooling, industrial electricity is almost all motors, so most process units now request 70-91% of their electricity (iron and steel 79%, pulp and paper 82%, chemicals 88%, refining 91%).
+
+### Still open
+- Brad to review the allocations in `machine-drive-share.csv` (all judgement except the end-use shares) and the new rulings, and to check the effect of the larger requests on the CIMS calibration.
+- The CIMS documentation needs a section on these requests: see `claude/quarto-note_machine-drive-requests-2026-11-29.md` in the project (the mine-ventilation conflict is settled; see below).
+
+## Mine ventilation, requests per node, and new machine-drive nodes (Brad, 2026-11-29 and 2026-11-30)
+
+- **Mine ventilation is a fan service** in both mining sectors (Brad 2026-11-29), as every other sector's fans are. `fan_mine-ventilation` no longer serves the coal `mine-ventilation` node; it is per t ore, so it stays as a reference with no connection. The node is to come out of the CIMS hierarchy, with the coal raw-product node asking `coal-mining.service.machine-drive.fans-and-blowers` instead (tech_data `cims/hierarchy-change-requests.md`, the to-do list). The fans node's annotation and the Quarto machine-drive page (quarto-docs worktree) now say so.
+- **Coal mines:** the whole mines on simplified-extraction keep their own ventilation and request it as fans (91% of their electricity). The detailed chain's excavation and cutting are `no-split`: haulage and ventilation are services of their own there, so their electricity is the digging itself.
+- **Requests per node:** an archetype that serves more than one sector (18, then 17) asks each sector's machine-drive nodes where it sits, limited by `at-node`; the split is the same everywhere, of the parts every serving sector has a node for. `build.py` counts the split-off electricity once. A serving sector with no machine-drive nodes stops the build.
+- **New machine-drive nodes** for crude oil, hydrogen, and biofuels in the database's hierarchy, ahead of CIMS (option 1, Brad 2026-11-30). Their archetypes now split: upgraders, oil-sands extraction units, hydrogen plants, and liquid biofuel plants at the refining shares (proxy); the CO2-to-OME plants at the chemicals shares; the charcoal retort, wood pellet mill, and torrefaction plant at the forest-products shares.
+- **Metal mining:** the mine's own ventilation, dewatering, drill air, and digging are now "no archetype", since no metal mine is split; concentrator units request their slurry pumps and flotation blowers (judged from BCS's separations) and mills their cyclone-feed pumps: units 27%, mills 4%. Pellet plants take the iron and steel shares (induration fans).
+- **In-situ leaching:** its 236 GJ per t U (200 electricity) is the judgement of its energy note, high per tonne because uranium output is small. It has its own judged shares: 80% requested, 75% of it pumps.
+- **No-split corrections** after the first build, where the electricity is heat or electrolysis: silicothermic magnesium (30 GJ/t, Magnetherm heating), the nickel matte refinery (electrowinning), heap leaching with SX-EW (electrowinning), the electrified calciner, and the isothermal melting furnace; earlier, the ladle furnace, microwave kiln, electrochemical binder, CO2-to-methanol, CO2-to-ethanol, CO2-to-Fischer-Tropsch, methane pyrolysis, the three heat-pump archetypes, and the produced-water evaporator and recycling.
+- **Build of 2026-11-30 (10:38):** all checks pass; 959 machine-drive requests on 213 archetypes, 17 asking per node; 223.2 GJ of electricity per unit split out in all (summed across archetypes).
+- **Review packages** rebuilt on 2026-11-30 from that build: all 14 packages, their Word documents, and the three zips. The methodology summary explains process units, sector machines, and no-split archetypes, the shares and their proxies, and requests per node.
+- **Response to Navius** (`response_navius_2026-11-25.xlsx`, revised 2026-11-30): the energy-demand answer now says the machine-drive requests are built and how they work.
+
+### Still open
+- `reactor_catalytic-n2o` (3.5 GJ of electricity per t N2O) stays a process unit; if its electricity reheats the tail gas, it should be no-split.
+- CIMS: remove the coal mine-ventilation node, and add the machine-drive nodes for crude oil, hydrogen, and biofuels.
 

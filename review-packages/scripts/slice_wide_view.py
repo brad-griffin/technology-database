@@ -324,7 +324,7 @@ def readme(ws, package, title, build, sheets, n_rows, n_arch):
         ws.cell(r, 2).value = None                  # the CSVs are not in the package
     bold = copy.copy(ws.cell(_find(ws, "Bands") or 19, 2)._style)
     ws.cell(top, 2).value, ws.cell(top, 2)._style = "Sheets", bold
-    notes = {"archetypes": "One row per archetype in each end use: the main parameters, with energy-delivered (all the energy delivered to the unit) and the reviewer-comment column.",
+    notes = {"archetypes": "One row per archetype in each end use: the main parameters, with energy-delivered-to-archetype (all the energy delivered to the unit) and the reviewer-comment column.",
              "column-legend": "Every column, its group, unit, and definition.",
              "service-requests": "What each archetype asks of other nodes per unit of its product: the steam and heat it buys, the machine drive split out of its electricity (pumps, fans, compressed air, materials handling and processing), and intermediates such as clinker, oxygen, or CO2 sent to capture, for the same rows: how archetypes stack.",
              "feedstock-requests": "Feedstock use by carrier, for the same rows.",
@@ -400,7 +400,7 @@ def main(package, build):
     insert_comment_column(wa)
     wb["archetypes"]["B1"].value = None           # the comment column; the banner moved to C1
     wb["archetypes"]["C1"].value = ("One row per archetype in each end use it serves, with the heat its process needs. Capacity "
-                                    "is in the unit named in capacity-unit. energy-delivered is all the energy delivered "
+                                    "is in the unit named in capacity-unit. energy-delivered-to-archetype is all the energy delivered "
                                     "to the unit: the fuels and electricity it uses directly (energy-requests sheet) plus "
                                     "the steam, heat, and machine drive it asks of other nodes (service-requests sheet), each GJ once. Its feedstocks, the "
                                     "energy it produces, and its emissions by species are on the feedstock-requests, "

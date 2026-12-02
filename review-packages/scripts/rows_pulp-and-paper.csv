@@ -28,7 +28,13 @@ combustion-turbine_chp,"Heat, low temperature (< 150 degC)"
 combustion-turbine_chp,"Heat, medium temperature (150-400 degC)"
 combustion-turbine_chp_ccs-diffuse,"Heat, low temperature (< 150 degC)"
 combustion-turbine_chp_ccs-diffuse,"Heat, medium temperature (150-400 degC)"
+combustion-turbine_drive,Compressed air
+combustion-turbine_drive,Fans and blowers
+combustion-turbine_drive,Pumps
 combustion-turbine_drive,combustion-turbine
+combustion-turbine_drive_efficiency-moderate,Compressed air
+combustion-turbine_drive_efficiency-moderate,Fans and blowers
+combustion-turbine_drive_efficiency-moderate,Pumps
 combustion-turbine_drive_efficiency-moderate,combustion-turbine
 compressor_air-system,compressor
 compressor_air-system-low,compressor
@@ -67,7 +73,6 @@ heat-pump_heat-transformer,"Heat, low temperature (< 150 degC)"
 heat-pump_heat-transformer,"Heat, medium temperature (150-400 degC)"
 heat-pump_hvac,HVAC heating
 heat-pump_industrial,"Heat, low temperature (< 150 degC)"
-heat-pump_industrial,"Heat, medium temperature (150-400 degC)"
 heat-pump_very-high-temperature,"Heat, low temperature (< 150 degC)"
 heat-pump_very-high-temperature,"Heat, medium temperature (150-400 degC)"
 heat-recovery-unit_waste-heat,"Heat, low temperature (< 150 degC)"
@@ -86,6 +91,7 @@ lighting_hid,Lighting
 lighting_led,Lighting
 lighting_led-controls,Lighting
 lighting_led-high-bay,Lighting
+motor_induction-premium,motor
 motor_induction-standard,motor
 motor_premium-efficiency,motor
 motor_variable-speed,motor
@@ -107,19 +113,22 @@ reactor_oxygen-delignification,Chemical pulping and bleaching
 reactor_small-nuclear,"Heat, low temperature (< 150 degC)"
 reactor_small-nuclear,"Heat, medium temperature (150-400 degC)"
 reciprocating-engine_chp,"Heat, low temperature (< 150 degC)"
-reciprocating-engine_chp,"Heat, medium temperature (150-400 degC)"
+reciprocating-engine_drive,Compressed air
+reciprocating-engine_drive,Fans and blowers
+reciprocating-engine_drive,Pumps
 reciprocating-engine_drive,reciprocating-engine
 resistance-heater_hvac,HVAC heating
 separator_clarifier,Effluent treatment
 separator_membrane-bioreactor,Effluent treatment
 solar-collector,"Heat, low temperature (< 150 degC)"
-solar-collector,"Heat, medium temperature (150-400 degC)"
 solar-concentrator_line-focus,"Heat, high temperature (> 400 degC)"
 solar-concentrator_line-focus,"Heat, low temperature (< 150 degC)"
 solar-concentrator_line-focus,"Heat, medium temperature (150-400 degC)"
 steam-turbine_back-pressure,"Heat, low temperature (< 150 degC)"
 steam-turbine_back-pressure,"Heat, medium temperature (150-400 degC)"
-steam-turbine_back-pressure_ccs-diffuse,"Heat, low temperature (< 150 degC)"
+steam-turbine_drive,Compressed air
+steam-turbine_drive,Fans and blowers
+steam-turbine_drive,Pumps
 steam-turbine_drive,steam-turbine
 thermal-storage_electric,"Heat, low temperature (< 150 degC)"
 thermal-storage_electric,"Heat, medium temperature (150-400 degC)"

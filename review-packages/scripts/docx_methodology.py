@@ -93,7 +93,7 @@ BODY = [('h1', '1. What the database is'),
   'stays with the unit. Anything a unit buys that another node makes (reduced iron, coke, anodes, oxygen, '
   'hydrogen, methanol, captured CO2) is a request per unit of product. Each GJ is counted once: as a fuel or '
   'electricity the unit uses directly, or as steam or heat it buys from its sector\'s node, never both. '
-  '`energy-delivered` on the archetypes sheet is their sum, the energy delivered to the unit; the steam '
+  '`energy-delivered-to-archetype` on the archetypes sheet is their sum, the energy delivered to the unit; the steam '
   'node\'s own fuel and losses sit on the boilers, CHP units, and heat pumps that supply it. Intermediates '
   '(oxygen, hydrogen, clinker, CO2 to capture) are not counted in it. A route that skips a later step asks for '
   'none of it: a thin-slab caster asks for no reheating. The electrolytic ammonia and methanol routes include '
@@ -257,7 +257,7 @@ BODY = [('h1', '1. What the database is'),
     '2025 CAD per (pu per year of nameplate capacity). A per-kW rating is put per year at 8,760 hours.'],
    ['opex-variable, opex-total', '2025 CAD per pu'],
    ['abatement-cost', '2025 CAD per t CO2-eq'],
-   ['specific-energy-consumption (energy-delivered on the archetypes sheet)', 'GJ per pu, gross input, on a higher heating value (HHV) basis'],
+   ['specific-energy-consumption (energy-delivered-to-archetype on the archetypes sheet)', 'GJ per pu, gross input, on a higher heating value (HHV) basis'],
    ['emissions-*', 't per pu, by species; the CO2-eq columns at AR5 100-year GWPs'],
    ['capacity', "In each industry's own unit, named in capacity-unit (MW, kt/yr, and so on)"],
    ['efficiencies, shares, rates', '%. A COP is a % efficiency.'],
@@ -281,15 +281,18 @@ BODY = [('h1', '1. What the database is'),
    '**Specific energy consumption is gross input.** Energy recovered and exported (BOF gas, exported steam, '
    'recovered power) is recorded as an output flow, not netted off. Feedstock whose energy ends up in the '
    'product is recorded as `feedstock-consumption`, not as energy use.',
-   '**Emissions** are kept as separate parameters: combustion, process, total (only where a source reports '
-   'them together), and captured. Species stay explicit. The CO2-eq columns on the archetypes sheet are the '
+   '**Emissions** say whether they are gross or net. Combustion and process emissions are fossil and gross; '
+   'gross fossil is their sum; gross biogenic is the biogenic CO2 released before capture; captured is all the '
+   'CO2 captured, split into fossil (emissions avoided) and biogenic (a negative emission); and net = gross '
+   'fossil + gross biogenic - captured, which can be negative. A total a source printed is kept for comparison '
+   'as emissions-total-as-reported. Species stay explicit. The CO2-eq columns on the archetypes sheet are the '
    'species at AR5 100-year GWPs (CH4 28, N2O 265, SF6 23,500, CF4 6,630, C2F6 11,100), the values Canada\'s '
    'National Inventory Report uses; where a source gives only CO2-eq, it is read as CO2. Combustion CO2 is '
    'calculated for every archetype from the fuels it burns (zero where it burns no fossil fuel); where a source '
-   'gives only a total, the total is split by a judged process share. For every archetype and gas, total = '
-   'combustion + process - captured, so on a capture variant the total is net of the CO2 it captures (shown on '
-   'the archetypes sheet), and a capture unit, whose product is the CO2 it captures, has a negative total. '
-   "Biogenic CO2 is recorded apart from fossil CO2, and a biogenic stream captured (fermentation CO2) comes off it, not the fossil total. Every archetype's CO2 is "
+   'gives only a total, the total is split by a judged process share. On a capture variant the gross '
+   'emissions are the host plant\'s, and the net shows what the capture removes; a capture unit, whose product '
+   'is the CO2 it captures, has a negative net. A stream sent to capture is captured in proportion to its fossil '
+   "and biogenic CO2 (fermentation CO2 is all biogenic). Every archetype's CO2 is "
    'checked against a carbon balance: the fossil carbon in its fuels and feedstocks, less the carbon in its '
    'product and the CO2 captured. Where a sourced total is clearly wrong, it is corrected or replaced with '
    'the balance.',
@@ -364,17 +367,32 @@ BODY = [('h1', '1. What the database is'),
    'what each archetype asks of other nodes per unit of its product: the steam and heat it buys from its '
    'sector\'s steam or heat node, its machine drive, and intermediates such as clinker for a cement, oxygen for '
    'a furnace, or CO2 sent to capture. They show how the archetypes stack into a whole process.',
-   '**Machine drive** is split out of each process archetype\'s own electricity at its sector\'s shares in the '
-   'US DOE manufacturing energy footprints (2018): pumps, fans and blowers, and compressed air as useful system '
-   'output at the typical system efficiency (40%, 40%, and 6.4%), and materials handling and processing as motor '
-   'shaft work. Materials processing leaves out the motor work the sector\'s own archetypes hold (grinding mills, '
-   'refiners, rolling mills, paper machines), and those machines ask for none. Motor equipment, electric-heating '
-   'and electrolytic units, and sectors with no machine-drive nodes ask for none. The electricity split out is in '
-   '`machine-drive-electricity`, so energy-delivered does not change.',
+   '**Machine drive** is split out of each archetype\'s own electricity and asked of its sector\'s pumps, fans and '
+   'blowers, compressed-air, materials-handling, and materials-processing nodes. How depends on the kind of '
+   'archetype. A **process unit** (kiln, furnace, reactor, digester, mine) heats, reacts, separates, or '
+   'extracts; its motors serve the process, so its pumps, fans, compressed air, and handling are split out and '
+   'requested, and it keeps the rest. A **sector machine** (grinding mill, refiner, paper machine, rolling mill, '
+   'extruder) is equipment whose main motor is the process, so it keeps that drive and requests only its '
+   'auxiliaries. Where most of a unit\'s electricity is electrolysis, electric heating, or a heat-pump '
+   'compressor (arc furnace, smelting cell, electrowinning, heat-pump dryer), only a judged motor share of it, '
+   'mostly 5 to 10%, is split, and those requests are graded guess. A **no-split** archetype is motor equipment '
+   'itself (air separation, a compressor), a measure or field operation, so nothing is split.',
+   'The shares come from the US DOE manufacturing energy footprints (2018), which give each sector\'s '
+   'process electricity by end use. Each end use is divided among process units, sector machines, no-split '
+   'archetypes, and equipment with no archetype (judgement, with the reasoning row by row in '
+   '`machine-drive-share.csv`); a process unit\'s request for an end use is that end use\'s share of all the '
+   'electricity in process units. Outside heating, electrolysis, and refrigeration, industrial electricity is '
+   'almost all motors, so most process units request 70-90% of their electricity; a cement kiln requests 47%, '
+   'because raw and coal grinding stay inside the kiln line. Mining uses the DOE mining bandwidth study (2007), '
+   'and refining stands in for crude oil, hydrogen, and liquid biofuels, which have no footprint. Pumps, fans, '
+   'and compressed air are requested as useful system output at the typical system efficiency (40%, 40%, and '
+   '6.4%), and handling and processing as motor shaft work. An archetype that serves more than one sector asks '
+   'each sector\'s nodes where it sits. The electricity split out is in `machine-drive-electricity`, so '
+   'energy-delivered-to-archetype does not change.',
    '**Feedstocks and energy use by carrier** are on the `feedstock-requests` and `energy-requests` sheets, '
    'for the same rows as the `archetypes` sheet. In the model each energy carrier is a request to that '
    "carrier's node. `energy-requests` holds the fuels and electricity the unit uses directly; with the steam "
-   'and heat and the `machine-drive-electricity` on `service-requests` they add up to `energy-delivered` on the `archetypes` sheet. `fuel` is the '
+   'and heat and the `machine-drive-electricity` on `service-requests` they add up to `energy-delivered-to-archetype` on the `archetypes` sheet. `fuel` is the '
    'sum of the named fuels beside it, so add the named fuels or `fuel`, not both. These sheets name each column '
    'by its carrier alone (`natural-gas`, not `specific-energy-consumption_natural-gas`); the CSV files keep the '
    'full names.',
@@ -394,8 +412,8 @@ BODY = [('h1', '1. What the database is'),
    'high-temperature bands carries a judged adjustment for the higher steam pressure: lower efficiency and '
    'higher capital cost than under the low-temperature band.',
    '**Emissions by type and species** are on the `emissions-produced` sheet, totals first, with columns named '
-   'by type and species (`total_co2`, `combustion_ch4`). The CO2-equivalent columns on the `archetypes` sheet '
-   'are these species at AR5 GWPs. A total below combustion plus process is net of the CO2 captured.',
+   'by type and species (`net_co2`, `combustion_ch4`). The CO2-equivalent columns on the `archetypes` sheet '
+   'are these species at AR5 GWPs; in the net, biogenic CO2 counts at 1.',
    '**Some end uses restate an archetype in another unit** (per GJ of process heat, hydrogen per tonne, '
    "liquid fuels per m3). The `filled` column names the factor; the long tables keep the archetype's own "
    'unit.',

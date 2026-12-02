@@ -23,4 +23,4 @@ package = false
 # CIMS from a local worktree, editable, so a change there shows here at once.
 # Point it at another worktree (for example ../cims/techdb-into-cims) to work
 # against a branch; use a git tag instead for anything that must be reproducible.
-CIMS = { path = "../cims/data-processing-calibration", editable = true }
+CIMS = { path = "../cims/techdb-into-cims", editable = true }

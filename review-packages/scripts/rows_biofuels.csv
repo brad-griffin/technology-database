@@ -27,6 +27,22 @@ combustion-turbine_chp,"Heat, low temperature (< 150 degC)"
 combustion-turbine_chp,"Heat, medium temperature (150-400 degC)"
 combustion-turbine_chp_ccs-diffuse,"Heat, low temperature (< 150 degC)"
 combustion-turbine_chp_ccs-diffuse,"Heat, medium temperature (150-400 degC)"
+combustion-turbine_drive,Compressed air
+combustion-turbine_drive,Fans and blowers
+combustion-turbine_drive,Pumps
+combustion-turbine_drive,combustion-turbine
+combustion-turbine_drive_efficiency-moderate,Compressed air
+combustion-turbine_drive_efficiency-moderate,Fans and blowers
+combustion-turbine_drive_efficiency-moderate,Pumps
+combustion-turbine_drive_efficiency-moderate,combustion-turbine
+compressor_air-system,compressor
+compressor_air-system-low,compressor
+compressor_air-system_efficiency-moderate,compressor
+compressor_air-system_efficiency-strong,compressor
+fan_system,fan
+fan_system-low,fan
+fan_system_efficiency-moderate,fan
+fan_system_efficiency-strong,fan
 fermenter_grain-dry-mill,Ethanol production
 fermenter_grain-dry-mill_ccs-concentrated,Ethanol production
 fermenter_grain-dry-mill_efficiency-moderate,Ethanol production
@@ -44,14 +60,21 @@ geothermal-well_direct-use,"Heat, medium temperature (150-400 degC)"
 heat-pump_heat-transformer,"Heat, low temperature (< 150 degC)"
 heat-pump_heat-transformer,"Heat, medium temperature (150-400 degC)"
 heat-pump_industrial,"Heat, low temperature (< 150 degC)"
-heat-pump_industrial,"Heat, medium temperature (150-400 degC)"
 heat-pump_very-high-temperature,"Heat, low temperature (< 150 degC)"
 heat-pump_very-high-temperature,"Heat, medium temperature (150-400 degC)"
 heat-recovery-unit_waste-heat,"Heat, low temperature (< 150 degC)"
 heat-recovery-unit_waste-heat,"Heat, medium temperature (150-400 degC)"
 kiln_charcoal-retort,Solid biofuels (pellets)
+motor_induction-premium,motor
+motor_induction-standard,motor
+motor_premium-efficiency,motor
+motor_variable-speed,motor
 pellet-plant_wood,Solid biofuels (pellets)
 process-improvement_landfill-gas-recovery,Renewable natural gas
+pump_system,pump
+pump_system-low,pump
+pump_system_efficiency-moderate,pump
+pump_system_efficiency-strong,pump
 reactor_alcohol-to-jet,Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)
 reactor_co2-to-ethanol,Ethanol production
 reactor_co2-to-fischer-tropsch,Renewable diesel and SAF: renewable diesel and sustainable aviation fuel (m3)
@@ -63,15 +86,20 @@ reactor_small-nuclear,"Heat, low temperature (< 150 degC)"
 reactor_small-nuclear,"Heat, medium temperature (150-400 degC)"
 reactor_torrefaction,Solid biofuels (pellets)
 reciprocating-engine_chp,"Heat, low temperature (< 150 degC)"
-reciprocating-engine_chp,"Heat, medium temperature (150-400 degC)"
+reciprocating-engine_drive,Compressed air
+reciprocating-engine_drive,Fans and blowers
+reciprocating-engine_drive,Pumps
+reciprocating-engine_drive,reciprocating-engine
 solar-collector,"Heat, low temperature (< 150 degC)"
-solar-collector,"Heat, medium temperature (150-400 degC)"
 solar-concentrator_line-focus,"Heat, high temperature (> 400 degC)"
 solar-concentrator_line-focus,"Heat, low temperature (< 150 degC)"
 solar-concentrator_line-focus,"Heat, medium temperature (150-400 degC)"
 steam-turbine_back-pressure,"Heat, low temperature (< 150 degC)"
 steam-turbine_back-pressure,"Heat, medium temperature (150-400 degC)"
-steam-turbine_back-pressure_ccs-diffuse,"Heat, low temperature (< 150 degC)"
+steam-turbine_drive,Compressed air
+steam-turbine_drive,Fans and blowers
+steam-turbine_drive,Pumps
+steam-turbine_drive,steam-turbine
 thermal-storage_electric,"Heat, low temperature (< 150 degC)"
 thermal-storage_electric,"Heat, medium temperature (150-400 degC)"
 thermal-storage_heat-charged,"Heat, low temperature (< 150 degC)"

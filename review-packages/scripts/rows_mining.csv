@@ -21,7 +21,13 @@ combustion-turbine_chp,"Heat, low temperature (< 150 degC)"
 combustion-turbine_chp,"Heat, medium temperature (150-400 degC)"
 combustion-turbine_chp_ccs-diffuse,"Heat, low temperature (< 150 degC)"
 combustion-turbine_chp_ccs-diffuse,"Heat, medium temperature (150-400 degC)"
+combustion-turbine_drive,Compressed air
+combustion-turbine_drive,Fans and blowers
+combustion-turbine_drive,Pumps
 combustion-turbine_drive,combustion-turbine
+combustion-turbine_drive_efficiency-moderate,Compressed air
+combustion-turbine_drive_efficiency-moderate,Fans and blowers
+combustion-turbine_drive_efficiency-moderate,Pumps
 combustion-turbine_drive_efficiency-moderate,combustion-turbine
 combustion-turbine_oxy-fuel,On-site power-only generation
 combustion-turbine_simple-cycle,On-site power-only generation
@@ -34,7 +40,6 @@ cooling-tower_free-evaporative,HVAC cooling
 dryer_electric,Concentrate and product drying
 dryer_rotary-direct-fired,Concentrate and product drying
 evaporator_crystallizer,Mineral separation and processing: potash (K2O basis) (t)
-fan_mine-ventilation,Mine ventilation and air heating
 fan_system,fan
 fan_system-low,fan
 fan_system_efficiency-moderate,fan
@@ -62,7 +67,6 @@ heat-pump_heat-transformer,"Heat, low temperature (< 150 degC)"
 heat-pump_heat-transformer,"Heat, medium temperature (150-400 degC)"
 heat-pump_hvac,HVAC heating
 heat-pump_industrial,"Heat, low temperature (< 150 degC)"
-heat-pump_industrial,"Heat, medium temperature (150-400 degC)"
 heat-pump_very-high-temperature,"Heat, low temperature (< 150 degC)"
 heat-pump_very-high-temperature,"Heat, medium temperature (150-400 degC)"
 heat-recovery-unit_waste-heat,"Heat, low temperature (< 150 degC)"
@@ -83,6 +87,7 @@ mine_open-pit-coal,Extraction and haulage: coal (t)
 mine_open-pit-coal-excavation,Extraction and haulage: coal (t)
 mine_underground-coal,Extraction and haulage: coal (t)
 mine_underground-coal-cutting,Extraction and haulage: coal (t)
+motor_induction-premium,motor
 motor_induction-standard,motor
 motor_premium-efficiency,motor
 motor_variable-speed,motor
@@ -100,7 +105,9 @@ reactor_small-nuclear,"Heat, low temperature (< 150 degC)"
 reactor_small-nuclear,"Heat, medium temperature (150-400 degC)"
 reactor_small-nuclear-power,On-site power-only generation
 reciprocating-engine_chp,"Heat, low temperature (< 150 degC)"
-reciprocating-engine_chp,"Heat, medium temperature (150-400 degC)"
+reciprocating-engine_drive,Compressed air
+reciprocating-engine_drive,Fans and blowers
+reciprocating-engine_drive,Pumps
 reciprocating-engine_drive,reciprocating-engine
 resistance-heater_hvac,HVAC heating
 separator_dry-stack-tailings,Water and tailings management
@@ -108,14 +115,15 @@ separator_gravity-magnetic,Mineral separation and processing: concentrate (t)
 separator_ore-sorting,Crushing and grinding
 separator_thickening-filtration,Water and tailings management
 solar-collector,"Heat, low temperature (< 150 degC)"
-solar-collector,"Heat, medium temperature (150-400 degC)"
 solar-concentrator_line-focus,"Heat, high temperature (> 400 degC)"
 solar-concentrator_line-focus,"Heat, low temperature (< 150 degC)"
 solar-concentrator_line-focus,"Heat, medium temperature (150-400 degC)"
 steam-turbine_back-pressure,"Heat, low temperature (< 150 degC)"
 steam-turbine_back-pressure,"Heat, medium temperature (150-400 degC)"
-steam-turbine_back-pressure_ccs-diffuse,"Heat, low temperature (< 150 degC)"
 steam-turbine_condensing,On-site power-only generation
+steam-turbine_drive,Compressed air
+steam-turbine_drive,Fans and blowers
+steam-turbine_drive,Pumps
 steam-turbine_drive,steam-turbine
 steam-turbine_waste-heat,On-site power-only generation
 thermal-storage_electric,"Heat, low temperature (< 150 degC)"

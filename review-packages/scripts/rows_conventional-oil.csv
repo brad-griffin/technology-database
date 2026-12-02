@@ -42,12 +42,13 @@ geothermal-well_direct-use,"Heat, medium temperature (150-400 degC)"
 heat-pump_heat-transformer,"Heat, low temperature (< 150 degC)"
 heat-pump_heat-transformer,"Heat, medium temperature (150-400 degC)"
 heat-pump_industrial,"Heat, low temperature (< 150 degC)"
-heat-pump_industrial,"Heat, medium temperature (150-400 degC)"
 heat-pump_oil-treating,Conventional oil and gas production
 heat-pump_very-high-temperature,"Heat, low temperature (< 150 degC)"
 heat-pump_very-high-temperature,"Heat, medium temperature (150-400 degC)"
 heat-recovery-unit_waste-heat,"Heat, low temperature (< 150 degC)"
 heat-recovery-unit_waste-heat,"Heat, medium temperature (150-400 degC)"
+motor_induction-premium,Field engines
+motor_induction-premium,motor
 motor_induction-standard,Field engines
 motor_induction-standard,motor
 pipeline_crude-oil,Crude oil and liquids pipelines
@@ -57,7 +58,6 @@ pump_electric-station_efficiency-moderate,Crude pipeline pumping
 reactor_small-nuclear,"Heat, low temperature (< 150 degC)"
 reactor_small-nuclear,"Heat, medium temperature (150-400 degC)"
 reciprocating-engine_chp,"Heat, low temperature (< 150 degC)"
-reciprocating-engine_chp,"Heat, medium temperature (150-400 degC)"
 reciprocating-engine_diesel-field,Field engines
 reciprocating-engine_diesel-field,reciprocating-engine
 reciprocating-engine_dual-fuel,Drilling and well services: drilling (m)
@@ -66,13 +66,11 @@ reciprocating-engine_gasoline-propane,reciprocating-engine
 separator_produced-water-recycling,Produced water handling
 separator_warm-lime-softening,Produced water handling
 solar-collector,"Heat, low temperature (< 150 degC)"
-solar-collector,"Heat, medium temperature (150-400 degC)"
 solar-concentrator_line-focus,"Heat, high temperature (> 400 degC)"
 solar-concentrator_line-focus,"Heat, low temperature (< 150 degC)"
 solar-concentrator_line-focus,"Heat, medium temperature (150-400 degC)"
 steam-turbine_back-pressure,"Heat, low temperature (< 150 degC)"
 steam-turbine_back-pressure,"Heat, medium temperature (150-400 degC)"
-steam-turbine_back-pressure_ccs-diffuse,"Heat, low temperature (< 150 degC)"
 thermal-storage_electric,"Heat, low temperature (< 150 degC)"
 thermal-storage_electric,"Heat, medium temperature (150-400 degC)"
 thermal-storage_heat-charged,"Heat, low temperature (< 150 degC)"
