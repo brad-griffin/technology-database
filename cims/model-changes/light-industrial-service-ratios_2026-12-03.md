@@ -57,3 +57,5 @@
 - `mobile-equipment_spark-ignition` now runs on LPG in the database (its carrier changed from natural gas, IA23; CIMS commit `383f6f02`), so the forklift work this file sizes from CEUD LPG reaches the LPG node directly.
 - The CIMS build now reads these ratios from `data/config/activity-share/light-industrial-service-share.csv` (branch `industrial-hierarchy`); the sector's energy, residual fuel mix, and feedstock come from StatCan RESD, 25-10-0027, and the supply and use tables, not the CER demand files (IA29).
 - Feedstock (lubricants and asphalt) is requested by the products, split by the supply and use tables (IA27).
+- Steam for process heating moved from the products' steam requests to the drying and process-heating nodes (IA31). Non-wood steam drying uses a new generic archetype, `dryer_indirect-steam` (IA33).
+- Wood products: this file gives them no steam (CEUD leaves out steam and waste fuels), but the sector's steam target burns part of the wood waste in boilers. BIOMASS_STEAM_SHARE (BC 50%, AB 0%, other provinces 100%) of the wood waste's part of their drying is now steam-delivered drying at `kiln_lumber-steam` (IA33).
