@@ -48,7 +48,7 @@ includes every node requested so far:
 | Crude pipeline pumping: ADDED 2026-10-29 as `crude-oil.service.pumping`, ahead of CIMS | The crude pipeline (`pipeline_crude-oil`, pipe only) requests pumping as the gas transmission pipeline requests compression from the compressor-drive nodes; `pump_electric-station` and its efficiency variant serve it per m3 pumped 1000 km. CIMS would need the crude transmission node to request this service. | 2026-10-29 |
 | A mine-water treatment node (coal and metal mining) | `separator_mine-water-treatment` is per m3 of water and was taken off tailings disposal (2026-10-09); it has no node. | 2026-10-09 |
 | A mine ventilation node under `mining` (metal mines): WITHDRAWN 2026-11-29 | Superseded by the request below: mine ventilation is requested from `machine-drive.fans-and-blowers` in both mining sectors. | 2026-10-09 |
-| Remove `coal-mining.product.raw-product.mine-ventilation`, and its `data/service-technology-map/coal-mining/product/raw-product/mine-ventilation` folder, from the CIMS hierarchy and model inputs; the raw-product node then asks `coal-mining.service.machine-drive.fans-and-blowers` for its ventilation instead, and coal mining is recalibrated | Brad 2026-11-29: mine ventilation is a fan system like any other, so it is requested from the sector's fans node, as every other sector requests its fans (metal mining already has no ventilation node). The node now holds only `fan_mine-ventilation`: its air heating moved to the HVAC heaters, and ventilation on demand to the HVAC demand-controlled variant (2026-09-23). The raw-product request in useful fan output per t of coal is fan_mine-ventilation's electricity per t x the fan system's efficiency (fan_system). Database side, done: `fan_mine-ventilation` no longer serves the node (it is per t ore, so it cannot serve the fans node, and stays as a reference with no connection); the whole mines on simplified-extraction keep their own ventilation and request it as fans through the machine-drive split; the detailed chain's excavation and cutting split nothing. Until CIMS changes, the node shows under *Nodes no archetype serves*. | 2026-11-29 |
+| Remove `coal-mining.product.raw-product.mine-ventilation`, and its `data/service-technology-map/coal-mining/product/raw-product/mine-ventilation` folder, from the CIMS hierarchy and model inputs (APPLIED 2026-12-03 to records/cims-hierarchy.csv, ahead of CIMS); the raw-product node then asks `coal-mining.service.machine-drive.fans-and-blowers` for its ventilation instead, and coal mining is recalibrated | Brad 2026-11-29: mine ventilation is a fan system like any other, so it is requested from the sector's fans node, as every other sector requests its fans (metal mining already has no ventilation node). The node now holds only `fan_mine-ventilation`: its air heating moved to the HVAC heaters, and ventilation on demand to the HVAC demand-controlled variant (2026-09-23). The raw-product request in useful fan output per t of coal is fan_mine-ventilation's electricity per t x the fan system's efficiency (fan_system). Database side, done: `fan_mine-ventilation` no longer serves the node (it is per t ore, so it cannot serve the fans node, and stays as a reference with no connection); the whole mines on simplified-extraction keep their own ventilation and request it as fans through the machine-drive split; the detailed chain's excavation and cutting split nothing. Until CIMS changes, the node shows under *Nodes no archetype serves*. | 2026-11-29 |
 | Check `chemicals.product.petrochemicals.intermediate-production` | A catch-all node: distillation, depolymerization, ethylene oxide and PDH make different products, so costs per t are not comparable across its technologies. | 2026-10-09 |
 | A sulphur-recovery basis | `gas-treatment-unit_sulphur-recovery` is per t sulphur on nodes that provide m3 of gas or of RPP; converting needs the H2S content per m3, which no example gives. | 2026-10-09 |
 | `natural-gas.product.supply.formation-co2` provides t CO2 | Its amine-sweetening archetypes are per m3 of gas processed; converting needs the CO2 content per m3. | 2026-10-09 |
@@ -92,6 +92,17 @@ log is `database/reviews/node-split-review_2026-10-22.csv`; the summary is in th
 | Smelter acid plant (S95, 2026-10-27) | Add `non-ferrous-metals.service.acid-plant` (t sulphuric acid) and give the copper smelting and converting techs a service_request to it: 3.25 t acid per t copper (range 2.5-4.0; factor `cf-acid-per-copper-schlesinger`, Schlesinger 2011). Its technology is `reactor_sulphuric-acid-metallurgical`. Not yet applied to the model inputs. |
 | `industrial-minerals.service.kiln-heat` | Most lime kilns request their fuel directly rather than this service. Revisit the service requests when the sector is reviewed. |
 | CCS cost sets | `service.ccs.concentrated` and `.diffuse` need their own cost sets. CIMS priced one CCS service per sector. |
+| Remove `industrial-minerals.service.kiln-heat`, `pulp-and-paper.product.pulp.washing`, `natural-gas.product.supply.gas-compression`, `biofuels.service.agricultural-input`, and `mining.product.uranium.open-pit` from the CIMS hierarchy and model inputs | Brad 2026-12-02 (group 1 plan, `reviews/group-1-build-plan_2026-12-02.md`): kiln heat is integral to the kilns; NRCan 2008 digester areas include washing; field compression is met by the compressor-drive nodes, which the gas extraction routes will request directly; the fermenters' corn has no input cost; no Canadian open-pit uranium mine operates. Asphalt stays (production is recorded) with a zero-energy yield archetype. | 2026-12-02 |
+| Add crude-oil venting, fugitive, flaring, and well-test services: `<sector>.crude-oil.service.venting` with `.blowdowns`, `.controls`, `.other-diffuse-venting`, and `.other-point-venting`, plus `.fugitive`, `.flaring`, and `.well-tests`. APPLIED 2026-12-03 to records/cims-hierarchy.csv, ahead of CIMS | Brad 2026-12-03: mirror the oil and gas services in crude oil rather than make a combined upstream sector, so oil and gas methane stay apart as the national inventory reports them. The natural-gas archetypes serve both (22 links mirrored). Liquid unloading is left out (a gas-well practice). The crude production routes request these per m3 of oil. | 2026-12-03 |
+| Split `<sector>.mining.service.extraction` into `.open-pit` and `.underground`. APPLIED 2026-12-03 to records/cims-hierarchy.csv, ahead of CIMS | Brad 2026-12-03, as mine haulage is split: NRCan 2005 puts open-pit drilling and loading at about 1 kWh per t ore and underground drilling and mucking at 8-24 kWh per t ore, so one competition cannot hold both. New archetypes `mine_open-pit-excavation` and `mine_underground-excavation`; the metal routes request them. CIMS needs the same two nodes under each Raw Product. | 2026-12-03 |
+| Province-specific heavy oil archetypes at `<sector>.crude-oil.product.heavy` | Alberta uses `well_cold-heavy-oil` (primary and CHOPS), and Saskatchewan uses `well_heavy-oil-waterflood`. Set each province's technology list to its own archetype (Brad 2026-12-03). |
+| Gas extraction routes | `well_conventional-gas`, `well_tight-gas`, `well_shale-gas`, and `well_coalbed-methane` serve the four `<sector>.natural-gas.product.supply.extraction` leaves (per 1000 m3 of raw gas). They request `<sector>.natural-gas.service.compressor-drive.engine` and `.turbine` for field compression, replacing the removed gas-compression node (2026-12-03). |
+| Zinc roaster steam credit | `roaster_zinc-fluid-bed` exports about 4.5 GJ of steam per t Zn to the leach. The technology database has no parameter for exported heat, so CIMS should credit it in the zinc hydrometallurgy service (2026-12-03). |
+| Remove `<sector>.coal-mining.product.size-reduced-product.milling` and its `data/service-technology-map/coal-mining/product/size-reduced-product/milling` folder from the CIMS hierarchy and model inputs. APPLIED 2026-12-03 to records/cims-hierarchy.csv, ahead of CIMS | Brad 2026-12-03: no archetype mills coal, and power plants pulverize their own coal. |
+| Merge `<sector>.light-industrial.service.heat.cleaning` into `.heat.process-heating`, and remove its folder. APPLIED 2026-12-03 to records/cims-hierarchy.csv, ahead of CIMS | Brad 2026-12-03: clean-in-place and process heating both heat liquids with steam or hot water at 60-90 degC; the cleaning archetypes now serve process heating, and the light-industrial ratios fold cleaning into process heating. |
+| Remove `<sector>.coal-mining.product.simplified-production` and its folder. APPLIED 2026-12-03 to records/cims-hierarchy.csv, ahead of CIMS | Brad 2026-12-03: provinces with only historical coal production use the whole-mine archetypes on `simplified-extraction`; the empty production node is not needed. |
+| `<sector>.light-industrial.product.wood-products` takes CIMS service ratios | Brad 2026-12-03: the node covers all wood products; it now requests drying, forming-pressing, and process heat, machine drive, HVAC, and lighting per M 2017 CAD of GDP (`cims/model-changes/light-industrial-service-ratios_2026-12-03.csv`, with provincial ratios in `-provincial_2026-12-03.csv`). `pulper_fibreboard-refiner` is a reference with no connection. |
+| Add `<sector>.mining.service.off-road-transport`, `<sector>.crude-oil.service.off-road-transport`, `<sector>.light-industrial.service.off-road-transport`, and `<sector>.coal-mining.service.off-road-transport` (GJ of mobile work). APPLIED 2026-12-03 to records/cims-hierarchy.csv, ahead of CIMS | Brad 2026-12-03: CEUD 2018-22 puts 144 PJ of diesel and 56 PJ of propane in mining and oil and gas and about 15 PJ in other manufacturing; the six mobile-equipment archetypes serve the new nodes. The aggregate quarry and conventional potash routes request their support fleets there; the light-industrial ratios request forklifts and yard vehicles; crude routes, coal excavation, and the diamond routes request them by judgement (2026-12-03). |
 | Magnesium SF6 | The casting SF6 factors are in the Alberta and Ontario files only. Quebec, British Columbia and Manitoba carry demand with no factor. |
 | Titanium slag | `non-ferrous-metals.product.titanium-slag` has no demand series. |
 
@@ -101,6 +112,7 @@ Designs that live in `records/cims-hierarchy.csv` ahead of CIMS and still need b
 
 | Raised | Change | Files | Draft scripts (`cims/model-changes/`) |
 | - | - | - | - |
+| 2026-12-02 | Light-industrial service ratios (H4; Brad 2026-12-02: these six products get CIMS service ratios, not archetypes). `light-industrial.product.electronics-and-other`, `.food-tobacco-and-beverage`, `.furniture-printing-and-machinery`, `.leather-and-textiles`, `.rubber-and-plastics`, and `.transportation-equipment` have no technologies; each requests the heat, machine-drive, HVAC, and lighting services directly, per $M GDP. End-use shares from MECS 2018 (DOE 2021 energy footprint, held in tech_data `.scratch/`); intensities from NRCan CEUD (on `source-intake/to-get.csv`). See `reviews/group-1-build-plan_2026-12-02.csv`. | light-industrial model inputs | `light-industrial-service-ratios_2026-12-03.csv` and `.md` (draft ratios per M 2017 CAD GDP, from CEUD 2018-22, MECS 2018, and GHGRP netting; mapping ruled by Brad 2026-12-03) |
 | 2026-10-27 | Cement recipes (S121). New techs at Products.Cement that request a recipe: LC3 calcined clay cement (clinker 0.50, finish grinding, calcined clay 0.30), Slag blended cement (clinker 0.55, finish grinding, ground slag 0.40), Alkali-activated cement (ground slag 0.85, drive 0.03 GJ; the activator is a cost only, 75 CAD per t binder as a service request to `CIMS.Generic Fuels.VOM` ($1 per unit); the sectors stay unlinked), Electrochemical cement (Sublime; electricity 5.0 GJ, available 2030). Clinker requests scale with each province's clinker per t Portland cement over 0.95. New nodes Products.Cement.Calcined Clay (Flash calciner: fcc 151.6, heat 3.03 GJ, drive 0.10 GJ; Rotary kiln calciner: fcc 170, heat 3.59, drive 0.12) and Products.Cement.Ground Slag (Slag drying and grinding mill: fcc 90, heat 0.55, drive 0.16). Existing techs kept for calibration. Tried on the staging repo 2026-10-27 and reverted 2026-10-28. Costs in 2025 CAD per t-yr; the source label is "EMRG technology database 2026-10-27 (2025 CAD)". | `industrial_minerals_{ab,bc,nl,ns,on,qc,sk}.csv` (88 rows each) | `apply_cement_recipes_2026_10_27.py`, `revert_cement_recipes_2026_10_27.py` |
 
 ## Nodes no archetype serves
@@ -118,3 +130,83 @@ Archetypes request these nodes, but no archetype serves them. CIMS must supply t
 - `<sector>.coal-mining.product.size-reduced-product.milling`: the ore sorter's milling credit there was dropped (no archetype mills coal), and the credit now applies at the metal-mining node only.
 
 The four common-energy nodes (butane, propane, naphtha, natural gas) are supplied by CIMS's energy supply, as intended.
+
+### Every hierarchy leaf with no archetype, for the CIMS build (2026-12-02)
+
+`reviews/nodes-without-technologies_2026-12-02.csv` lists all 229 leaves of the 756-node hierarchy that no archetype serves, with a note and the nearest node in the current CIMS model for each. Checked against the CIMS records (`techdb-into-cims`, `data/technology_database/`) on 2026-12-02: the list still matches. Phase 3a of the CIMS reorganization plan (`C:\_dev\data-reorganization-plan.md`, step 15k) uses it. Brad plans to add technologies for these nodes after the current sanity check. Remove a node from this list once an archetype serves it, or once the hierarchy drops it.
+
+#### 1. Nodes that need technologies (34)
+
+Build plan (2026-12-02): `reviews/group-1-build-plan_2026-12-02.{csv,md}`. Light industrial gets CIMS service ratios (see "Changes to make in the CIMS model inputs"); mining, crude, and gas get route archetypes; six doubtful nodes (kiln heat, asphalt, lubes, pulp washing, field gas compression, and agricultural input) await Brad's ruling on removal; new sources are on `source-intake/to-get.csv`.
+
+The CIMS build can't drop its stand-ins at these nodes until archetypes (or service ratios) serve them. In the current model, 25 are technology competitions (their old technologies are the stand-ins), 4 are fixed-ratio mining routes, and 5 are new (marked "none").
+
+| Node | What it needs | Archetypes requesting it | Current CIMS competition |
+| - | - | - | - |
+| `<sector>.biofuels.service.agricultural-input` | archetype or supply link | 3 | Tech Compete |
+| `<sector>.crude-oil.product.heavy` | service ratios (H5) or production archetypes | 0 | Tech Compete |
+| `<sector>.crude-oil.product.light-medium.offshore` | service ratios (H5) or production archetypes | 0 | Tech Compete |
+| `<sector>.crude-oil.product.light-medium.onshore` | service ratios (H5) or production archetypes | 0 | Tech Compete |
+| `<sector>.industrial-minerals.service.kiln-heat` | archetypes | 0 | Tech Compete |
+| `<sector>.light-industrial.product.electronics-and-other` | service ratios (H4) or product archetypes | 0 | Tech Compete |
+| `<sector>.light-industrial.product.food-tobacco-and-beverage` | service ratios (H4) or product archetypes | 0 | Tech Compete |
+| `<sector>.light-industrial.product.furniture-printing-and-machinery` | service ratios (H4) or product archetypes | 0 | Tech Compete |
+| `<sector>.light-industrial.product.leather-and-textiles` | service ratios (H4) or product archetypes | 0 | Tech Compete |
+| `<sector>.light-industrial.product.rubber-and-plastics` | service ratios (H4) or product archetypes | 0 | Tech Compete |
+| `<sector>.light-industrial.product.transportation-equipment` | service ratios (H4) or product archetypes | 0 | Tech Compete |
+| `<sector>.mining.product.aggregate.open-pit` | service ratios (H5) or route archetypes | 0 | none |
+| `<sector>.mining.product.diamond.open-pit` | service ratios (H5) or route archetypes | 0 | none |
+| `<sector>.mining.product.diamond.underground` | service ratios (H5) or route archetypes | 0 | none |
+| `<sector>.mining.product.metal.open-pit` | service ratios (H5) or route archetypes | 0 | Fixed Ratio |
+| `<sector>.mining.product.metal.underground` | service ratios (H5) or route archetypes | 0 | Fixed Ratio |
+| `<sector>.mining.product.potash.conventional` | service ratios (H5) or route archetypes | 0 | Fixed Ratio |
+| `<sector>.mining.product.potash.solution` | service ratios (H5) or route archetypes | 0 | Fixed Ratio |
+| `<sector>.mining.product.uranium.open-pit` | service ratios (H5) or route archetypes | 0 | none |
+| `<sector>.mining.product.uranium.underground` | service ratios (H5) or route archetypes | 0 | none |
+| `<sector>.mining.service.compaction` | archetypes | 0 | Tech Compete |
+| `<sector>.mining.service.extraction` | archetypes | 0 | Tech Compete |
+| `<sector>.natural-gas.product.supply.extraction.coalbed-methane` | service ratios (H5) or well archetypes | 0 | Tech Compete |
+| `<sector>.natural-gas.product.supply.extraction.conventional` | service ratios (H5) or well archetypes | 0 | Tech Compete |
+| `<sector>.natural-gas.product.supply.extraction.shale` | service ratios (H5) or well archetypes | 0 | Tech Compete |
+| `<sector>.natural-gas.product.supply.extraction.tight` | service ratios (H5) or well archetypes | 0 | Tech Compete |
+| `<sector>.natural-gas.product.supply.gas-compression` | archetypes or hierarchy fix | 0 | Tech Compete |
+| `<sector>.natural-gas.product.supply.venting.other-diffuse-venting` | archetypes | 0 | Tech Compete |
+| `<sector>.non-ferrous-metals.product.titanium-slag.hydrometallurgy` | archetypes | 0 | Tech Compete |
+| `<sector>.non-ferrous-metals.product.titanium-slag.pyrometallurgy.roasting` | archetypes | 0 | Tech Compete |
+| `<sector>.non-ferrous-metals.product.zinc.pyrometallurgy.roasting` | archetypes | 0 | Tech Compete |
+| `<sector>.petroleum-refining.product.petroleum-fractions.asphalt` | archetypes or yield only | 0 | Tech Compete |
+| `<sector>.petroleum-refining.product.petroleum-fractions.lubes` | archetypes or yield only | 0 | Tech Compete |
+| `<sector>.pulp-and-paper.product.pulp.washing` | archetypes or fold into pulping | 0 | Tech Compete |
+
+#### 2. Nodes set to 0 in the draft activity shares (4)
+
+These need archetypes only if they stay in the hierarchy. The coal `mine-ventilation` node is to come out (see the open hierarchy table above).
+
+| Node | What it needs | Archetypes requesting it | Current CIMS competition |
+| - | - | - | - |
+| `<sector>.coal-mining.product.raw-product.mine-ventilation` | archetypes (low priority) | 0 | Tech Compete |
+| `<sector>.coal-mining.product.simplified-production` | decision first | 0 | Tech Compete |
+| `<sector>.coal-mining.product.size-reduced-product.milling` | archetypes (low priority) | 0 | Tech Compete |
+| `<sector>.non-ferrous-metals.product.lead.pyrometallurgy.roasting` | archetypes (low priority) | 0 | Tech Compete |
+
+#### 3. Sectors the database doesn't cover yet (109)
+
+Technologies for these come with later expansions (commercial and residential archetypes are planned, 2026-10-14).
+
+- `agriculture` (4): `product.enteric-fermentation-and-manure-management`, `product.soils`, `service.heat`, and `service.tractors`.
+- `commercial` (28): `product.building-shell.<building type>_{cold,marine}` for the 10 building types (20 nodes); and `service.cooking`, `.hot-water`, `.hvac.heating_cold`, `.hvac.heating_marine`, `.lighting`, `.machine-drive`, `.plug-load`, and `.refrigeration`.
+- `electricity` (9): `product.base-load`, `.peak-load`, and `.shoulder-load`; `service.ccs.diffuse_biomass`, `_coal`, and `_natural-gas`; `service.storage.battery` and `.seasonal`; and `service.transmission`.
+- `forestry` (1): `product.transport`.
+- `freight-transportation` (10): `product.air`, `.land.heavy.rail`, `.land.heavy.trucks`, `.land.light-medium`, `.marine`, and `.off-road`; `service.catenary-infrastructure`, `.ev-infrastructure.depot-stations`, `.ev-infrastructure.rapid-charging-stations`, and `.fcev-infrastructure`.
+- `natural-gas-market` (3): `product.distribution`, `.supply`, and `.transmission`.
+- `passenger-transportation` (9): `product.intercity-air`, `.intercity-land`, and `.urban`; `service.intercity-bus`, `.intercity-rail`, `.passenger-vehicle-motors`, `.passenger-vehicles`, `.transit.public-bus`, and `.transit.rapid-transit`.
+- `residential` (42): `product.building-type.{high-density,lowmed-density}.vintage.<6 vintages>.heating_{cold,marine}` (24 nodes) and `.cooling.{central,room}` (4); and `service.clothes-drying.air-dry` and `.machine`, `.clothes-washing`, `.dishwashing.machine` and `.non-machine`, `.freezers`, `.lighting`, `.minor-appliances`, `.non-appliance-hot-water`, `.ranges`, `.refrigerators`, `.solar-pv`, and `.water-heating.high-density` and `.lowmed-density`.
+- `waste` (3): `product.large-sites`, `.medium-sites`, and `.small-sites` (waste-to-energy is a candidate, see the 2026-11-26 ruling).
+
+#### 4. Fuels and commodities, by design (37)
+
+`<root>.common-energy` (36 fuels and commodities) and `<root>.vom`. CIMS's energy supply provides these.
+
+#### 5. Fuel blends, by design (45)
+
+`<sector>.<sector name>.service.fuel-blend.diesel` and `.methane` in most sectors, plus `.gasoline` (crude oil, natural gas, and both transportation sectors), `.still-gas` (crude oil and refining), and `.process-gas` (iron and steel). Residential and waste have `.methane` only. The CSV lists all 45.
