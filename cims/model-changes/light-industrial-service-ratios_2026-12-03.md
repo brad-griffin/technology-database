@@ -52,3 +52,8 @@
 ## Off-road transport (Brad 2026-12-03)
 - Each product now requests `<sector>.light-industrial.service.off-road-transport` in GJ of mobile work: CEUD diesel share x 25.65% (diesel equipment) plus 70% of the LPG share x 18.5% (spark-ignition forklifts), per sub-industry. The other 30% of LPG is taken as space and process heat. MECS "onsite transportation" is no longer counted in the not-requested share. Wood products requests the most (229 GJ of work per M CAD: log loaders and yard equipment).
 - Scale factors after taking Saskatchewan's steam out: Atlantic 1.15, Quebec 0.97, Ontario 0.88, Manitoba 1.24, Saskatchewan 1.11, Alberta 1.05, BC and territories 1.26.
+
+## Changes since (2026-12-04)
+- `mobile-equipment_spark-ignition` now runs on LPG in the database (its carrier changed from natural gas, IA23; CIMS commit `383f6f02`), so the forklift work this file sizes from CEUD LPG reaches the LPG node directly.
+- The CIMS build now reads these ratios from `data/config/activity-share/light-industrial-service-share.csv` (branch `industrial-hierarchy`); the sector's energy, residual fuel mix, and feedstock come from StatCan RESD, 25-10-0027, and the supply and use tables, not the CER demand files (IA29).
+- Feedstock (lubricants and asphalt) is requested by the products, split by the supply and use tables (IA27).
