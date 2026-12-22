@@ -213,3 +213,78 @@ Technologies for these come with later expansions (commercial and residential ar
 #### 5. Fuel blends, by design (45)
 
 `<sector>.<sector name>.service.fuel-blend.diesel` and `.methane` in most sectors, plus `.gasoline` (crude oil, natural gas, and both transportation sectors), `.still-gas` (crude oil and refining), and `.process-gas` (iron and steel). Residential and waste have `.methane` only. The CSV lists all 45.
+
+## Applied in the CIMS copy for the mining build, 2026-12-09 (for review)
+
+Made in `C:\_dev\cims\industrial-hierarchy\data\config\technology-database\` (uncommitted) by the Phase 3a mining build (`C:\_dev\phase-3a_mining_plan.md`, decisions M2, M3, M8, M10, M16). Carry them into this repository's records, or rule them out, when the two copies are next aligned.
+
+| Change | Records | Decision |
+| - | - | - |
+| New nodes `<sector>.mining.product.iron-ore` and `.iron-ore.open-pit`, with the route archetype `mine_iron-ore` (per t concentrate: 2.6 t ore excavated, hauled, crushed, and milled; gravity-magnetic separation; tailings 1.6; pelletizing 1, scaled by province in CIMS; pumps 0.007) | `cims-hierarchy.csv`, `archetype.csv`, `archetype-service.csv`, `reference/service-request.csv`, `fill/fill-judgement.csv`, `reference/machine-drive-request.csv`, `vocabulary/discriminator.csv`, `fill/fill-rule.csv` (excluded from the sibling and end-use rules) | Brad 2026-12-09: iron ore as its own route (M2) |
+| `mine_open-pit-metal`: separation 0.15 -> 0.05 (0.02-0.10) and tailings 0.85 -> 0.95, now that iron ore is out | `reference/service-request.csv` | M2 |
+| New nodes `<sector>.mining.product.other-non-metallic` and `.simplified-extraction`, with `mine_other-non-metallic` (diesel 0.057, electricity 0.06, natural gas 0.183 GJ/t) and `mine_other-non-metallic-electric` (electricity 0.136 GJ/t) | as above | Brad 2026-12-09: the rest of NAICS 2123 as a simplified route with simple decarbonization options (M3) |
+| `mine_potash-conventional` requests drying 1.64 and compaction 0.98 t per t K2O, so `flotation-cell_potash`'s -1.67 drying credit no longer drives the shared drying node negative | `reference/service-request.csv` | M10 |
+| `evaporator_crystallizer` carries 0.42 GJ/t of diesel, which looks wrong for a steam-heated crystallizer: not changed, to check | none | M10 |
+| Carrier-map rows for geothermal, solar, waste-heat, and nuclear (not tracked in CIMS) | CIMS `config/technology-database/carrier-map.csv` | M16 |
+
+## Applied in the CIMS copy for the mining build, 2026-12-10 (for review)
+
+- `reference/supplied-heat.csv`: `evaporator_crystallizer` heat-to-steam efficiency 100 → 80. Gielen 1997's heat (7, 5, and 4 GJ/t K2O) is fuel; as a steam request at 100% the steam node's boilers counted their losses again, and solution potash came to about 10 GJ/t K2O against CFI 2004's 7.7. Now 4 GJ steam per t (central).
+- `reference/excluded-row.csv`: excludes `tp-gielen_1997_001-0407`, `-0415`, and `-0420`, the German route's 0.4 GJ/t diesel; Saskatchewan crystallizers burn gas for steam. `reference/record-key.csv` gains the three keys (`build --record-keys`).
+- Check: database build `--check` passes; `evaporator_crystallizer` now gives steam 4.0 and electricity 0.11 GJ/t K2O.
+- Brad's general rule (2026-12-10): weigh database changes against the fit between modelled values and Canadian target data; it checks international values.
+
+## Applied in the CIMS copy, 2026-12-10 afternoon (for review)
+
+- `reference/service-request.csv`: `mine_diamond-open-pit` excavation and haulage 7 → 3.6 (2.6-5.7), unit "t ore-equivalent per t ore". The excavation and haul-truck archetypes are per t ore and already carry 0.93 t of waste per t (cf-ore-per-material-open-pit, 0.518), so 7 t moved counted that waste twice: (1 + strip ratio 6) / 1.93.
+- `fill/fill-judgement.csv`: `mine_diamond-open-pit` own diesel 0.25 → 0.35 GJ/t (0.2-0.65), so the route's total stays on MAC 2018's 0.69 GJ per t ore.
+- Check: database build `--check` passes; `mine_diamond-open-pit` gives diesel 0.35.
+- To review in tech_data: other route archetypes that request "t rock moved" from per-t-ore haulage or excavation (uranium asks for 11 t rock per t U).
+
+## Applied in the CIMS copy, 2026-12-10 evening (for review)
+
+- `reference/service-request.csv`: new row, `mine_uranium-underground` heating → `<sector>.mining.service.hvac.heating`, 162 (112-213) GJ heat per t U: the archetype's site propane (160 GJ/t, GHGRP 2017) through a direct-fired make-up air heater (`hvac-heater_fuel-fired_efficiency-strong`, 0.985 GJ fuel per GJ heat).
+- `fill/fill-judgement.csv`: `mine_uranium-underground` total 295 → 135 GJ/t (80-220); the lpg row is removed (now in the heating request).
+- CIMS side: `config/model-parameter/fuel-variant.csv` gives `hvac-heater_fuel-fired_efficiency-strong` natural-gas and lpg variants at the mining heating node.
+- To consider in tech_data:
+  - an LPG fuel option for the heater archetypes in general (propane-heated remote sites), with the older-stock variant;
+  - a reciprocating diesel or gas genset archetype. Mining uses `combustion-turbine_simple-cycle` (3.17 GJ fuel per GJ, about 32%), while the diamond archetypes' own diesel was derived assuming 38% engines, so off-grid sites carry about 0.1 GJ/t too much fuel.
+
+## Applied in the CIMS copy, 2026-12-10 night (for review)
+
+- **New archetype `reciprocating-engine_generator`** (power only; diesel, natural gas, biogas, landfill gas), split from `combustion-turbine_simple-cycle`. This reverses XC06 and MN04 for the power-only engines.
+  - `source-example.csv`: 8 engine examples remapped (Lecomte 2017 HFO and gas-oil engines, natural-gas engines, and spark-ignited dual-fuel; DEA 2026 diesel engine farm; ETSAP 2013 landfill-gas engines).
+  - `reference/central-choice.csv`: efficiency 36% HHV (33-40) for off-grid mine gensets. The DEA peak-and-reserve farm (33.3% HHV) had ranked first.
+  - `reference/efficiency-fix.csv` (sec-identity), `reference/fuel-choice.csv` (single, diesel), `reference/heating-value-stream.csv` (oil ratio), `fill/fill-judgement.csv` (diesel 2.78 GJ/GJ), `vocabulary/discriminator.csv` (`generator`).
+  - `archetype-service.csv`: serves mining on-site power. `combustion-turbine_simple-cycle` keeps its row there and is relabelled "Simple-cycle gas turbine generator, power only".
+- **Diamond own diesel** (`fill/fill-judgement.csv`), restated from Canadian facility data after the requests the model actually makes:
+  - `mine_diamond-open-pit`: 0.35 → 0.25 GJ/t, for a 0.6 GJ/t total (Ekati MAC 2009-2014; Ekati and Gahcho Kué GHGRP 2017-2023). Diavik's diked open-pit years are left out.
+  - `mine_diamond-underground`: 0.76 → 0.33 GJ/t, for a 1.2 GJ/t total (Diavik MAC 2015; GHGRP 2014-2017). The old value assumed fans at 70% and gensets at 38%; the fan node gives 0.175 GJ of electricity for 0.06 GJ useful.
+- To consider in tech_data: an off-pipeline heating node for remote sites (uranium, NT and NU mines, northern QC), so heater competition after 2024 doesn't move them to gas.
+
+## Applied in the CIMS copy, 2026-12-11 (for review)
+
+- `fill/fill-judgement.csv`: `mine_other-non-metallic` own energy 0.3 → 0.23 GJ/t (0.15-0.4), from CEEDC energy over tonnes for NAICS 212326 and 212393-212398 (0.22-0.30 GJ/t in 2013-2024). Carriers at the 2014-2024 mix: natural gas 0.14, electricity 0.055, diesel 0.035.
+- To consider in tech_data: iron ore milling. `mine_iron-ore` requests 2.6 t ore per t concentrate at the milling node, whose SAG-ball archetype gives hard-rock rates (about 18 kWh/t). The CIMS build halves it for Labrador Trough ore (autogenous grinding, about 8-10 kWh/t). An autogenous-mill archetype, or an iron-ore milling request in GJ, would carry this in the database.
+- `reference/service-request.csv` (2026-12-11, M34): new row, `mine_underground-metal` ventilation-air heating → `<sector>.mining.service.hvac.heating`, 0.1 (0.05-0.2) GJ heat per t ore. It's an engineering estimate, checked against CEEDC 21222 and 21223 natural gas and propane. The archetype had no mine-air heating; its own gas is mill heating.
+- `reference/service-request.csv` (2026-12-11, M36): new row, `mine_open-pit-metal` support fleet → `<sector>.mining.service.off-road-transport`, 0.0035 (0.0018-0.007) GJ mobile work per t ore (DOE 2002 support-fleet ratio).
+- `reference/central-choice.csv` (2026-12-11, M36): `pellet-plant_induration` fuel 1.0 (0.85-1.3) GJ/t pellets. That's Canadian hematite induration (Port-Cartier GHGRP, CEEDC 21221, IISI 1998), not the pooled median of 0.66, which is mostly European magnetite plants. To consider: separate hematite and magnetite archetypes, if the database serves other countries' pellet plants.
+
+## Applied in the CIMS copy, 2026-12-14 (for review): mine haulage per t moved (CIMS commit 98f83e15, C16)
+
+- `haul-truck_*` and `mine_open-pit-excavation` are per t moved again (ore plus waste), reversing the 2026-10-28 per-t-ore ruling: the per-t-ore basis carried 0.93 t of waste per t ore (cf-ore-per-material-open-pit, 0.518), so every route that requested t moved counted its waste twice. haul-truck_diesel 0.0226 -> 0.0117 GJ per t moved; mine_open-pit-excavation 0.0038 -> 0.00197 GJ/t, capex 8 -> 3, annual output 10 -> 20 Mt.
+- `example-conversion.csv`: the per-t-moved examples (NRCan 2005 per material, Drebenstedt, Intergroup, Ahluwalia) drop cf-ore-per-material-open-pit (NRCan's row removed); Norgate's per-t-ore iron ore and bauxite examples take the new `cf-material-per-ore-open-pit` (1.93). `capacity-basis.csv`: payload x 2, no x 0.518. Fill: the x1.935 rescaling of the trolley, battery, dual-fuel, and fuel-cell guesses is undone; truck annual output 2.5 Mt moved.
+- Route requests in t moved: open-pit metal 2.09 (NRCan CMY 2006 Table 31). Underground excavation stays per t ore (NRCan 2005, development included): uranium 11 -> 8 t ore per t U, underground diamonds 1.1 -> 1; underground metal haulage 1 -> 1.1 t hauled per t ore.
+- New `haul-truck_underground-diesel` (0.035, 0.015-0.06 GJ per t hauled; ramp haulage, Pillara geometry in the Hard Rock Miner's Handbook) replaces haul-truck_diesel and haul-truck_hydrogen-fuel-cell at `mining.service.mine-haulage.underground`. To consider: underground battery and trolley trucks still carry open-pit-scaled values, and the hoist's NRCan values are per t ore.
+- Not changed: `ch-oil-sands-mine` chain validation (12.6 t ore per m3, overburden left out) is now per t moved without overburden.
+
+## Applied in the CIMS copy, 2026-12-14 evening (for review): underground trucks and hoist (CIMS commit bca0d9ac, C17)
+
+- New `haul-truck_underground-battery` (0.016 GJ electricity per t hauled; 77% plug-to-wheel, Tokac 2025) and `haul-truck_underground-trolley` (0.0123 electricity, 0.0035 diesel; 90% of the haul on the line at a 90% drive, Paraszczak 2014), both from haul-truck_underground-diesel's 0.035 at a 35% engine. They replace haul-truck_battery-electric and haul-truck_trolley-assist at `mining.service.mine-haulage.underground`. The underground examples (Paraszczak 2014; Drebenstedt 2014's Paraszczak tables, including the Ontario trolley costs; Roemer/Borden) move to them, so the open-pit archetypes keep only open-pit evidence.
+- `hoist` per t hauled: NRCan 2005's per-t-ore hoisting takes the new `cf-hauled-per-ore-underground` (1.1, modeller judgement): 0.0452 -> 0.0411 GJ/t; capex 40 -> 36; annual output 2.2 Mt (added to the end-use and sibling annual-output exclusions, as the other mining archetypes).
+
+## Applied in the CIMS copy, 2026-12-15 (for review)
+
+- **New node** `<sector>.mining.service.hvac.heating-off-grid` (Tech Compete, GJ heat; `cims-hierarchy.csv`, mapped to the general industrial heating service map). It serves heat at off-grid and off-pipeline mines. `archetype-service.csv` gives it `heat-pump_hvac`, `resistance-heater_hvac`, and the four fuel-fired heaters, which the CIMS build runs as propane and diesel variants only. To add to the tech_data hierarchy, perhaps as a general off-grid heating service other sectors could use (remote oil and gas, forestry camps).
+- `reference/service-request.csv`: `mine_open-pit-metal` and `mine_underground-metal` separation now request 0.04 t concentrate-equivalent per t ore, matching `flotation-cell_froth`'s own 25:1 basis (cf-concentrate-per-ore-assumption). The real mass pull (0.05, 0.08) had multiplied the per-t-ore source energy. To consider: put `flotation-cell_froth` on t ore treated, so requests can carry the real pull without this mismatch.
+- **Benchmark added (2026-12-15):** Agnico Eagle's 2023 Climate Action Report, with site energy per t ore for seven Canadian mines (`source-intake/background-no-data-extracted/agnico-eagle_2024_climate-action-report-2023_benchmark.csv`, `_meta.csv`, and a `background-register.csv` row). It's a check on `mine_underground-metal` and `mine_open-pit-metal`. Underground electricity runs 0.22-1.49 GJ/t (0.44 weighted), against 0.45 in the CIMS build. Open pit runs 0.12-0.13, against 0.125.
