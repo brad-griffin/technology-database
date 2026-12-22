@@ -9,6 +9,8 @@ Usage:
     python tools/compare_tables.py BUILD_A BUILD_B
     python tools/compare_tables.py BUILD_A BUILD_B --rel-tol 1e-6 --details diff.csv
     python tools/compare_tables.py BUILD_A BUILD_B --only archetype-parameter.csv
+    python tools/compare_tables.py MODEL_A MODEL_B --value-col Value
+        (CIMS model files: key on every column except Value, compare Value within tolerance)
 
 Exits 0 when nothing differs beyond the tolerance, 1 otherwise.
 Standard library only.
@@ -91,7 +93,7 @@ def cells_differ(a: str, b: str, rel_tol: float, abs_tol: float) -> bool:
     return not math.isclose(xa, xb, rel_tol=rel_tol, abs_tol=abs_tol)
 
 
-def compare_table(name, a_path, b_path, rel_tol, abs_tol, details, show):
+def compare_table(name, a_path, b_path, rel_tol, abs_tol, details, show, value_cols=()):
     cols_a, rows_a = read(a_path)
     cols_b, rows_b = read(b_path)
     notes = []
@@ -102,6 +104,8 @@ def compare_table(name, a_path, b_path, rel_tol, abs_tol, details, show):
                      + ("" if gone or new else " (order changed)"))
     common = [c for c in cols_a if c in cols_b]
     key = KEYS.get(name)
+    if key is None and value_cols and any(c in cols_a for c in value_cols):
+        key = [c for c in cols_a if c in cols_b and c not in value_cols]
     keyed = bool(key) and all(k in cols_a and k in cols_b for k in key)
     if keyed:
         ka = [tuple(r[k] for k in key) for r in rows_a]
@@ -114,8 +118,15 @@ def compare_table(name, a_path, b_path, rel_tol, abs_tol, details, show):
         ca = Counter(tuple(r.get(c, "") for c in common) for r in rows_a)
         cb = Counter(tuple(r.get(c, "") for c in common) for r in rows_b)
         only_a, only_b = sum((ca - cb).values()), sum((cb - ca).values())
-        differs = bool(only_a or only_b or notes and cols_a != cols_b)
+        for label, extra in (("A", ca - cb), ("B", cb - ca)):
+            for row in list(extra)[:show]:
+                print(f"    only in {label}: {dict(zip(common, row))}")
+                if details is not None:
+                    details.writerow([name, "(whole row)", f"only in {label}", "|".join(row), ""])
+        differs = bool(only_a or only_b or cols_a != cols_b)
         summary = f"rows only in A {only_a}, only in B {only_b}"
+        if not differs:
+            summary += " (same rows, different order)"
         return differs, summary, notes
 
     index_a = {tuple(r[k] for k in key): r for r in rows_a}
@@ -162,6 +173,8 @@ def main() -> int:
     parser.add_argument("--details", type=Path, help="write every differing cell to this CSV")
     parser.add_argument("--only", action="append", default=[], help="compare only this table (repeatable)")
     parser.add_argument("--show", type=int, default=5, help="differing cells to print per table (default 5)")
+    parser.add_argument("--value-col", action="append", default=[],
+                        help="for tables with no listed key, key on every other column (repeatable)")
     args = parser.parse_args()
 
     names_a = {p.relative_to(args.build_a).as_posix() for p in args.build_a.rglob("*.csv")}
@@ -191,7 +204,7 @@ def main() -> int:
             continue
         print(f"{name}")
         differs, summary, notes = compare_table(
-            name, a_path, b_path, args.rel_tol, args.abs_tol, writer, args.show)
+            name, a_path, b_path, args.rel_tol, args.abs_tol, writer, args.show, args.value_col)
         for note in notes:
             print(f"  note: {note}")
         print(f"  {summary}" + ("" if differs else "  (within tolerance)"))
