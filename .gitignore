@@ -67,3 +67,5 @@ reviews/expert-reviews/
 
 # uv lock file: not tracked, as in CIMS (the CIMS dependency is a local path)
 uv.lock
+# Local working files and backups from Claude sessions
+.scratch/
