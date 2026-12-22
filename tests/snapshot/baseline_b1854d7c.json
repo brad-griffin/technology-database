@@ -1,0 +1,240 @@
+{
+ "files": {
+  "archetype-alternative-carrier.csv": {
+   "bytes": 85911,
+   "rows": 140,
+   "sha256": "cc87308a7b6082b852ec6cd1945b2d40c21f4e1704969c9700a406578f5c9657"
+  },
+  "archetype-application.csv": {
+   "bytes": 339619,
+   "rows": 1496,
+   "sha256": "3633ca3152e3146b8e050fb50dd5207dcb8aa9a3da7c610202bb511bebaaf95d"
+  },
+  "archetype-flow.csv": {
+   "bytes": 501524,
+   "rows": 1505,
+   "sha256": "f34e0489487549610c3e5cb2ea7fa78999c517644ca0f4e770e7a59940ff108e"
+  },
+  "archetype-parameter.csv": {
+   "bytes": 10112389,
+   "rows": 12446,
+   "sha256": "1405c518ab468decb4b08cbf2266cff0c64279ccc880a2eda54140dbb4648e99"
+  },
+  "archetype-secondary-parameter.csv": {
+   "bytes": 615221,
+   "rows": 717,
+   "sha256": "619b7ceacfb5d90a7c85db360b175435ede86383d2ed828c23438864ae763172"
+  },
+  "archetype-sector-cop.csv": {
+   "bytes": 7616,
+   "rows": 19,
+   "sha256": "fc29f351f9e19e1446bdec6561b0ec8ef6cf211fc215eff5ca30469fc291e6ad"
+  },
+  "archetype-sector-size.csv": {
+   "bytes": 1807,
+   "rows": 3,
+   "sha256": "2209f32e8eb25710fc4b42fbb6a37d6771415cc281aab4175c4ed501cc776327"
+  },
+  "archetype-service-request.csv": {
+   "bytes": 1072680,
+   "rows": 1569,
+   "sha256": "7e340e5d38c0b267b15c35110742a7883c5356213a7f0be06379a3f612f36771"
+  },
+  "archetype.csv": {
+   "bytes": 488888,
+   "rows": 591,
+   "sha256": "30b3fa5969530fc422415768de63688d115372b2223e032e570c22201015cd3b"
+  },
+  "carbon-balance-check.csv": {
+   "bytes": 66983,
+   "rows": 552,
+   "sha256": "43b5a09bc24ab763b7fa00b1d919daf99cfe1987e6a65c8ebf38c2b1c8c1d7e1"
+  },
+  "carrier-check.csv": {
+   "bytes": 409,
+   "rows": 2,
+   "sha256": "c3185518dadc1fdcbf6c9e9ae40ec9add20016a4aa3b768d90655e043e1e49ef"
+  },
+  "ccs-addon-cost.csv": {
+   "bytes": 234169,
+   "rows": 381,
+   "sha256": "d97d91095299de4924b58ec760846c0878cbbcb9aea047c8e48353e7849b3d13"
+  },
+  "ccs-addon-energy.csv": {
+   "bytes": 13724,
+   "rows": 25,
+   "sha256": "c4caeb4a65e3b96f8500626181fb9d6ee6dc7f25d2f16055daa8d8dac4a9a9b8"
+  },
+  "ccs-variant.csv": {
+   "bytes": 14815,
+   "rows": 81,
+   "sha256": "acc13d4d172add1d7b3277cd61e89682ba3f42d91a2eb028c8fd55fa2fbd85c8"
+  },
+  "chain-validation.csv": {
+   "bytes": 72408,
+   "rows": 149,
+   "sha256": "345f44f4578886e2c14efc2f0516a5946b04ca263c659d1d522c689c4bc1570a"
+  },
+  "cims-hierarchy.csv": {
+   "bytes": 90558,
+   "rows": 766,
+   "sha256": "605edcc87d0d9e3d3689fafd7e358e373f07583f9632177587c30055a4c76fc8"
+  },
+  "cims-hierarchy_technology.csv": {
+   "bytes": 263421,
+   "rows": 1911,
+   "sha256": "3007ea994ddc38715434a4313e373a273259cd75b136b88883716ad2b4408fb5"
+  },
+  "citation-review.md": {
+   "bytes": 55028,
+   "sha256": "8b74b04ac2d00306e5f22634d2aacead2dcb4393aea9ab61f2eed2040f342548"
+  },
+  "column-legend.csv": {
+   "bytes": 137897,
+   "rows": 543,
+   "sha256": "64a44e7f6312b82fd3f2a0fef7e2cfcac1659a5750632450a9b10599d3c07856"
+  },
+  "conversion-factor-use.csv": {
+   "bytes": 109893,
+   "rows": 461,
+   "sha256": "086bb604644831096e34eff9924ba31dfe322df43be2aa68735af3df06392596"
+  },
+  "coverage.csv": {
+   "bytes": 65995,
+   "rows": 591,
+   "sha256": "d527cdd20d373853b6c1df4b36a76577793b8af30d45138e02e6dc703b935fb6"
+  },
+  "currency-conversion.csv": {
+   "bytes": 18862,
+   "rows": 134,
+   "sha256": "0ac1a8c766bfe77cfb2fe0afcb3379645e5e34d4402659714a87a3f7785af8b6"
+  },
+  "currency/currency_deflator.csv": {
+   "bytes": 125528,
+   "rows": 823,
+   "sha256": "8e67608f1b0775bf6a44e2ff57e9b0ed31a7c27dba3fd5fea3e5b0b860404d18"
+  },
+  "currency/currency_exchange.csv": {
+   "bytes": 949194,
+   "rows": 4212,
+   "sha256": "dd24dccbcb6f52d3293b783aef3391c610d80809612f0d34519ef658a8b5778d"
+  },
+  "example-constraint.csv": {
+   "bytes": 446838,
+   "rows": 983,
+   "sha256": "eed054e071bce7b25ba59e795435f2ddf06fc5ab35e388614c5eb7b8387ab044"
+  },
+  "example-flow.csv": {
+   "bytes": 2704801,
+   "rows": 5532,
+   "sha256": "274cb29a38ff53b5a96d0cf8dec8a7fd5362341bb24d586a7b81481476fd5789"
+  },
+  "example-parameter.csv": {
+   "bytes": 29654120,
+   "rows": 35297,
+   "sha256": "85e34b5f3ae5615b64d4af793b0b7d48052f419c8d892f0df43668682c76db74"
+  },
+  "example.csv": {
+   "bytes": 5949415,
+   "rows": 12422,
+   "sha256": "a487c4917fcf69d5e67b2381d6c5cbe0547a562353d0bceb58ec6745684185e1"
+  },
+  "extra:build-log.txt": {
+   "bytes": 18631,
+   "sha256": "7cff56c2b70d03ecb6a88350e84676692c40edcbd9e1b080155d7a8bca94b6a7"
+  },
+  "fill-backtest.csv": {
+   "bytes": 262945,
+   "rows": 1015,
+   "sha256": "3d53dbf46ba303e3c37948887bee4df4efa7badf26094866cb710a6ed9590ffd"
+  },
+  "hierarchy-stamp.csv": {
+   "bytes": 132,
+   "rows": 1,
+   "sha256": "b5c65ef56546e69385bfbd4146a2c3fe31971a302c516faf2c80c8a6bfba53e2"
+  },
+  "levelized-check.csv": {
+   "bytes": 281849,
+   "rows": 402,
+   "sha256": "e5c7d3dddeb6fe99b916ea7ea475eccbb29eb580a4349c7dca1302b22e2815d7"
+  },
+  "mapping-review.md": {
+   "bytes": 2532774,
+   "sha256": "0f2ce0303921c6302ba54a8106fae31d86238dd83568ad086b9990543b0d41ba"
+  },
+  "reference-source-list.csv": {
+   "bytes": 17563,
+   "rows": 59,
+   "sha256": "787324e17b2158d01a345d443ead5845be05e7bf2bc5041b197fc3f6333f90a4"
+  },
+  "set-aside-efficiency.csv": {
+   "bytes": 5789,
+   "rows": 10,
+   "sha256": "83da4973b35764901bbd43791d83ab3306604637c42b508407b3ad0f8da6f6d7"
+  },
+  "set-aside-host-cost.csv": {
+   "bytes": 810385,
+   "rows": 1189,
+   "sha256": "efabaca628d52481304f4d4bf7499404febba213594fd8be91f8aa9e6fc8573e"
+  },
+  "source-list.csv": {
+   "bytes": 395867,
+   "rows": 636,
+   "sha256": "305941363c2017ed0d8fdc32106bd7df094f85b82e6d3136719310f29547adba"
+  },
+  "technology-database.xlsx": {
+   "bytes": 2184582,
+   "content-sha256": "50a7c934ce012bae19e065d1c54ee3e8922c0ea6bf2504b8f1c4b17ca1fe711d",
+   "sheets": {
+    "archetypes": {
+     "rows": 907,
+     "sha256": "2212aed7f63c33297884d8b3a74f86d5019a4e123cb24b507e3f62be789d2ccd"
+    },
+    "emissions-produced": {
+     "rows": 907,
+     "sha256": "8238ceb6337c64226b6b249ebb06bce3dcabb65b71b7ed1e9befe21f07fb768a"
+    },
+    "energy-produced": {
+     "rows": 907,
+     "sha256": "b425cb57bc71fada34808dd1ada41f429648e803cf73cb2f27c762d604e4af89"
+    },
+    "energy-requests": {
+     "rows": 907,
+     "sha256": "f815d5445e02464d49058bb9f2c4adeb28005a2edc0553d843067da12f4f64fb"
+    },
+    "feedstock-requests": {
+     "rows": 907,
+     "sha256": "aa504f0de3d09a4cf5fc7f9de5854a1dd498d1d036fee6cc60fc6d56c019f577"
+    },
+    "readme": {
+     "rows": 59,
+     "sha256": "388cd06a452dec39a56db3d4a04201cf5702b7f1c372b1738bd947457bfd1f11"
+    },
+    "service-requests": {
+     "rows": 907,
+     "sha256": "21e011fe7cb231e63694fb22b15d4950927ef33b44fd6d00dcae1b4330e33dec"
+    },
+    "source-list": {
+     "rows": 1135,
+     "sha256": "6b0960875c5fa197f82408e34721d9fd4feaf4a4f3cbd29bf014fc4b43ad66be"
+    }
+   }
+  },
+  "unfilled/archetype-parameter.csv": {
+   "bytes": 2570029,
+   "rows": 3765,
+   "sha256": "4b1adf81a268c8f916246fbf38332a6e134e7ab5eb58be0e8b0b56407add555c"
+  },
+  "unfilled/archetype-secondary-parameter.csv": {
+   "bytes": 83665,
+   "rows": 186,
+   "sha256": "5b7b4481b11dd7da88220f4451a3f17b0c12e2d21389ea3e66af53c7570d3845"
+  },
+  "vocabulary.md": {
+   "bytes": 198737,
+   "sha256": "ebdd7cb095da204a9ae55a105ef613144903ed661d938bdf802f3ad6d2d4590a"
+  }
+ },
+ "output-dir": "C:\\_dev\\cims\\industrial-hierarchy\\data\\processed\\technology-database",
+ "taken": "2026-12-22T23:01:15+00:00"
+}
