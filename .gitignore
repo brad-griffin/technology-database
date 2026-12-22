@@ -69,3 +69,6 @@ reviews/expert-reviews/
 uv.lock
 # Local working files and backups from Claude sessions
 .scratch/
+
+# Extractions and background records: on FRDR, not in git (repo-split B5)
+data/raw_data/
