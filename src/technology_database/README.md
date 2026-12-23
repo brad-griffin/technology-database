@@ -22,7 +22,7 @@ not matter; `TECHDB_DATA_ROOT` and `TECHDB_EXTRACTED` override them.
 | Folder (from the repo root) | Edited by | Contents |
 | - | - | - |
 | `data/extracted/` | extraction | Layer 1, the FRDR deposit: the source manifest (`source-details_*.csv`), the background register and `background-no-data-extracted/`, the currency downloads, and every extraction CSV in publisher folders, with the scripts that made them. Not in git: authored here, versioned on FRDR. |
-| `data/config/` | hand | The records: `archetype.csv`, `archetype-service.csv`, `source-example.csv`, `family.csv`, `hierarchy-annotation.csv`, the service hierarchy (`cims-hierarchy.csv`), `fill/`, `reference/` and `vocabulary/`. |
+| `data/config/` | hand | The records: `archetype.csv`, `archetype-service.csv`, `source-example.csv`, `family.csv`, `hierarchy-annotation.csv`, the service hierarchy (`service-hierarchy.csv`), `fill/`, `reference/` and `vocabulary/`. |
 | `data/processed/` | the build | The example and archetype tables, the reviews, `unfilled/`, `vocabulary.md` and the workbook. Not in git. Never edit these: the build rewrites them. [docs/outputs.md](docs/outputs.md) says what each file is for. |
 | `primary-sources/` | hand | The source documents, in the same publisher folders as the extractions. Local only; the build and the checks work without it. |
 

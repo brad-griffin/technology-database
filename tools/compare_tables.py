@@ -39,6 +39,7 @@ KEYS = {
     "archetype-flow.csv": ["archetype", "direction", "commodity", "unit"],
     "archetype-application.csv": ["archetype", "node"],
     "archetype-service-request.csv": ["archetype", "request", "node", "at-node"],
+    "archetype-service-unit.csv": ["branch", "archetype"],
     "archetype-sector-cop.csv": ["branch", "archetype"],
     "archetype-sector-size.csv": ["branch", "archetype"],
     "carbon-balance-check.csv": ["archetype"],

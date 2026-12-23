@@ -1,8 +1,8 @@
-"""The CIMS hierarchy: the definitive list of services and end uses.
+"""The database's service hierarchy: its definitive list of services and end uses.
 
-records/cims-hierarchy.csv is a snapshot of the hierarchy as the CIMS project
-keeps it. Replace the file with the latest copy whenever it changes; the build
-then
+records/service-hierarchy.csv is the database's own hierarchy (repo split B2,
+2026-12-22). It began as a copy of the CIMS hierarchy; each model, CIMS included,
+maps its own nodes to it. When it changes, the build
 
   * stamps the snapshot it used (row count and a content hash) in
     output/hierarchy-stamp.csv,
@@ -59,7 +59,7 @@ def stamp(h: Hierarchy) -> dict:
     removed = sorted(set(prev) - h.set) if prev else []
     write(OUTPUT / "hierarchy-stamp.csv", ["file", "rows", "leaves", "sha256-16",
                                            "added-since-last-build", "removed-since-last-build"],
-          [{"file": "records/cims-hierarchy.csv", "rows": len(h.nodes), "leaves": len(h.leaves),
+          [{"file": "records/service-hierarchy.csv", "rows": len(h.nodes), "leaves": len(h.leaves),
             "sha256-16": h.digest,
             "added-since-last-build": "; ".join(added),
             "removed-since-last-build": "; ".join(removed)}], quiet=True)
