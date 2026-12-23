@@ -1,0 +1,23 @@
+﻿carrier,archetype,target,note
+electricity,,CIMS.CAN.{R}.Electricity,regional electricity node
+natural-gas,,CIMS.CAN.{R}.fuel-blend.{M}.pipeline-gas,"the regional pipeline-gas blend node of the sector's fuel market ({M}: fuel-market in config/mapping/sector.csv; IA26)"
+steam,,{H}.service.steam,the sector's steam node
+diesel,,CIMS.CAN.{R}.fuel-blend.{M}.diesel,"the regional diesel blend node of the sector's fuel market (IA26; replaces Fuel Blends.Diesel_Industrial, D2)"
+gas-oil,,CIMS.Generic Fuels.Light Fuel Oil,
+heavy-fuel-oil,,CIMS.Generic Fuels.Heavy Fuel Oil,
+lpg,,CIMS.Generic Fuels.LPG,
+propane,,CIMS.Generic Fuels.LPG,
+coal,,CIMS.Generic Fuels.Thermal Coal,
+coke,,CIMS.Generic Fuels.Coke,
+petroleum-coke,,CIMS.Generic Fuels.Petroleum Coke,
+biomass,,CIMS.Generic Fuels.Solid Biomass,
+biomass-solid,,CIMS.Generic Fuels.Solid Biomass,
+hydrogen,,CIMS.CAN.{R}.Hydrogen,
+hot-water,,none,"hot water a unit draws from the site: counted in the unit's own heat use"
+oxygen,,none,"not tracked in light industrial"
+water,,none,not tracked
+gasoline,,CIMS.CAN.{R}.fuel-blend.{M}.gasoline,"the regional gasoline blend node of the sector's fuel market (IA26)"
+geothermal,,none,"geothermal heat: not tracked (the well is in the capital); mining plan 2026-12-09, for review"
+solar,,none,"solar heat: not tracked (the collector is in the capital); mining plan 2026-12-09, for review"
+waste-heat,,none,"recovered site heat: not tracked (counted in the source unit); mining plan 2026-12-09, for review"
+nuclear,,none,"reactor fuel: not tracked (no uranium fuel node in CIMS yet); mining plan 2026-12-09, for review"

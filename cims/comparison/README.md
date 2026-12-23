@@ -27,11 +27,11 @@ database's.
   - **merge-review**: CIMS sub-types (motor, fan, pump and compressor types) have no
     slot in an archetype name. They would be examples of one archetype.
 - `classify()` in `build_cims_map.py` also names technologies in four extractors
-  (`data/raw_data/technology_database/other-reports/ukerc-extract.py`, `bataille-extract.py`,
-  `data/raw_data/technology_database/iea/iea-guide-extract.py`, `data/raw_data/technology_database/peer-reviewed/ipcc-extract.py`),
+  (`data/extracted/other-reports/ukerc-extract.py`, `bataille-extract.py`,
+  `data/extracted/iea/iea-guide-extract.py`, `data/extracted/peer-reviewed/ipcc-extract.py`),
   which load it from here. If this folder is ever removed, move `classify()` and its
-  rule tables into `data/raw_data/technology_database/` first.
-- `build_cims_map.py` validates names against `data/raw_data/technology_database/extraction-vocabulary.csv`.
+  rule tables into `data/extracted/` first.
+- `build_cims_map.py` validates names against `data/extracted/extraction-vocabulary.csv`.
 
 ## 2026-10-14: the comparison
 

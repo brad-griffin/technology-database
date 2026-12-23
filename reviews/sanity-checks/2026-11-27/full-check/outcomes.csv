@@ -1,0 +1,36 @@
+id,severity,brad-comment,outcome
+F001,high,,"done: archetypes sized from facility output keep their sourced capacity factor and the capacity follows (fill._size_closure); SAGD 86.75%, 148 CAD/m3 (was 13.1%, 982)"
+F002,high,restate them as systems,"done: the four fuel-driven drives restated as systems on the pumps, fans-and-blowers, and compressed-air nodes (product overrides x cf-useful-per-shaft_*; the workbook shows them per node, efficiency scaled)"
+F003,high,"split only the non-electrolysis, non-heating","done: 65 archetypes whose electricity is mostly electrolysis, electric heating, or a heat-pump compressor split only a judged motor-share (machine-drive-request.csv; requests graded guess); reactor_catalytic-n2o stays no-split (its electricity is the host compressor's penalty, Brad 2026-11-30)"
+F004,high,,done: rebuilt on the current machine-drive records
+F005,high,,"done: captured = the request to the capture node and a net total on all five (emission-fix share-capture, new process-capture); kiln_oxy-fuel request 0.727; kiln_electric-plasma gets its request; calciner_indirect process CO2 0.5275 stoichiometric"
+F006,medium,,done: the 12 system archetypes sized by the premium motor x useful output per shaft work (fill-judgement); -low capex was already in
+F007,medium,,"done: chain validation adds the machine-drive electricity back (kraft 0.96, electrolytic ammonia 0.94, CO2-to-methanol 1.00)"
+F008,medium,,"reviewed, no refit (judgement 2026-12-01): the refinery capital share is one least-squares fit across four plants, three within 4%; the electric chains have no capital-share term; the gaps stay as validation results"
+F009,medium,,done: FCC coke burn is process CO2 (new emission-fix action combustion-to-process-identity); total 0.160 t/m3; the diffuse capture variant energy 2.5x host (was 3.55)
+F010,medium,,"done: chlor-alkali zero combustion; geothermal to process; fluid coking coke burn to process; H2-DRI identity; GTL and ATR-with-capture follow the balance; fermenter capture biogenic; methane pyrolysis solid carbon (product-carbon archetype column); two blast furnaces accepted with reasons (new accept action); 0 flags left; (open item, 2026-12-01) the top-gas recycling blast furnace now records gross 1.386, captured 0.596, and net 0.79 t/t, and requests 0.596 t CO2 from the iron-and-steel concentrated capture node; only blast-furnace_biogenic-carbon stays accepted"
+F011,medium,,done: host-scaled (0.869 t/t against the host's 1.159)
+F012,medium,,done: host process CO2 added (0.760 t/t)
+F013,medium,,done: progressive distillation's capex treated as an increment on its host (incremental-cost.csv)
+F014,low,,done: a strong variant takes at least the moderate variant's capex (fill._strong_not_below_moderate)
+F015,medium,retire,done: retired; its one example to (none)
+F016,medium,"emissions should be reported as: fossil gross, biogenic gross, total captured, net total (all gross minus captured). So net total may go negative. The captured fossil amount counts as avoided, while the captured biogenic amount counts as negative.","done: outputs report emissions-gross-fossil, emissions-gross-biogenic, emissions-captured (-fossil, -biogenic), emissions-net; (open item, 2026-12-01) the biomass FT gasifier gets a judged gross biogenic 0.141 t/GJ, so its capture variant's 0.09 is biogenic and its net 0.051"
+F017,medium,,"already resolved in the current build (solar and industrial heat pump low-temp); the very-high-temperature heat pump keeps low and medium, as the electric boiler does"
+F018,medium,be explicit about net total or gross total throughout the database.,"done: names say gross or net throughout; a printed total is emissions-total-as-reported; design.md, workbook readme, and vocabulary updated"
+F019,medium,,done: design.md section on electricity scope and the split; decision row added; the project summary was corrected on 2026-11-28
+F020,medium,,done: a request takes the worse of estimated and its electricity's grade
+F021,low,,done: efficiency-fix and ccs-efficiency identities take their inputs' worst grade; the capture unit's captured row no longer inherits the template's inputs
+F022,low,,resolved by the 2026-11-30 ruling (the variant splits as its host)
+F023,medium,,"done: not-stated, component, and parent heat rows move to as-sourced (5 rows); carriers now add up"
+F024,medium,restate to the node's product,"done for the indirect calciner (lime factor on the calcination CO2, 0.672 t lime per t clinker); the other cases already had product overrides on the node"
+F025,low,,done: energy use and efficiency made consistent on seven archetypes (efficiency-fix.csv)
+F026,low,,"done: methane reformer (identity-remainder); H2-DRI and GTL via F010; (open item, 2026-12-01) the prebaked cell's 2.1 GJ/t gas is casthouse and potline-room fuel, out of scope, so the cell is electricity only, combustion 0, net 1.54 t/t"
+F027,medium,,done: Svensson 2021 O&M (4% of annualized capex) excluded; the capex basis checked against the paper (installed kiln incl. construction and auxiliaries) and kept; fixed O&M now a cost-ratio estimate
+F028,low,top-ranked of n,"done: ""top-ranked of n"" where n > 1"
+F029,low,,done: 23 archetypes retyped alternative
+F030,low,,done: design.md states the abatement-cost exception
+F031,low,,done: coal-mining milling credit dropped; the two other provider-less nodes listed in cims/hierarchy-change-requests.md
+F032,low,,"done: moist wood-chip HHV for the DEA and Bishop CHP figures, LHV for the ETSAP engine (heating-value-example.csv)"
+F033,low,,done: 65 range slips tidied (build.tidy_ranges)
+F034,low,flag as a guess.,"done: judged dilute-stream premium (capex +400, fixed O&M +16 CAD per t CO2-yr, electricity +0.4 GJ/t CO2), graded guess"
+F035,low,,"done: central choice 212 degC (saturated at 2,000 kPa), applied after the roll-in"

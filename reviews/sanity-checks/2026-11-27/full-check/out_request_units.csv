@@ -1,0 +1,1027 @@
+archetype,request,node,req-unit,provider-unit,lead
+adsorber_molecular-sieve,pumps,<sector>.natural-gas.service.machine-drive.pumps,GJ useful output per 1000-m3,GJ,GJ useful output
+annealing-furnace_batch-bell,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+annealing-furnace_batch-bell,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+annealing-furnace_batch-bell,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+annealing-furnace_batch-bell,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+annealing-furnace_batch-bell,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+annealing-furnace_continuous,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+annealing-furnace_continuous,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+annealing-furnace_continuous,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+annealing-furnace_continuous,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+annealing-furnace_continuous,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+autothermal-reformer_ammonia,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+autothermal-reformer_ammonia,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+autothermal-reformer_ammonia,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+autothermal-reformer_ammonia,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+autothermal-reformer_ammonia,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+autothermal-reformer_ammonia_ccs-concentrated,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+autothermal-reformer_ammonia_ccs-concentrated,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+autothermal-reformer_ammonia_ccs-concentrated,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+autothermal-reformer_ammonia_ccs-concentrated,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+autothermal-reformer_ammonia_ccs-concentrated,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+autothermal-reformer_hydrogen,compressed air,<sector>.petroleum-refining.service.machine-drive.compressed-air,GJ useful output per GJ,GJ,GJ useful output
+autothermal-reformer_hydrogen,fans and blowers,<sector>.petroleum-refining.service.machine-drive.fans-and-blowers,GJ useful output per GJ,GJ,GJ useful output
+autothermal-reformer_hydrogen,materials processing,<sector>.petroleum-refining.service.machine-drive.materials-processing,GJ shaft work per GJ,GJ,GJ shaft work
+autothermal-reformer_hydrogen,pumps,<sector>.petroleum-refining.service.machine-drive.pumps,GJ useful output per GJ,GJ,GJ useful output
+autothermal-reformer_hydrogen_ccs-concentrated,compressed air,<sector>.petroleum-refining.service.machine-drive.compressed-air,GJ useful output per GJ,GJ,GJ useful output
+autothermal-reformer_hydrogen_ccs-concentrated,fans and blowers,<sector>.petroleum-refining.service.machine-drive.fans-and-blowers,GJ useful output per GJ,GJ,GJ useful output
+autothermal-reformer_hydrogen_ccs-concentrated,materials processing,<sector>.petroleum-refining.service.machine-drive.materials-processing,GJ shaft work per GJ,GJ,GJ shaft work
+autothermal-reformer_hydrogen_ccs-concentrated,pumps,<sector>.petroleum-refining.service.machine-drive.pumps,GJ useful output per GJ,GJ,GJ useful output
+basic-oxygen-furnace,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+basic-oxygen-furnace,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+basic-oxygen-furnace,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+basic-oxygen-furnace,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+basic-oxygen-furnace,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+basic-oxygen-furnace,oxygen,<sector>.iron-and-steel.service.oxygen,t oxygen per t liquid steel,t,t oxygen
+basic-oxygen-furnace_efficiency-strong,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+basic-oxygen-furnace_efficiency-strong,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+basic-oxygen-furnace_efficiency-strong,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+basic-oxygen-furnace_efficiency-strong,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+basic-oxygen-furnace_efficiency-strong,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+basic-oxygen-furnace_efficiency-strong,oxygen,<sector>.iron-and-steel.service.oxygen,t oxygen per t liquid steel,t,t oxygen
+binder_alkali-activated,ground slag,<sector>.industrial-minerals.product.cement.ground-slag,t ground slag per t binder,t,t ground slag
+binder_alkali-activated,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+binder_alkali-activated,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+binder_alkali-activated,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+binder_alkali-activated,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+binder_alkali-activated,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+binder_blended-cement,clinker,<sector>.industrial-minerals.product.cement.clinker,t clinker per t cement,t,t clinker
+binder_blended-cement,finish grinding,<sector>.industrial-minerals.product.cement.grinding,t ground per t cement,t,t ground
+binder_blended-cement,ground slag,<sector>.industrial-minerals.product.cement.ground-slag,t ground slag per t cement,t,t ground slag
+binder_calcined-clay,calcined clay,<sector>.industrial-minerals.product.cement.calcined-clay,t calcined clay per t cement,t,t calcined clay
+binder_calcined-clay,clinker,<sector>.industrial-minerals.product.cement.clinker,t clinker per t cement,t,t clinker
+binder_calcined-clay,finish grinding,<sector>.industrial-minerals.product.cement.grinding,t ground per t cement,t,t ground
+binder_carbonated,captured CO2 for curing,<sector>.industrial-minerals.service.ccs.concentrated,t CO2 per t cement,t,t CO2
+binder_carbonated,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+binder_carbonated,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+binder_carbonated,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+binder_carbonated,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+binder_carbonated,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+binder_electrochemical,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+binder_electrochemical,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+binder_electrochemical,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+binder_electrochemical,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+binder_electrochemical,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+binder_hydrothermal-silicate,clinker,<sector>.industrial-minerals.product.cement.clinker,t clinker per t binder,t,t clinker
+binder_portland-cement,clinker,<sector>.industrial-minerals.product.cement.clinker,t clinker per t cement,t,t clinker
+binder_portland-cement,finish grinding,<sector>.industrial-minerals.product.cement.grinding,t ground per t cement,t,t ground
+blast-furnace,sinter,<sector>.iron-and-steel.service.agglomeration,t sinter per t iron,t,t sinter
+blast-furnace,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+blast-furnace,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+blast-furnace,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+blast-furnace,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+blast-furnace,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+blast-furnace,oxygen,<sector>.iron-and-steel.service.oxygen,t oxygen per t iron,t,t oxygen
+blast-furnace_biogenic-carbon,sinter,<sector>.iron-and-steel.service.agglomeration,t sinter per t iron,t,t sinter
+blast-furnace_biogenic-carbon,oxygen,<sector>.iron-and-steel.service.oxygen,t oxygen per t iron,t,t oxygen
+blast-furnace_ccs-diffuse,sinter,<sector>.iron-and-steel.service.agglomeration,t sinter per t iron,t,t sinter
+blast-furnace_ccs-diffuse,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+blast-furnace_ccs-diffuse,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+blast-furnace_ccs-diffuse,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+blast-furnace_ccs-diffuse,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+blast-furnace_ccs-diffuse,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+blast-furnace_ccs-diffuse,oxygen,<sector>.iron-and-steel.service.oxygen,t oxygen per t iron,t,t oxygen
+blast-furnace_efficiency-moderate,sinter,<sector>.iron-and-steel.service.agglomeration,t sinter per t iron,t,t sinter
+blast-furnace_efficiency-moderate,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+blast-furnace_efficiency-moderate,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+blast-furnace_efficiency-moderate,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+blast-furnace_efficiency-moderate,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+blast-furnace_efficiency-moderate,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+blast-furnace_efficiency-moderate,oxygen,<sector>.iron-and-steel.service.oxygen,t oxygen per t iron,t,t oxygen
+blast-furnace_efficiency-strong,sinter,<sector>.iron-and-steel.service.agglomeration,t sinter per t iron,t,t sinter
+blast-furnace_efficiency-strong,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+blast-furnace_efficiency-strong,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+blast-furnace_efficiency-strong,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+blast-furnace_efficiency-strong,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+blast-furnace_efficiency-strong,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+blast-furnace_efficiency-strong,oxygen,<sector>.iron-and-steel.service.oxygen,t oxygen per t iron,t,t oxygen
+blast-furnace_top-gas-recycling,sinter,<sector>.iron-and-steel.service.agglomeration,t sinter per t iron,t,t sinter
+blast-furnace_top-gas-recycling,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+blast-furnace_top-gas-recycling,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+blast-furnace_top-gas-recycling,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+blast-furnace_top-gas-recycling,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+blast-furnace_top-gas-recycling,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+blast-furnace_top-gas-recycling,oxygen,<sector>.iron-and-steel.service.oxygen,t oxygen per t iron,t,t oxygen
+boiler_recovery,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+boiler_recovery,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+boiler_recovery,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+boiler_recovery,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+boiler_recovery,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+boiler_recovery,steam (raised from black liquor),<sector>.pulp-and-paper.service.steam,GJ steam per t black liquor solids,GJ,GJ steam
+boiler_recovery-high-solids,steam (raised from black liquor),<sector>.pulp-and-paper.service.steam,GJ steam per t black liquor solids,GJ,GJ steam
+boiler_recovery_ccs-diffuse,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+boiler_recovery_ccs-diffuse,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+boiler_recovery_ccs-diffuse,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+boiler_recovery_ccs-diffuse,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+boiler_recovery_ccs-diffuse,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+calciner_clay-flash,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+calciner_clay-flash,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+calciner_clay-flash,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+calciner_clay-flash,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+calciner_clay-flash,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+calciner_indirect,co2 to capture,<sector>.industrial-minerals.service.ccs.concentrated,t CO2 per t clinker,t,t CO2
+calciner_indirect,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+calciner_indirect,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+calciner_indirect,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+calciner_indirect,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+calciner_indirect,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+caster_continuous,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+caster_continuous,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+caster_continuous,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+caster_continuous,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+caster_ingot,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+caster_ingot,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+caster_ingot,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+caster_ingot,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+caster_ingot,reheating (done in soaking pits),<sector>.iron-and-steel.service.reheating,t reheated per t cast product,t,t reheated
+caster_strip,hot rolling (not needed),<sector>.iron-and-steel.product.continuous-cast.hot-rolling,t rolled product per t cast product,t,t rolled product
+caster_strip,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+caster_strip,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+caster_strip,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+caster_strip,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+cleaning-system,machine drive,<sector>.light-industrial.service.machine-drive,GJ shaft work per t,GJ,GJ shaft work
+cleaning-system_efficiency-strong,machine drive,<sector>.light-industrial.service.machine-drive,GJ shaft work per t,GJ,GJ shaft work
+coating-line_electrolytic,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+coating-line_electrolytic,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+coating-line_electrolytic,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+coating-line_electrolytic,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+coating-line_electrolytic,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+coating-line_hot-dip,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+coating-line_hot-dip,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+coating-line_hot-dip,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+coating-line_hot-dip,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+coating-line_hot-dip,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+coke-oven_by-product,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+coke-oven_by-product,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+coke-oven_by-product,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+coke-oven_by-product,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+coke-oven_by-product,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+coke-oven_by-product_efficiency-moderate,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+coke-oven_by-product_efficiency-moderate,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+coke-oven_by-product_efficiency-moderate,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+coke-oven_by-product_efficiency-moderate,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+coke-oven_by-product_efficiency-moderate,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+coke-oven_by-product_efficiency-strong,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+coke-oven_by-product_efficiency-strong,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+coke-oven_by-product_efficiency-strong,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+coke-oven_by-product_efficiency-strong,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+coke-oven_by-product_efficiency-strong,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+coke-oven_heat-recovery,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+coke-oven_heat-recovery,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+coke-oven_heat-recovery,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+coke-oven_heat-recovery,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+coke-oven_heat-recovery,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+converter_continuous,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+converter_continuous,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+converter_continuous,compressed air,<sector>.non-ferrous-metals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+converter_continuous,fans and blowers,<sector>.non-ferrous-metals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+converter_continuous,materials handling,<sector>.non-ferrous-metals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+converter_continuous,materials processing,<sector>.non-ferrous-metals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+converter_continuous,pumps,<sector>.non-ferrous-metals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+converter_continuous,oxygen,<sector>.non-ferrous-metals.service.oxygen,t oxygen per t metal,t,t oxygen
+converter_peirce-smith,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+converter_peirce-smith,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+converter_peirce-smith,compressed air,<sector>.non-ferrous-metals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+converter_peirce-smith,fans and blowers,<sector>.non-ferrous-metals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+converter_peirce-smith,materials handling,<sector>.non-ferrous-metals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+converter_peirce-smith,materials processing,<sector>.non-ferrous-metals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+converter_peirce-smith,pumps,<sector>.non-ferrous-metals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+converter_peirce-smith,oxygen,<sector>.non-ferrous-metals.service.oxygen,t oxygen per t metal,t,t oxygen
+debarker_drum,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+debarker_drum,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+debarker_drum,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+debarker_drum,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+digester_batch-kraft,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+digester_batch-kraft,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+digester_batch-kraft,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+digester_batch-kraft,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+digester_batch-kraft,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+digester_bayer,compressed air,<sector>.non-ferrous-metals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+digester_bayer,fans and blowers,<sector>.non-ferrous-metals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+digester_bayer,materials processing,<sector>.non-ferrous-metals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+digester_bayer,pumps,<sector>.non-ferrous-metals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+digester_continuous-kraft,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+digester_continuous-kraft,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+digester_continuous-kraft,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+digester_continuous-kraft,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+digester_continuous-kraft,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+digester_deep-eutectic-solvent,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+digester_deep-eutectic-solvent,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+digester_deep-eutectic-solvent,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+digester_deep-eutectic-solvent,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+digester_deep-eutectic-solvent,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+digester_semi-chemical,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+digester_semi-chemical,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+digester_semi-chemical,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+digester_semi-chemical,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+digester_semi-chemical,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+digester_sulphite,lime kiln (causticizing),<sector>.pulp-and-paper.service.chemical-recovery.lime-kiln,t lime per t air-dry pulp,t,t lime
+digester_sulphite,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+digester_sulphite,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+digester_sulphite,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+digester_sulphite,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+digester_sulphite,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+distillation-column_atmospheric-vacuum,compressed air,<sector>.petroleum-refining.service.machine-drive.compressed-air,GJ useful output per m3,GJ,GJ useful output
+distillation-column_atmospheric-vacuum,fans and blowers,<sector>.petroleum-refining.service.machine-drive.fans-and-blowers,GJ useful output per m3,GJ,GJ useful output
+distillation-column_atmospheric-vacuum,materials processing,<sector>.petroleum-refining.service.machine-drive.materials-processing,GJ shaft work per m3,GJ,GJ shaft work
+distillation-column_atmospheric-vacuum,pumps,<sector>.petroleum-refining.service.machine-drive.pumps,GJ useful output per m3,GJ,GJ useful output
+distillation-column_atmospheric-vacuum_efficiency-strong,compressed air,<sector>.petroleum-refining.service.machine-drive.compressed-air,GJ useful output per m3,GJ,GJ useful output
+distillation-column_atmospheric-vacuum_efficiency-strong,fans and blowers,<sector>.petroleum-refining.service.machine-drive.fans-and-blowers,GJ useful output per m3,GJ,GJ useful output
+distillation-column_atmospheric-vacuum_efficiency-strong,materials processing,<sector>.petroleum-refining.service.machine-drive.materials-processing,GJ shaft work per m3,GJ,GJ shaft work
+distillation-column_atmospheric-vacuum_efficiency-strong,pumps,<sector>.petroleum-refining.service.machine-drive.pumps,GJ useful output per m3,GJ,GJ useful output
+distillation-column_heat-pumped,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+distillation-column_heat-pumped,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+distillation-column_heat-pumped,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+distillation-column_heat-pumped,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+distillation-column_heat-pumped,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+dryer_ceramic-hot-air,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+dryer_ceramic-hot-air,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+dryer_ceramic-hot-air,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+dryer_ceramic-hot-air,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+dryer_ceramic-hot-air,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+dryer_direct-fired,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+dryer_direct-fired,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+dryer_direct-fired,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+dryer_direct-fired,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+dryer_direct-fired,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+dryer_direct-fired_efficiency-moderate,machine drive,<sector>.light-industrial.service.machine-drive,GJ shaft work per t,GJ,GJ shaft work
+dryer_direct-fired_efficiency-strong,machine drive,<sector>.light-industrial.service.machine-drive,GJ shaft work per t,GJ,GJ shaft work
+dryer_heat-pump,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+dryer_heat-pump,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+dryer_heat-pump,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+dryer_heat-pump,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+dryer_heat-pump,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+dryer_market-pulp,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+dryer_market-pulp,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+dryer_market-pulp,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+dryer_market-pulp,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+dryer_market-pulp,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+dryer_rotary-direct-fired,compressed air,<sector>.coal-mining.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+dryer_rotary-direct-fired,fans and blowers,<sector>.coal-mining.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+dryer_rotary-direct-fired,materials handling,<sector>.coal-mining.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+dryer_rotary-direct-fired,materials processing,<sector>.coal-mining.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+dryer_rotary-direct-fired,pumps,<sector>.coal-mining.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+dryer_steam-heated,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+dryer_steam-heated,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+dryer_steam-heated,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+dryer_steam-heated,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+dryer_steam-heated,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+dryer_steam-heated_efficiency-moderate,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+dryer_steam-heated_efficiency-moderate,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+dryer_steam-heated_efficiency-moderate,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+dryer_steam-heated_efficiency-moderate,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+dryer_steam-heated_efficiency-moderate,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+dryer_steam-heated_efficiency-strong,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+dryer_steam-heated_efficiency-strong,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+dryer_steam-heated_efficiency-strong,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+dryer_steam-heated_efficiency-strong,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+dryer_steam-heated_efficiency-strong,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+dryer_superheated-steam,machine drive,<sector>.light-industrial.service.machine-drive,GJ shaft work per t,GJ,GJ shaft work
+dryer_through-air,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+dryer_through-air,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+dryer_through-air,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+dryer_through-air,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+dryer_through-air,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+electric-arc-furnace,oxygen,<sector>.iron-and-steel.service.oxygen,t oxygen per t liquid steel,t,t oxygen
+electric-arc-furnace_reduced-iron-charge,reduced iron,<sector>.iron-and-steel.service.direct-reduced-iron,t reduced iron per t liquid steel,t,t reduced iron
+electric-arc-furnace_reduced-iron-charge,oxygen,<sector>.iron-and-steel.service.oxygen,t oxygen per t liquid steel,t,t oxygen
+electric-arc-furnace_scrap-preheating,oxygen,<sector>.iron-and-steel.service.oxygen,t oxygen per t liquid steel,t,t oxygen
+electrolysis-cell_chlor-alkali-diaphragm,water evaporated from the cell liquor,<sector>.chemicals.product.chlor-alkali.caustic-evaporation,t water per t chlorine,t,t water
+electrolysis-cell_chlor-alkali-membrane,water evaporated from the cell caustic,<sector>.chemicals.product.chlor-alkali.caustic-evaporation,t water per t chlorine,t,t water
+electrolysis-cell_chlor-alkali-mercury,water evaporated,<sector>.chemicals.product.chlor-alkali.caustic-evaporation,t water per t chlorine,t,t water
+electrolysis-cell_inert-anode,baked anodes,<sector>.non-ferrous-metals.service.anode-production,t anode per t aluminum,t,t anode
+electrolysis-cell_magnesium-chloride,SF6 cover gas,<sector>.non-ferrous-metals.product.magnesium.cover-gas,t SF6 per t magnesium,t,t SF6
+electrolysis-cell_oxygen-depolarized,water evaporated from the cell caustic,<sector>.chemicals.product.chlor-alkali.caustic-evaporation,t water per t chlorine,t,t water
+electrolysis-cell_prebaked-anode,baked anodes,<sector>.non-ferrous-metals.service.anode-production,t anode per t aluminum,t,t anode
+electrolysis-cell_prebaked-anode_ccs-diffuse,baked anodes,<sector>.non-ferrous-metals.service.anode-production,t anode per t aluminum,t,t anode
+electrolysis-cell_soderberg,baked anodes,<sector>.non-ferrous-metals.service.anode-production,t anode per t aluminum,t,t anode
+evaporator_caustic-soda,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+evaporator_caustic-soda,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+evaporator_caustic-soda,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+evaporator_caustic-soda,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+evaporator_caustic-soda,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+evaporator_crystallizer,compressed air,<sector>.mining.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+evaporator_crystallizer,fans and blowers,<sector>.mining.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+evaporator_crystallizer,materials handling,<sector>.mining.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+evaporator_crystallizer,materials processing,<sector>.mining.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+evaporator_crystallizer,pumps,<sector>.mining.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+evaporator_multiple-effect,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+evaporator_multiple-effect,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+evaporator_multiple-effect,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+evaporator_multiple-effect,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+evaporator_multiple-effect,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+flotation-cell_froth,compressed air,<sector>.mining.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+flotation-cell_froth,fans and blowers,<sector>.mining.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+flotation-cell_froth,materials handling,<sector>.mining.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+flotation-cell_froth,materials processing,<sector>.mining.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+flotation-cell_froth,pumps,<sector>.mining.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+flotation-cell_potash,drying (included),<sector>.mining.service.drying,t dried product per t potash (K2O basis),t,t dried product
+furnace_anode-baking,compressed air,<sector>.non-ferrous-metals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+furnace_anode-baking,fans and blowers,<sector>.non-ferrous-metals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+furnace_anode-baking,materials processing,<sector>.non-ferrous-metals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+furnace_anode-baking,pumps,<sector>.non-ferrous-metals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+furnace_anode-baking_biogenic-carbon,compressed air,<sector>.non-ferrous-metals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+furnace_anode-baking_biogenic-carbon,fans and blowers,<sector>.non-ferrous-metals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+furnace_anode-baking_biogenic-carbon,materials processing,<sector>.non-ferrous-metals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+furnace_anode-baking_biogenic-carbon,pumps,<sector>.non-ferrous-metals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+furnace_heat-treatment,machine drive,<sector>.light-industrial.service.machine-drive,GJ shaft work per t,GJ,GJ shaft work
+furnace_ladle-metallurgy,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+furnace_ladle-metallurgy,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+furnace_ladle-metallurgy,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+furnace_ladle-metallurgy,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+furnace_ladle-metallurgy,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+furnace_lehr,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+furnace_lehr,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+furnace_lehr,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+furnace_lehr,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+furnace_lehr,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+furnace_oxy-fuel,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+furnace_oxy-fuel,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+furnace_oxy-fuel,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+furnace_oxy-fuel,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+furnace_oxy-fuel,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+furnace_oxy-fuel,oxygen,<sector>.industrial-minerals.service.oxygen,t oxygen per t melt,t,t oxygen
+furnace_oxy-fuel-thermochemical,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+furnace_oxy-fuel-thermochemical,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+furnace_oxy-fuel-thermochemical,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+furnace_oxy-fuel-thermochemical,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+furnace_oxy-fuel-thermochemical,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+furnace_oxy-fuel-thermochemical,oxygen,<sector>.industrial-minerals.service.oxygen,t oxygen per t melt,t,t oxygen
+furnace_regenerative,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+furnace_regenerative,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+furnace_regenerative,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+furnace_regenerative,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+furnace_regenerative,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+furnace_regenerative_ccs-diffuse,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+furnace_regenerative_ccs-diffuse,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+furnace_regenerative_ccs-diffuse,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+furnace_regenerative_ccs-diffuse,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+furnace_regenerative_ccs-diffuse,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+furnace_reheating,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+furnace_reheating,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+furnace_reheating,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+furnace_reheating,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+furnace_reheating,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+furnace_reheating_efficiency-moderate,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+furnace_reheating_efficiency-moderate,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+furnace_reheating_efficiency-moderate,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+furnace_reheating_efficiency-moderate,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+furnace_reheating_efficiency-moderate,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+furnace_reheating_efficiency-strong,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+furnace_reheating_efficiency-strong,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+furnace_reheating_efficiency-strong,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+furnace_reheating_efficiency-strong,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+furnace_reheating_efficiency-strong,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+furnace_rotary-hearth-direct-reduction,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+furnace_rotary-hearth-direct-reduction,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+furnace_rotary-hearth-direct-reduction,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+furnace_rotary-hearth-direct-reduction,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+furnace_rotary-hearth-direct-reduction,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+gas-treatment-unit_acid-gas-advanced,pumps,<sector>.natural-gas.service.machine-drive.pumps,GJ useful output per 1000-m3,GJ,GJ useful output
+gas-treatment-unit_amine-sweetening,pumps,<sector>.natural-gas.service.machine-drive.pumps,GJ useful output per 1000-m3,GJ,GJ useful output
+gas-treatment-unit_amine-sweetening_ccs-concentrated,pumps,<sector>.natural-gas.service.machine-drive.pumps,GJ useful output per 1000-m3,GJ,GJ useful output
+gas-treatment-unit_sulphur-recovery,pumps,<sector>.natural-gas.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+gas-treatment-unit_vam-oxidiser,compressed air,<sector>.coal-mining.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+gas-treatment-unit_vam-oxidiser,fans and blowers,<sector>.coal-mining.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+gas-treatment-unit_vam-oxidiser,materials handling,<sector>.coal-mining.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+gas-treatment-unit_vam-oxidiser,materials processing,<sector>.coal-mining.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+gas-treatment-unit_vam-oxidiser,pumps,<sector>.coal-mining.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+gasifier_black-liquor,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+gasifier_black-liquor,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+gasifier_black-liquor,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+gasifier_black-liquor,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+gasifier_black-liquor,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+gasifier_black-liquor,steam,<sector>.pulp-and-paper.service.steam,GJ steam per t black liquor solids,GJ,GJ steam
+gasifier_coal-ammonia,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+gasifier_coal-ammonia,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+gasifier_coal-ammonia,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+gasifier_coal-ammonia,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+gasifier_coal-ammonia,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+gasifier_coal-petroleum-coke,compressed air,<sector>.petroleum-refining.service.machine-drive.compressed-air,GJ useful output per GJ,GJ,GJ useful output
+gasifier_coal-petroleum-coke,fans and blowers,<sector>.petroleum-refining.service.machine-drive.fans-and-blowers,GJ useful output per GJ,GJ,GJ useful output
+gasifier_coal-petroleum-coke,materials processing,<sector>.petroleum-refining.service.machine-drive.materials-processing,GJ shaft work per GJ,GJ,GJ shaft work
+gasifier_coal-petroleum-coke,pumps,<sector>.petroleum-refining.service.machine-drive.pumps,GJ useful output per GJ,GJ,GJ useful output
+grinding-mill_ball,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+grinding-mill_ball,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+grinding-mill_ball,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+grinding-mill_ball,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+grinding-mill_hpgr,compressed air,<sector>.mining.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+grinding-mill_hpgr,fans and blowers,<sector>.mining.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+grinding-mill_hpgr,materials handling,<sector>.mining.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+grinding-mill_hpgr,pumps,<sector>.mining.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+grinding-mill_sag-ball,compressed air,<sector>.mining.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+grinding-mill_sag-ball,fans and blowers,<sector>.mining.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+grinding-mill_sag-ball,materials handling,<sector>.mining.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+grinding-mill_sag-ball,pumps,<sector>.mining.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+grinding-mill_slag,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+grinding-mill_slag,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+grinding-mill_slag,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+grinding-mill_slag,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+grinding-mill_stirred,compressed air,<sector>.mining.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+grinding-mill_stirred,fans and blowers,<sector>.mining.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+grinding-mill_stirred,materials handling,<sector>.mining.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+grinding-mill_stirred,pumps,<sector>.mining.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+grinding-mill_vertical-roller,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+grinding-mill_vertical-roller,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+grinding-mill_vertical-roller,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+grinding-mill_vertical-roller,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+heat-exchanger_steam-heated,machine drive,<sector>.light-industrial.service.machine-drive,GJ shaft work per t,GJ,GJ shaft work
+heat-exchanger_steam-heated_efficiency-strong,machine drive,<sector>.light-industrial.service.machine-drive,GJ shaft work per t,GJ,GJ shaft work
+kiln_calcium-looping,co2 to capture,<sector>.industrial-minerals.service.ccs.concentrated,t CO2 per t clinker,t,t CO2
+kiln_calcium-looping,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+kiln_calcium-looping,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+kiln_calcium-looping,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+kiln_calcium-looping,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+kiln_calcium-looping,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+kiln_calcium-looping,oxygen,<sector>.industrial-minerals.service.oxygen,t oxygen per t clinker,t,t oxygen
+kiln_calcium-silicate-feed,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+kiln_calcium-silicate-feed,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+kiln_calcium-silicate-feed,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+kiln_calcium-silicate-feed,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+kiln_calcium-silicate-feed,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+kiln_ceramic-microwave-assisted,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+kiln_ceramic-microwave-assisted,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+kiln_ceramic-microwave-assisted,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+kiln_ceramic-microwave-assisted,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+kiln_ceramic-microwave-assisted,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+kiln_clay-calcination,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+kiln_clay-calcination,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+kiln_clay-calcination,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+kiln_clay-calcination,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+kiln_clay-calcination,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+kiln_dry-precalciner,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+kiln_dry-precalciner,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+kiln_dry-precalciner,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+kiln_dry-precalciner,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+kiln_dry-precalciner,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+kiln_dry-precalciner_ccs-diffuse,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+kiln_dry-precalciner_ccs-diffuse,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+kiln_dry-precalciner_ccs-diffuse,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+kiln_dry-precalciner_ccs-diffuse,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+kiln_dry-precalciner_ccs-diffuse,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+kiln_dry-precalciner_efficiency-moderate,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+kiln_dry-precalciner_efficiency-moderate,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+kiln_dry-precalciner_efficiency-moderate,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+kiln_dry-precalciner_efficiency-moderate,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+kiln_dry-precalciner_efficiency-moderate,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+kiln_dry-precalciner_efficiency-strong,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+kiln_dry-precalciner_efficiency-strong,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+kiln_dry-precalciner_efficiency-strong,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+kiln_dry-precalciner_efficiency-strong,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+kiln_dry-precalciner_efficiency-strong,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+kiln_legacy,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+kiln_legacy,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+kiln_legacy,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+kiln_legacy,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+kiln_legacy,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+kiln_lime-long-rotary,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+kiln_lime-long-rotary,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+kiln_lime-long-rotary,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+kiln_lime-long-rotary,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+kiln_lime-long-rotary,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+kiln_lime-oxy-fuel,co2 to capture,<sector>.industrial-minerals.service.ccs.concentrated,t CO2 per t lime,t,t CO2
+kiln_lime-oxy-fuel,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+kiln_lime-oxy-fuel,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+kiln_lime-oxy-fuel,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+kiln_lime-oxy-fuel,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+kiln_lime-oxy-fuel,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+kiln_lime-rotary,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+kiln_lime-rotary,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+kiln_lime-rotary,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+kiln_lime-rotary,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+kiln_lime-rotary,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+kiln_lime-rotary-preheater,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+kiln_lime-rotary-preheater,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+kiln_lime-rotary-preheater,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+kiln_lime-rotary-preheater,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+kiln_lime-rotary-preheater,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+kiln_lime-rotary-preheater_ccs-diffuse,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+kiln_lime-rotary-preheater_ccs-diffuse,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+kiln_lime-rotary-preheater_ccs-diffuse,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+kiln_lime-rotary-preheater_ccs-diffuse,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+kiln_lime-rotary-preheater_ccs-diffuse,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+kiln_lime-rotary_efficiency-strong,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+kiln_lime-rotary_efficiency-strong,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+kiln_lime-rotary_efficiency-strong,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+kiln_lime-rotary_efficiency-strong,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+kiln_lime-rotary_efficiency-strong,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+kiln_lime-shaft,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+kiln_lime-shaft,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+kiln_lime-shaft,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+kiln_lime-shaft,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+kiln_lime-shaft,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+kiln_lumber-heat-pump,machine drive,<sector>.light-industrial.service.machine-drive,GJ shaft work per t,GJ,GJ shaft work
+kiln_lumber-steam,machine drive,<sector>.light-industrial.service.machine-drive,GJ shaft work per t,GJ,GJ shaft work
+kiln_oxy-fuel,co2 to capture,<sector>.industrial-minerals.service.ccs.concentrated,t CO2 per t clinker,t,t CO2
+kiln_oxy-fuel,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+kiln_oxy-fuel,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+kiln_oxy-fuel,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+kiln_oxy-fuel,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+kiln_oxy-fuel,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+kiln_oxy-fuel,oxygen,<sector>.industrial-minerals.service.oxygen,t oxygen per t clinker,t,t oxygen
+kiln_tunnel-roller,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+kiln_tunnel-roller,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+kiln_tunnel-roller,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+kiln_tunnel-roller,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+kiln_tunnel-roller,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+kiln_tunnel-roller_efficiency-strong,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+kiln_tunnel-roller_efficiency-strong,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+kiln_tunnel-roller_efficiency-strong,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+kiln_tunnel-roller_efficiency-strong,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+kiln_tunnel-roller_efficiency-strong,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+leaching-vessel_heap-atmospheric,compressed air,<sector>.non-ferrous-metals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+leaching-vessel_heap-atmospheric,fans and blowers,<sector>.non-ferrous-metals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+leaching-vessel_heap-atmospheric,materials handling,<sector>.non-ferrous-metals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+leaching-vessel_heap-atmospheric,materials processing,<sector>.non-ferrous-metals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+leaching-vessel_heap-atmospheric,pumps,<sector>.non-ferrous-metals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+leaching-vessel_in-situ,compressed air,<sector>.mining.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+leaching-vessel_in-situ,fans and blowers,<sector>.mining.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+leaching-vessel_in-situ,materials handling,<sector>.mining.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+leaching-vessel_in-situ,materials processing,<sector>.mining.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+leaching-vessel_in-situ,pumps,<sector>.mining.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+melting-furnace_electric-smelting,reduced iron,<sector>.iron-and-steel.service.direct-reduced-iron,t reduced iron per t iron,t,t reduced iron
+melting-furnace_induction,compressed air,<sector>.non-ferrous-metals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+melting-furnace_induction,fans and blowers,<sector>.non-ferrous-metals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+melting-furnace_induction,materials processing,<sector>.non-ferrous-metals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+melting-furnace_induction,pumps,<sector>.non-ferrous-metals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+melting-furnace_isothermal,compressed air,<sector>.non-ferrous-metals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+melting-furnace_isothermal,fans and blowers,<sector>.non-ferrous-metals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+melting-furnace_isothermal,materials processing,<sector>.non-ferrous-metals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+melting-furnace_isothermal,pumps,<sector>.non-ferrous-metals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+melting-furnace_reverberatory-rotary,compressed air,<sector>.non-ferrous-metals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+melting-furnace_reverberatory-rotary,fans and blowers,<sector>.non-ferrous-metals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+melting-furnace_reverberatory-rotary,materials processing,<sector>.non-ferrous-metals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+melting-furnace_reverberatory-rotary,pumps,<sector>.non-ferrous-metals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+melting-furnace_reverberatory-rotary_efficiency-strong,compressed air,<sector>.non-ferrous-metals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+melting-furnace_reverberatory-rotary_efficiency-strong,fans and blowers,<sector>.non-ferrous-metals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+melting-furnace_reverberatory-rotary_efficiency-strong,materials processing,<sector>.non-ferrous-metals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+melting-furnace_reverberatory-rotary_efficiency-strong,pumps,<sector>.non-ferrous-metals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+mine_open-pit-coal,compressed air,<sector>.coal-mining.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+mine_open-pit-coal,fans and blowers,<sector>.coal-mining.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+mine_open-pit-coal,materials handling,<sector>.coal-mining.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+mine_open-pit-coal,materials processing,<sector>.coal-mining.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+mine_open-pit-coal,pumps,<sector>.coal-mining.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+mine_underground-coal,compressed air,<sector>.coal-mining.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+mine_underground-coal,fans and blowers,<sector>.coal-mining.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+mine_underground-coal,materials handling,<sector>.coal-mining.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+mine_underground-coal,materials processing,<sector>.coal-mining.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+mine_underground-coal,pumps,<sector>.coal-mining.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+mine_open-pit-coal-excavation,seam methane to control,<sector>.coal-mining.product.raw-product.mine-methane,t CH4 per t coal,t,t CH4
+mine_open-pit-coal-excavation,compressed air,<sector>.coal-mining.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+mine_open-pit-coal-excavation,fans and blowers,<sector>.coal-mining.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+mine_open-pit-coal-excavation,materials handling,<sector>.coal-mining.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+mine_open-pit-coal-excavation,materials processing,<sector>.coal-mining.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+mine_open-pit-coal-excavation,pumps,<sector>.coal-mining.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+mine_underground-coal-cutting,seam methane to control,<sector>.coal-mining.product.raw-product.mine-methane,t CH4 per t coal,t,t CH4
+mine_underground-coal-cutting,compressed air,<sector>.coal-mining.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+mine_underground-coal-cutting,fans and blowers,<sector>.coal-mining.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+mine_underground-coal-cutting,materials handling,<sector>.coal-mining.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+mine_underground-coal-cutting,materials processing,<sector>.coal-mining.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+mine_underground-coal-cutting,pumps,<sector>.coal-mining.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+oven_fuel-fired,machine drive,<sector>.light-industrial.service.machine-drive,GJ shaft work per t,GJ,GJ shaft work
+oven_fuel-fired_efficiency-moderate,machine drive,<sector>.light-industrial.service.machine-drive,GJ shaft work per t,GJ,GJ shaft work
+paper-machine,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+paper-machine,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+paper-machine,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+paper-machine,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+paper-machine_efficiency-moderate,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+paper-machine_efficiency-moderate,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+paper-machine_efficiency-moderate,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+paper-machine_efficiency-moderate,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+paper-machine_efficiency-strong,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+paper-machine_efficiency-strong,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+paper-machine_efficiency-strong,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+paper-machine_efficiency-strong,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+paper-machine_waterless,drying (dried paper),<sector>.pulp-and-paper.product.paper.coated.drying,t dried product per t paper,t,t dried product
+paper-machine_waterless,drying (dried paper),<sector>.pulp-and-paper.product.paper.linerboard.drying,t dried product per t paper,t,t dried product
+paper-machine_waterless,drying (dried paper),<sector>.pulp-and-paper.product.paper.newsprint.drying,t dried product per t paper,t,t dried product
+paper-machine_waterless,drying (dried paper),<sector>.pulp-and-paper.product.paper.tissue.drying,t dried product per t paper,t,t dried product
+paper-machine_waterless,drying (dried paper),<sector>.pulp-and-paper.product.paper.uncoated.drying,t dried product per t paper,t,t dried product
+paper-machine_waterless,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+paper-machine_waterless,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+paper-machine_waterless,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+paper-machine_waterless,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+pellet-plant_induration,compressed air,<sector>.mining.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+pellet-plant_induration,fans and blowers,<sector>.mining.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+pellet-plant_induration,materials handling,<sector>.mining.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+pellet-plant_induration,materials processing,<sector>.mining.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+pellet-plant_induration,pumps,<sector>.mining.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+pellet-plant_induration_efficiency-moderate,compressed air,<sector>.mining.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+pellet-plant_induration_efficiency-moderate,fans and blowers,<sector>.mining.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+pellet-plant_induration_efficiency-moderate,materials handling,<sector>.mining.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+pellet-plant_induration_efficiency-moderate,materials processing,<sector>.mining.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+pellet-plant_induration_efficiency-moderate,pumps,<sector>.mining.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+pickling-line_acid,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+pickling-line_acid,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+pickling-line_acid,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+pickling-line_acid,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+pickling-line_acid,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+pipeline_co2,CO2 compression and drying to pipeline pressure,<root>.transmission.co2-pipeline-and-storage.ab-to-ab.compression,t CO2 compressed per t CO2 transported,t,t CO2 compressed
+pipeline_co2,CO2 compression and drying to pipeline pressure,<root>.transmission.co2-pipeline-and-storage.qc-to-usa.compression,t CO2 compressed per t CO2 transported,t,t CO2 compressed
+pipeline_co2,CO2 compression and drying to pipeline pressure,<root>.transmission.co2-pipeline-and-storage.at-to-usa.compression,t CO2 compressed per t CO2 transported,t,t CO2 compressed
+pipeline_co2,CO2 compression and drying to pipeline pressure,<root>.transmission.co2-pipeline-and-storage.mb-to-sk.compression,t CO2 compressed per t CO2 transported,t,t CO2 compressed
+pipeline_co2,CO2 compression and drying to pipeline pressure,<root>.transmission.co2-pipeline-and-storage.sk-to-sk.compression,t CO2 compressed per t CO2 transported,t,t CO2 compressed
+pipeline_co2,CO2 compression and drying to pipeline pressure,<root>.transmission.co2-pipeline-and-storage.on-to-usa.compression,t CO2 compressed per t CO2 transported,t,t CO2 compressed
+pipeline_co2,CO2 compression and drying to pipeline pressure,<root>.transmission.co2-pipeline-and-storage.bc-to-ab.compression,t CO2 compressed per t CO2 transported,t,t CO2 compressed
+press_high-pressure-processing,machine drive,<sector>.light-industrial.service.machine-drive,GJ shaft work per t,GJ,GJ shaft work
+pulper_chemi-thermomechanical,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+pulper_chemi-thermomechanical,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+pulper_chemi-thermomechanical,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+pulper_chemi-thermomechanical,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+pulper_chemi-thermomechanical,steam (recovered refiner steam),<sector>.pulp-and-paper.service.steam,GJ steam per t air-dry pulp,GJ,GJ steam
+pulper_fibreboard-refiner,machine drive,<sector>.light-industrial.service.machine-drive,GJ shaft work per t,GJ,GJ shaft work
+pulper_groundwood,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+pulper_groundwood,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+pulper_groundwood,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+pulper_groundwood,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+pulper_recycled-fibre,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+pulper_recycled-fibre,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+pulper_recycled-fibre,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+pulper_recycled-fibre,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+pulper_refiner-low-energy,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+pulper_refiner-low-energy,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+pulper_refiner-low-energy,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+pulper_refiner-low-energy,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+pulper_refiner-low-energy,steam (recovered refiner steam),<sector>.pulp-and-paper.service.steam,GJ steam per t air-dry pulp,GJ,GJ steam
+pulper_thermomechanical,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+pulper_thermomechanical,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+pulper_thermomechanical,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+pulper_thermomechanical,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+pulper_thermomechanical,steam (recovered refiner steam),<sector>.pulp-and-paper.service.steam,GJ steam per t air-dry pulp,GJ,GJ steam
+reactor_adipic-acid,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+reactor_adipic-acid,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+reactor_adipic-acid,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+reactor_adipic-acid,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+reactor_adipic-acid,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+reactor_adipic-acid,N2O to abatement,<sector>.chemicals.service.n2o-abatement,t N2O per t adipic acid,t,t N2O
+reactor_alkylation,compressed air,<sector>.petroleum-refining.service.machine-drive.compressed-air,GJ useful output per m3,GJ,GJ useful output
+reactor_alkylation,fans and blowers,<sector>.petroleum-refining.service.machine-drive.fans-and-blowers,GJ useful output per m3,GJ,GJ useful output
+reactor_alkylation,materials processing,<sector>.petroleum-refining.service.machine-drive.materials-processing,GJ shaft work per m3,GJ,GJ shaft work
+reactor_alkylation,pumps,<sector>.petroleum-refining.service.machine-drive.pumps,GJ useful output per m3,GJ,GJ useful output
+reactor_ammonium-nitrate,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+reactor_ammonium-nitrate,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+reactor_ammonium-nitrate,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+reactor_ammonium-nitrate,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+reactor_ammonium-nitrate,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+reactor_biomass-flash-pyrolysis,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+reactor_biomass-flash-pyrolysis,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+reactor_biomass-flash-pyrolysis,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+reactor_biomass-flash-pyrolysis,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+reactor_biomass-flash-pyrolysis,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+reactor_catalytic-n2o,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+reactor_catalytic-n2o,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+reactor_catalytic-n2o,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+reactor_catalytic-n2o,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+reactor_catalytic-n2o,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+reactor_catalytic-reforming,hydrogen by-product returned to the refinery,<sector>.petroleum-refining.service.hydrogen,GJ hydrogen (HHV) per m3,GJ,GJ hydrogen (HHV)
+reactor_catalytic-reforming,compressed air,<sector>.petroleum-refining.service.machine-drive.compressed-air,GJ useful output per m3,GJ,GJ useful output
+reactor_catalytic-reforming,fans and blowers,<sector>.petroleum-refining.service.machine-drive.fans-and-blowers,GJ useful output per m3,GJ,GJ useful output
+reactor_catalytic-reforming,materials processing,<sector>.petroleum-refining.service.machine-drive.materials-processing,GJ shaft work per m3,GJ,GJ shaft work
+reactor_catalytic-reforming,pumps,<sector>.petroleum-refining.service.machine-drive.pumps,GJ useful output per m3,GJ,GJ useful output
+reactor_co2-to-ethanol,captured CO2,<sector>.biofuels.service.ccs.concentrated,t CO2 per GJ ethanol,t,t CO2
+reactor_co2-to-fischer-tropsch,captured CO2,<sector>.biofuels.service.ccs.concentrated,t CO2 per GJ fuel,t,t CO2
+reactor_co2-to-gasoline,compressed air,<sector>.petroleum-refining.service.machine-drive.compressed-air,GJ useful output per GJ,GJ,GJ useful output
+reactor_co2-to-gasoline,fans and blowers,<sector>.petroleum-refining.service.machine-drive.fans-and-blowers,GJ useful output per GJ,GJ,GJ useful output
+reactor_co2-to-gasoline,materials processing,<sector>.petroleum-refining.service.machine-drive.materials-processing,GJ shaft work per GJ,GJ,GJ shaft work
+reactor_co2-to-gasoline,pumps,<sector>.petroleum-refining.service.machine-drive.pumps,GJ useful output per GJ,GJ,GJ useful output
+reactor_co2-to-higher-alcohols,compressed air,<sector>.petroleum-refining.service.machine-drive.compressed-air,GJ useful output per GJ,GJ,GJ useful output
+reactor_co2-to-higher-alcohols,fans and blowers,<sector>.petroleum-refining.service.machine-drive.fans-and-blowers,GJ useful output per GJ,GJ,GJ useful output
+reactor_co2-to-higher-alcohols,materials processing,<sector>.petroleum-refining.service.machine-drive.materials-processing,GJ shaft work per GJ,GJ,GJ shaft work
+reactor_co2-to-higher-alcohols,pumps,<sector>.petroleum-refining.service.machine-drive.pumps,GJ useful output per GJ,GJ,GJ useful output
+reactor_co2-to-methanol,captured CO2,<sector>.chemicals.service.ccs.concentrated,t CO2 per t methanol,t,t CO2
+reactor_co2-to-methanol,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+reactor_co2-to-methanol,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+reactor_co2-to-methanol,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+reactor_co2-to-methanol,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+reactor_co2-to-methanol,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+reactor_delayed-coking,compressed air,<sector>.petroleum-refining.service.machine-drive.compressed-air,GJ useful output per m3,GJ,GJ useful output
+reactor_delayed-coking,fans and blowers,<sector>.petroleum-refining.service.machine-drive.fans-and-blowers,GJ useful output per m3,GJ,GJ useful output
+reactor_delayed-coking,materials processing,<sector>.petroleum-refining.service.machine-drive.materials-processing,GJ shaft work per m3,GJ,GJ shaft work
+reactor_delayed-coking,pumps,<sector>.petroleum-refining.service.machine-drive.pumps,GJ useful output per m3,GJ,GJ useful output
+reactor_ecf-bleaching,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+reactor_ecf-bleaching,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+reactor_ecf-bleaching,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+reactor_ecf-bleaching,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+reactor_ecf-bleaching,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+reactor_ethylene-oxidation,ethylene,<sector>.chemicals.product.petrochemicals.olefins,t ethylene per t product,t,t ethylene
+reactor_ethylene-oxidation,distillation,<sector>.chemicals.service.distillation,t intermediate chemical per t product,t,t intermediate chemical
+reactor_ethylene-oxidation,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+reactor_ethylene-oxidation,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+reactor_ethylene-oxidation,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+reactor_ethylene-oxidation,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+reactor_ethylene-oxidation,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+reactor_ethylene-oxidation_ccs-concentrated,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+reactor_ethylene-oxidation_ccs-concentrated,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+reactor_ethylene-oxidation_ccs-concentrated,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+reactor_ethylene-oxidation_ccs-concentrated,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+reactor_ethylene-oxidation_ccs-concentrated,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+reactor_fluid-catalytic-cracking,compressed air,<sector>.petroleum-refining.service.machine-drive.compressed-air,GJ useful output per m3,GJ,GJ useful output
+reactor_fluid-catalytic-cracking,fans and blowers,<sector>.petroleum-refining.service.machine-drive.fans-and-blowers,GJ useful output per m3,GJ,GJ useful output
+reactor_fluid-catalytic-cracking,materials processing,<sector>.petroleum-refining.service.machine-drive.materials-processing,GJ shaft work per m3,GJ,GJ shaft work
+reactor_fluid-catalytic-cracking,pumps,<sector>.petroleum-refining.service.machine-drive.pumps,GJ useful output per m3,GJ,GJ useful output
+reactor_fluid-catalytic-cracking_ccs-diffuse,compressed air,<sector>.petroleum-refining.service.machine-drive.compressed-air,GJ useful output per m3,GJ,GJ useful output
+reactor_fluid-catalytic-cracking_ccs-diffuse,fans and blowers,<sector>.petroleum-refining.service.machine-drive.fans-and-blowers,GJ useful output per m3,GJ,GJ useful output
+reactor_fluid-catalytic-cracking_ccs-diffuse,materials processing,<sector>.petroleum-refining.service.machine-drive.materials-processing,GJ shaft work per m3,GJ,GJ shaft work
+reactor_fluid-catalytic-cracking_ccs-diffuse,pumps,<sector>.petroleum-refining.service.machine-drive.pumps,GJ useful output per m3,GJ,GJ useful output
+reactor_fluid-catalytic-cracking_ccs-oxy-fuel,compressed air,<sector>.petroleum-refining.service.machine-drive.compressed-air,GJ useful output per m3,GJ,GJ useful output
+reactor_fluid-catalytic-cracking_ccs-oxy-fuel,fans and blowers,<sector>.petroleum-refining.service.machine-drive.fans-and-blowers,GJ useful output per m3,GJ,GJ useful output
+reactor_fluid-catalytic-cracking_ccs-oxy-fuel,materials processing,<sector>.petroleum-refining.service.machine-drive.materials-processing,GJ shaft work per m3,GJ,GJ shaft work
+reactor_fluid-catalytic-cracking_ccs-oxy-fuel,pumps,<sector>.petroleum-refining.service.machine-drive.pumps,GJ useful output per m3,GJ,GJ useful output
+reactor_haber-bosch-electrolytic,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+reactor_haber-bosch-electrolytic,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+reactor_haber-bosch-electrolytic,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+reactor_haber-bosch-electrolytic,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+reactor_haber-bosch-electrolytic,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+reactor_hydroprocessing,hydrogen,<sector>.crude-oil.service.hydrogen,GJ hydrogen (HHV) per m3,GJ,GJ hydrogen (HHV)
+reactor_hydroprocessing,hydrogen,<sector>.petroleum-refining.service.hydrogen,GJ hydrogen (HHV) per m3,GJ,GJ hydrogen (HHV)
+reactor_hydroprocessing,hydrogen,<sector>.petroleum-refining.service.hydrogen,GJ hydrogen (HHV) per m3,GJ,GJ hydrogen (HHV)
+reactor_hydroprocessing,compressed air,<sector>.petroleum-refining.service.machine-drive.compressed-air,GJ useful output per m3,GJ,GJ useful output
+reactor_hydroprocessing,fans and blowers,<sector>.petroleum-refining.service.machine-drive.fans-and-blowers,GJ useful output per m3,GJ,GJ useful output
+reactor_hydroprocessing,materials processing,<sector>.petroleum-refining.service.machine-drive.materials-processing,GJ shaft work per m3,GJ,GJ shaft work
+reactor_hydroprocessing,pumps,<sector>.petroleum-refining.service.machine-drive.pumps,GJ useful output per m3,GJ,GJ useful output
+reactor_isomerization,compressed air,<sector>.petroleum-refining.service.machine-drive.compressed-air,GJ useful output per m3,GJ,GJ useful output
+reactor_isomerization,fans and blowers,<sector>.petroleum-refining.service.machine-drive.fans-and-blowers,GJ useful output per m3,GJ,GJ useful output
+reactor_isomerization,materials processing,<sector>.petroleum-refining.service.machine-drive.materials-processing,GJ shaft work per m3,GJ,GJ shaft work
+reactor_isomerization,pumps,<sector>.petroleum-refining.service.machine-drive.pumps,GJ useful output per m3,GJ,GJ useful output
+reactor_methanol-to-olefins,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+reactor_methanol-to-olefins,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+reactor_methanol-to-olefins,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+reactor_methanol-to-olefins,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+reactor_methanol-to-olefins,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+reactor_nitric-acid,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+reactor_nitric-acid,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+reactor_nitric-acid,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+reactor_nitric-acid,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+reactor_nitric-acid,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+reactor_nitric-acid,N2O to abatement,<sector>.chemicals.service.n2o-abatement,t N2O per t nitric acid,t,t N2O
+reactor_oxygen-delignification,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+reactor_oxygen-delignification,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+reactor_oxygen-delignification,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+reactor_oxygen-delignification,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+reactor_oxygen-delignification,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+reactor_partial-upgrading,secondary upgrading not needed,<sector>.crude-oil.product.bitumen.upgrading.secondary,m3 per m3 bitumen,m3,m3
+reactor_polymerization-extrusion,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+reactor_polymerization-extrusion,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+reactor_polymerization-extrusion,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+reactor_polymerization-extrusion,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+reactor_polymerization-extrusion,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+reactor_polymerization-extrusion_efficiency-strong,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+reactor_polymerization-extrusion_efficiency-strong,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+reactor_polymerization-extrusion_efficiency-strong,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+reactor_polymerization-extrusion_efficiency-strong,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+reactor_polymerization-extrusion_efficiency-strong,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+reactor_propane-dehydrogenation,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+reactor_propane-dehydrogenation,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+reactor_propane-dehydrogenation,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+reactor_propane-dehydrogenation,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+reactor_propane-dehydrogenation,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+reactor_silicothermic,SF6 cover gas,<sector>.non-ferrous-metals.product.magnesium.cover-gas,t SF6 per t magnesium,t,t SF6
+reactor_silicothermic,compressed air,<sector>.non-ferrous-metals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+reactor_silicothermic,fans and blowers,<sector>.non-ferrous-metals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+reactor_silicothermic,materials handling,<sector>.non-ferrous-metals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+reactor_silicothermic,materials processing,<sector>.non-ferrous-metals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+reactor_silicothermic,pumps,<sector>.non-ferrous-metals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+reactor_sulphuric-acid-metallurgical,compressed air,<sector>.non-ferrous-metals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+reactor_sulphuric-acid-metallurgical,fans and blowers,<sector>.non-ferrous-metals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+reactor_sulphuric-acid-metallurgical,materials handling,<sector>.non-ferrous-metals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+reactor_sulphuric-acid-metallurgical,materials processing,<sector>.non-ferrous-metals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+reactor_sulphuric-acid-metallurgical,pumps,<sector>.non-ferrous-metals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+reactor_urea-synthesis,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+reactor_urea-synthesis,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+reactor_urea-synthesis,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+reactor_urea-synthesis,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+reactor_urea-synthesis,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+refinery_nickel-matte,compressed air,<sector>.non-ferrous-metals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+refinery_nickel-matte,fans and blowers,<sector>.non-ferrous-metals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+refinery_nickel-matte,materials handling,<sector>.non-ferrous-metals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+refinery_nickel-matte,materials processing,<sector>.non-ferrous-metals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+refinery_nickel-matte,pumps,<sector>.non-ferrous-metals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+rolling-mill_cold,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+rolling-mill_cold,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+rolling-mill_cold,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+rolling-mill_cold,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+rolling-mill_cold_efficiency-moderate,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+rolling-mill_cold_efficiency-moderate,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+rolling-mill_cold_efficiency-moderate,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+rolling-mill_cold_efficiency-moderate,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+rolling-mill_hot,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+rolling-mill_hot,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+rolling-mill_hot,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+rolling-mill_hot,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+rolling-mill_hot_efficiency-moderate,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+rolling-mill_hot_efficiency-moderate,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+rolling-mill_hot_efficiency-moderate,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+rolling-mill_hot_efficiency-moderate,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+rolling-mill_thin-slab,hot rolling (done in line),<sector>.iron-and-steel.product.continuous-cast.hot-rolling,t rolled product per t cast product,t,t rolled product
+rolling-mill_thin-slab,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+rolling-mill_thin-slab,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+rolling-mill_thin-slab,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+rolling-mill_thin-slab,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+separator_aromatics-extraction,distillation,<sector>.chemicals.service.distillation,t intermediate chemical per t product,t,t intermediate chemical
+separator_aromatics-extraction,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+separator_aromatics-extraction,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+separator_aromatics-extraction,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+separator_aromatics-extraction,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+separator_aromatics-extraction,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+separator_aromatics-extraction_efficiency-moderate,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+separator_aromatics-extraction_efficiency-moderate,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+separator_aromatics-extraction_efficiency-moderate,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+separator_aromatics-extraction_efficiency-moderate,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+separator_aromatics-extraction_efficiency-moderate,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+separator_dry-stack-tailings,compressed air,<sector>.coal-mining.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+separator_dry-stack-tailings,fans and blowers,<sector>.coal-mining.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+separator_dry-stack-tailings,materials handling,<sector>.coal-mining.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+separator_dry-stack-tailings,materials processing,<sector>.coal-mining.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+separator_dry-stack-tailings,pumps,<sector>.coal-mining.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+separator_gravity-magnetic,compressed air,<sector>.mining.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+separator_gravity-magnetic,fans and blowers,<sector>.mining.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+separator_gravity-magnetic,materials handling,<sector>.mining.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+separator_gravity-magnetic,materials processing,<sector>.mining.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+separator_gravity-magnetic,pumps,<sector>.mining.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+separator_membrane-bioreactor,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per m3,GJ,GJ useful output
+separator_membrane-bioreactor,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per m3,GJ,GJ useful output
+separator_membrane-bioreactor,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per m3,GJ,GJ shaft work
+separator_membrane-bioreactor,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per m3,GJ,GJ shaft work
+separator_membrane-bioreactor,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per m3,GJ,GJ useful output
+separator_ore-sorting,compressed air,<sector>.coal-mining.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+separator_ore-sorting,fans and blowers,<sector>.coal-mining.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+separator_ore-sorting,materials handling,<sector>.coal-mining.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+separator_ore-sorting,materials processing,<sector>.coal-mining.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+separator_ore-sorting,pumps,<sector>.coal-mining.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+separator_ore-sorting,milling (ore rejected before the mill),<sector>.mining.service.milling,t ore milled per t ore sorted,t,t ore milled
+separator_paraffinic-froth-treatment,extra extracted bitumen for the asphaltenes rejected,<sector>.crude-oil.product.bitumen.mining.extraction,m3 extracted bitumen per m3 product,m3,m3 extracted bitumen
+separator_thickening-filtration,compressed air,<sector>.coal-mining.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+separator_thickening-filtration,fans and blowers,<sector>.coal-mining.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+separator_thickening-filtration,materials handling,<sector>.coal-mining.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+separator_thickening-filtration,materials processing,<sector>.coal-mining.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+separator_thickening-filtration,pumps,<sector>.coal-mining.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+shaft-furnace_direct-reduction,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+shaft-furnace_direct-reduction,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+shaft-furnace_direct-reduction,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+shaft-furnace_direct-reduction,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+shaft-furnace_direct-reduction,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+shaft-furnace_direct-reduction_ccs-concentrated,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+shaft-furnace_direct-reduction_ccs-concentrated,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+shaft-furnace_direct-reduction_ccs-concentrated,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+shaft-furnace_direct-reduction_ccs-concentrated,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+shaft-furnace_direct-reduction_ccs-concentrated,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+shaft-furnace_hydrogen-direct-reduction,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+shaft-furnace_hydrogen-direct-reduction,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+shaft-furnace_hydrogen-direct-reduction,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+shaft-furnace_hydrogen-direct-reduction,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+shaft-furnace_hydrogen-direct-reduction,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+sinter-plant,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+sinter-plant,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+sinter-plant,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+sinter-plant,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+sinter-plant,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+sinter-plant_efficiency-moderate,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+sinter-plant_efficiency-moderate,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+sinter-plant_efficiency-moderate,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+sinter-plant_efficiency-moderate,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+sinter-plant_efficiency-moderate,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+sinter-plant_efficiency-strong,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+sinter-plant_efficiency-strong,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+sinter-plant_efficiency-strong,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+sinter-plant_efficiency-strong,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+sinter-plant_efficiency-strong,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_bath-tuyere,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+smelting-vessel_bath-tuyere,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+smelting-vessel_bath-tuyere,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+smelting-vessel_bath-tuyere,compressed air,<sector>.non-ferrous-metals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_bath-tuyere,fans and blowers,<sector>.non-ferrous-metals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_bath-tuyere,materials handling,<sector>.non-ferrous-metals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+smelting-vessel_bath-tuyere,materials processing,<sector>.non-ferrous-metals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+smelting-vessel_bath-tuyere,pumps,<sector>.non-ferrous-metals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_bath-tuyere,oxygen,<sector>.non-ferrous-metals.service.oxygen,t oxygen per t metal,t,t oxygen
+smelting-vessel_bottom-blowing,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+smelting-vessel_bottom-blowing,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+smelting-vessel_bottom-blowing,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+smelting-vessel_bottom-blowing,compressed air,<sector>.non-ferrous-metals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_bottom-blowing,fans and blowers,<sector>.non-ferrous-metals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_bottom-blowing,materials handling,<sector>.non-ferrous-metals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+smelting-vessel_bottom-blowing,materials processing,<sector>.non-ferrous-metals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+smelting-vessel_bottom-blowing,pumps,<sector>.non-ferrous-metals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_bottom-blowing,oxygen,<sector>.non-ferrous-metals.service.oxygen,t oxygen per t metal,t,t oxygen
+smelting-vessel_flash,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+smelting-vessel_flash,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+smelting-vessel_flash,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+smelting-vessel_flash,compressed air,<sector>.non-ferrous-metals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_flash,fans and blowers,<sector>.non-ferrous-metals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_flash,materials handling,<sector>.non-ferrous-metals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+smelting-vessel_flash,materials processing,<sector>.non-ferrous-metals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+smelting-vessel_flash,pumps,<sector>.non-ferrous-metals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_flash,oxygen,<sector>.non-ferrous-metals.service.oxygen,t oxygen per t metal,t,t oxygen
+smelting-vessel_flash_efficiency-moderate,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+smelting-vessel_flash_efficiency-moderate,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+smelting-vessel_flash_efficiency-moderate,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+smelting-vessel_flash_efficiency-moderate,compressed air,<sector>.non-ferrous-metals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_flash_efficiency-moderate,fans and blowers,<sector>.non-ferrous-metals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_flash_efficiency-moderate,materials handling,<sector>.non-ferrous-metals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+smelting-vessel_flash_efficiency-moderate,materials processing,<sector>.non-ferrous-metals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+smelting-vessel_flash_efficiency-moderate,pumps,<sector>.non-ferrous-metals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_flash_efficiency-moderate,oxygen,<sector>.non-ferrous-metals.service.oxygen,t oxygen per t metal,t,t oxygen
+smelting-vessel_flash_efficiency-strong,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+smelting-vessel_flash_efficiency-strong,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+smelting-vessel_flash_efficiency-strong,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+smelting-vessel_flash_efficiency-strong,compressed air,<sector>.non-ferrous-metals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_flash_efficiency-strong,fans and blowers,<sector>.non-ferrous-metals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_flash_efficiency-strong,materials handling,<sector>.non-ferrous-metals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+smelting-vessel_flash_efficiency-strong,materials processing,<sector>.non-ferrous-metals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+smelting-vessel_flash_efficiency-strong,pumps,<sector>.non-ferrous-metals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_flash_efficiency-strong,oxygen,<sector>.non-ferrous-metals.service.oxygen,t oxygen per t metal,t,t oxygen
+smelting-vessel_smelting-reduction,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_smelting-reduction,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_smelting-reduction,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+smelting-vessel_smelting-reduction,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+smelting-vessel_smelting-reduction,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_smelting-reduction,oxygen,<sector>.iron-and-steel.service.oxygen,t oxygen per t iron,t,t oxygen
+smelting-vessel_smelting-reduction_ccs-concentrated,compressed air,<sector>.iron-and-steel.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_smelting-reduction_ccs-concentrated,fans and blowers,<sector>.iron-and-steel.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_smelting-reduction_ccs-concentrated,materials handling,<sector>.iron-and-steel.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+smelting-vessel_smelting-reduction_ccs-concentrated,materials processing,<sector>.iron-and-steel.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+smelting-vessel_smelting-reduction_ccs-concentrated,pumps,<sector>.iron-and-steel.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_smelting-reduction_ccs-concentrated,oxygen,<sector>.iron-and-steel.service.oxygen,t oxygen per t iron,t,t oxygen
+smelting-vessel_top-submerged-lance,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+smelting-vessel_top-submerged-lance,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+smelting-vessel_top-submerged-lance,sulphuric acid (SO2 sent to the acid plant),<sector>.non-ferrous-metals.service.acid-plant,t sulphuric acid per t metal,t,t sulphuric acid
+smelting-vessel_top-submerged-lance,compressed air,<sector>.non-ferrous-metals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_top-submerged-lance,fans and blowers,<sector>.non-ferrous-metals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_top-submerged-lance,materials handling,<sector>.non-ferrous-metals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+smelting-vessel_top-submerged-lance,materials processing,<sector>.non-ferrous-metals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+smelting-vessel_top-submerged-lance,pumps,<sector>.non-ferrous-metals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+smelting-vessel_top-submerged-lance,oxygen,<sector>.non-ferrous-metals.service.oxygen,t oxygen per t metal,t,t oxygen
+steam-cracker_fired-tubular,distillation,<sector>.chemicals.service.distillation,t intermediate chemical per t product,t,t intermediate chemical
+steam-cracker_fired-tubular,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+steam-cracker_fired-tubular,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+steam-cracker_fired-tubular,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+steam-cracker_fired-tubular,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+steam-cracker_fired-tubular,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+steam-cracker_fired-tubular_ccs-diffuse,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+steam-cracker_fired-tubular_ccs-diffuse,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+steam-cracker_fired-tubular_ccs-diffuse,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+steam-cracker_fired-tubular_ccs-diffuse,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+steam-cracker_fired-tubular_ccs-diffuse,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+steam-cracker_fired-tubular_efficiency-moderate,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+steam-cracker_fired-tubular_efficiency-moderate,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+steam-cracker_fired-tubular_efficiency-moderate,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+steam-cracker_fired-tubular_efficiency-moderate,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+steam-cracker_fired-tubular_efficiency-moderate,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+steam-cracker_fired-tubular_hydrogen-fuel,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+steam-cracker_fired-tubular_hydrogen-fuel,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+steam-cracker_fired-tubular_hydrogen-fuel,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+steam-cracker_fired-tubular_hydrogen-fuel,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+steam-cracker_fired-tubular_hydrogen-fuel,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+steam-reformer_ammonia,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+steam-reformer_ammonia,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+steam-reformer_ammonia,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+steam-reformer_ammonia,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+steam-reformer_ammonia,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+steam-reformer_ammonia_ccs-concentrated,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+steam-reformer_ammonia_ccs-concentrated,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+steam-reformer_ammonia_ccs-concentrated,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+steam-reformer_ammonia_ccs-concentrated,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+steam-reformer_ammonia_ccs-concentrated,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+steam-reformer_ammonia_efficiency-moderate,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+steam-reformer_ammonia_efficiency-moderate,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+steam-reformer_ammonia_efficiency-moderate,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+steam-reformer_ammonia_efficiency-moderate,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+steam-reformer_ammonia_efficiency-moderate,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+steam-reformer_ammonia_efficiency-strong,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+steam-reformer_ammonia_efficiency-strong,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+steam-reformer_ammonia_efficiency-strong,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+steam-reformer_ammonia_efficiency-strong,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+steam-reformer_ammonia_efficiency-strong,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+steam-reformer_methane,compressed air,<sector>.petroleum-refining.service.machine-drive.compressed-air,GJ useful output per GJ,GJ,GJ useful output
+steam-reformer_methane,fans and blowers,<sector>.petroleum-refining.service.machine-drive.fans-and-blowers,GJ useful output per GJ,GJ,GJ useful output
+steam-reformer_methane,materials processing,<sector>.petroleum-refining.service.machine-drive.materials-processing,GJ shaft work per GJ,GJ,GJ shaft work
+steam-reformer_methane,pumps,<sector>.petroleum-refining.service.machine-drive.pumps,GJ useful output per GJ,GJ,GJ useful output
+steam-reformer_methane_ccs-concentrated,compressed air,<sector>.petroleum-refining.service.machine-drive.compressed-air,GJ useful output per GJ,GJ,GJ useful output
+steam-reformer_methane_ccs-concentrated,fans and blowers,<sector>.petroleum-refining.service.machine-drive.fans-and-blowers,GJ useful output per GJ,GJ,GJ useful output
+steam-reformer_methane_ccs-concentrated,materials processing,<sector>.petroleum-refining.service.machine-drive.materials-processing,GJ shaft work per GJ,GJ,GJ shaft work
+steam-reformer_methane_ccs-concentrated,pumps,<sector>.petroleum-refining.service.machine-drive.pumps,GJ useful output per GJ,GJ,GJ useful output
+steam-reformer_methane_ccs-diffuse,compressed air,<sector>.petroleum-refining.service.machine-drive.compressed-air,GJ useful output per GJ,GJ,GJ useful output
+steam-reformer_methane_ccs-diffuse,fans and blowers,<sector>.petroleum-refining.service.machine-drive.fans-and-blowers,GJ useful output per GJ,GJ,GJ useful output
+steam-reformer_methane_ccs-diffuse,materials processing,<sector>.petroleum-refining.service.machine-drive.materials-processing,GJ shaft work per GJ,GJ,GJ shaft work
+steam-reformer_methane_ccs-diffuse,pumps,<sector>.petroleum-refining.service.machine-drive.pumps,GJ useful output per GJ,GJ,GJ useful output
+steam-reformer_methane_efficiency-moderate,compressed air,<sector>.petroleum-refining.service.machine-drive.compressed-air,GJ useful output per GJ,GJ,GJ useful output
+steam-reformer_methane_efficiency-moderate,fans and blowers,<sector>.petroleum-refining.service.machine-drive.fans-and-blowers,GJ useful output per GJ,GJ,GJ useful output
+steam-reformer_methane_efficiency-moderate,materials processing,<sector>.petroleum-refining.service.machine-drive.materials-processing,GJ shaft work per GJ,GJ,GJ shaft work
+steam-reformer_methane_efficiency-moderate,pumps,<sector>.petroleum-refining.service.machine-drive.pumps,GJ useful output per GJ,GJ,GJ useful output
+steam-reformer_methanol,compressed air,<sector>.chemicals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+steam-reformer_methanol,fans and blowers,<sector>.chemicals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+steam-reformer_methanol,materials handling,<sector>.chemicals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+steam-reformer_methanol,materials processing,<sector>.chemicals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+steam-reformer_methanol,pumps,<sector>.chemicals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+calciner_gypsum,compressed air,<sector>.industrial-minerals.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+calciner_gypsum,fans and blowers,<sector>.industrial-minerals.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+calciner_gypsum,materials handling,<sector>.industrial-minerals.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+calciner_gypsum,materials processing,<sector>.industrial-minerals.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+calciner_gypsum,pumps,<sector>.industrial-minerals.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+boiler_recovery_lignin-extraction,compressed air,<sector>.pulp-and-paper.service.machine-drive.compressed-air,GJ useful output per t,GJ,GJ useful output
+boiler_recovery_lignin-extraction,fans and blowers,<sector>.pulp-and-paper.service.machine-drive.fans-and-blowers,GJ useful output per t,GJ,GJ useful output
+boiler_recovery_lignin-extraction,materials handling,<sector>.pulp-and-paper.service.machine-drive.materials-handling,GJ shaft work per t,GJ,GJ shaft work
+boiler_recovery_lignin-extraction,materials processing,<sector>.pulp-and-paper.service.machine-drive.materials-processing,GJ shaft work per t,GJ,GJ shaft work
+boiler_recovery_lignin-extraction,pumps,<sector>.pulp-and-paper.service.machine-drive.pumps,GJ useful output per t,GJ,GJ useful output
+boiler_recovery_lignin-extraction,steam (raised from black liquor),<sector>.pulp-and-paper.service.steam,GJ steam per t black liquor solids,GJ,GJ steam

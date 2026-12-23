@@ -1,0 +1,74 @@
+product,energy-pj_2018-22,gdp-m2017cad_2018-22,intensity-gj-per-m2017cad,request,node,quantity-per-m2017cad,unit,not-requested-share-of-energy
+<sector>.light-industrial.product.electronics-and-other,125.17,66849,1872.4,off-road transport,<sector>.light-industrial.service.off-road-transport,16.187,GJ mobile work per million 2017 CAD GDP,0.063
+<sector>.light-industrial.product.electronics-and-other,125.17,66849,1872.4,steam,<sector>.light-industrial.service.steam,411.365,GJ steam per million 2017 CAD GDP,0.063
+<sector>.light-industrial.product.electronics-and-other,125.17,66849,1872.4,machine-drive,<sector>.light-industrial.service.machine-drive,111.799,GJ useful output per million 2017 CAD GDP,0.063
+<sector>.light-industrial.product.electronics-and-other,125.17,66849,1872.4,hvac heating,<sector>.light-industrial.service.hvac.heating,91.403,GJ heat per million 2017 CAD GDP,0.063
+<sector>.light-industrial.product.electronics-and-other,125.17,66849,1872.4,hvac cooling,<sector>.light-industrial.service.hvac.cooling,78.93,GJ cooling per million 2017 CAD GDP,0.063
+<sector>.light-industrial.product.electronics-and-other,125.17,66849,1872.4,refrigeration,<sector>.light-industrial.service.refrigeration,106.651,GJ cooling per million 2017 CAD GDP,0.063
+<sector>.light-industrial.product.electronics-and-other,125.17,66849,1872.4,lighting,<sector>.light-industrial.service.lighting,741.436,Mlm-h per million 2017 CAD GDP,0.063
+<sector>.light-industrial.product.electronics-and-other,125.17,66849,1872.4,process heat: process-heating,<sector>.light-industrial.service.heat.process-heating,218.449,GJ process heat per million 2017 CAD GDP,0.063
+<sector>.light-industrial.product.electronics-and-other,125.17,66849,1872.4,process heat: heat-treatment,<sector>.light-industrial.service.heat.heat-treatment,87.38,GJ process heat per million 2017 CAD GDP,0.063
+<sector>.light-industrial.product.electronics-and-other,125.17,66849,1872.4,process heat: drying,<sector>.light-industrial.service.heat.drying,87.38,GJ process heat per million 2017 CAD GDP,0.063
+<sector>.light-industrial.product.electronics-and-other,125.17,66849,1872.4,process heat: metal-melting,<sector>.light-industrial.service.heat.metal-melting,43.69,GJ process heat per million 2017 CAD GDP,0.063
+<sector>.light-industrial.product.food-tobacco-and-beverage,91.45,25563,3577.6,off-road transport,<sector>.light-industrial.service.off-road-transport,8.255,GJ mobile work per million 2017 CAD GDP,0.048
+<sector>.light-industrial.product.food-tobacco-and-beverage,91.45,25563,3577.6,steam,<sector>.light-industrial.service.steam,1079.906,GJ steam per million 2017 CAD GDP,0.048
+<sector>.light-industrial.product.food-tobacco-and-beverage,91.45,25563,3577.6,machine-drive,<sector>.light-industrial.service.machine-drive,239.658,GJ useful output per million 2017 CAD GDP,0.048
+<sector>.light-industrial.product.food-tobacco-and-beverage,91.45,25563,3577.6,hvac heating,<sector>.light-industrial.service.hvac.heating,228.686,GJ heat per million 2017 CAD GDP,0.048
+<sector>.light-industrial.product.food-tobacco-and-beverage,91.45,25563,3577.6,hvac cooling,<sector>.light-industrial.service.hvac.cooling,173.247,GJ cooling per million 2017 CAD GDP,0.048
+<sector>.light-industrial.product.food-tobacco-and-beverage,91.45,25563,3577.6,refrigeration,<sector>.light-industrial.service.refrigeration,700.207,GJ cooling per million 2017 CAD GDP,0.048
+<sector>.light-industrial.product.food-tobacco-and-beverage,91.45,25563,3577.6,lighting,<sector>.light-industrial.service.lighting,2382.146,Mlm-h per million 2017 CAD GDP,0.048
+<sector>.light-industrial.product.food-tobacco-and-beverage,91.45,25563,3577.6,process heat: baking-frying-roasting,<sector>.light-industrial.service.heat.baking-frying-roasting,93.571,GJ process heat per million 2017 CAD GDP,0.048
+<sector>.light-industrial.product.food-tobacco-and-beverage,91.45,25563,3577.6,process heat: drying,<sector>.light-industrial.service.heat.drying,40.102,GJ process heat per million 2017 CAD GDP,0.048
+<sector>.light-industrial.product.food-tobacco-and-beverage,91.45,25563,3577.6,process heat: process-heating,<sector>.light-industrial.service.heat.process-heating,133.673,GJ process heat per million 2017 CAD GDP,0.048
+<sector>.light-industrial.product.furniture-printing-and-machinery,75.86,43955,1725.9,off-road transport,<sector>.light-industrial.service.off-road-transport,7.483,GJ mobile work per million 2017 CAD GDP,0.051
+<sector>.light-industrial.product.furniture-printing-and-machinery,75.86,43955,1725.9,steam,<sector>.light-industrial.service.steam,215.044,GJ steam per million 2017 CAD GDP,0.051
+<sector>.light-industrial.product.furniture-printing-and-machinery,75.86,43955,1725.9,machine-drive,<sector>.light-industrial.service.machine-drive,153.603,GJ useful output per million 2017 CAD GDP,0.051
+<sector>.light-industrial.product.furniture-printing-and-machinery,75.86,43955,1725.9,hvac heating,<sector>.light-industrial.service.hvac.heating,186.821,GJ heat per million 2017 CAD GDP,0.051
+<sector>.light-industrial.product.furniture-printing-and-machinery,75.86,43955,1725.9,hvac cooling,<sector>.light-industrial.service.hvac.cooling,161.18,GJ cooling per million 2017 CAD GDP,0.051
+<sector>.light-industrial.product.furniture-printing-and-machinery,75.86,43955,1725.9,refrigeration,<sector>.light-industrial.service.refrigeration,71.147,GJ cooling per million 2017 CAD GDP,0.051
+<sector>.light-industrial.product.furniture-printing-and-machinery,75.86,43955,1725.9,lighting,<sector>.light-industrial.service.lighting,2011.508,Mlm-h per million 2017 CAD GDP,0.051
+<sector>.light-industrial.product.furniture-printing-and-machinery,75.86,43955,1725.9,process heat: drying,<sector>.light-industrial.service.heat.drying,93.944,GJ process heat per million 2017 CAD GDP,0.051
+<sector>.light-industrial.product.furniture-printing-and-machinery,75.86,43955,1725.9,process heat: heat-treatment,<sector>.light-industrial.service.heat.heat-treatment,67.103,GJ process heat per million 2017 CAD GDP,0.051
+<sector>.light-industrial.product.furniture-printing-and-machinery,75.86,43955,1725.9,process heat: process-heating,<sector>.light-industrial.service.heat.process-heating,53.682,GJ process heat per million 2017 CAD GDP,0.051
+<sector>.light-industrial.product.furniture-printing-and-machinery,75.86,43955,1725.9,process heat: metal-melting,<sector>.light-industrial.service.heat.metal-melting,26.841,GJ process heat per million 2017 CAD GDP,0.051
+<sector>.light-industrial.product.furniture-printing-and-machinery,75.86,43955,1725.9,process heat: forming-pressing,<sector>.light-industrial.service.heat.forming-pressing,26.841,GJ process heat per million 2017 CAD GDP,0.051
+<sector>.light-industrial.product.leather-and-textiles,4.98,2379,2093.6,off-road transport,<sector>.light-industrial.service.off-road-transport,5.661,GJ mobile work per million 2017 CAD GDP,0.022
+<sector>.light-industrial.product.leather-and-textiles,4.98,2379,2093.6,steam,<sector>.light-industrial.service.steam,305.813,GJ steam per million 2017 CAD GDP,0.022
+<sector>.light-industrial.product.leather-and-textiles,4.98,2379,2093.6,machine-drive,<sector>.light-industrial.service.machine-drive,305.813,GJ useful output per million 2017 CAD GDP,0.022
+<sector>.light-industrial.product.leather-and-textiles,4.98,2379,2093.6,hvac heating,<sector>.light-industrial.service.hvac.heating,112.916,GJ heat per million 2017 CAD GDP,0.022
+<sector>.light-industrial.product.leather-and-textiles,4.98,2379,2093.6,hvac cooling,<sector>.light-industrial.service.hvac.cooling,282.289,GJ cooling per million 2017 CAD GDP,0.022
+<sector>.light-industrial.product.leather-and-textiles,4.98,2379,2093.6,refrigeration,<sector>.light-industrial.service.refrigeration,117.621,GJ cooling per million 2017 CAD GDP,0.022
+<sector>.light-industrial.product.leather-and-textiles,4.98,2379,2093.6,lighting,<sector>.light-industrial.service.lighting,1764.308,Mlm-h per million 2017 CAD GDP,0.022
+<sector>.light-industrial.product.leather-and-textiles,4.98,2379,2093.6,process heat: drying,<sector>.light-industrial.service.heat.drying,87.795,GJ process heat per million 2017 CAD GDP,0.022
+<sector>.light-industrial.product.leather-and-textiles,4.98,2379,2093.6,process heat: process-heating,<sector>.light-industrial.service.heat.process-heating,87.795,GJ process heat per million 2017 CAD GDP,0.022
+<sector>.light-industrial.product.rubber-and-plastics,38.6,7935,4863.9,off-road transport,<sector>.light-industrial.service.off-road-transport,2.971,GJ mobile work per million 2017 CAD GDP,0.117
+<sector>.light-industrial.product.rubber-and-plastics,38.6,7935,4863.9,steam,<sector>.light-industrial.service.steam,1340.398,GJ steam per million 2017 CAD GDP,0.117
+<sector>.light-industrial.product.rubber-and-plastics,38.6,7935,4863.9,machine-drive,<sector>.light-industrial.service.machine-drive,369.016,GJ useful output per million 2017 CAD GDP,0.117
+<sector>.light-industrial.product.rubber-and-plastics,38.6,7935,4863.9,hvac heating,<sector>.light-industrial.service.hvac.heating,205.014,GJ heat per million 2017 CAD GDP,0.117
+<sector>.light-industrial.product.rubber-and-plastics,38.6,7935,4863.9,hvac cooling,<sector>.light-industrial.service.hvac.cooling,181.73,GJ cooling per million 2017 CAD GDP,0.117
+<sector>.light-industrial.product.rubber-and-plastics,38.6,7935,4863.9,refrigeration,<sector>.light-industrial.service.refrigeration,346.397,GJ cooling per million 2017 CAD GDP,0.117
+<sector>.light-industrial.product.rubber-and-plastics,38.6,7935,4863.9,lighting,<sector>.light-industrial.service.lighting,2240.619,Mlm-h per million 2017 CAD GDP,0.117
+<sector>.light-industrial.product.rubber-and-plastics,38.6,7935,4863.9,process heat: forming-pressing,<sector>.light-industrial.service.heat.forming-pressing,376.169,GJ process heat per million 2017 CAD GDP,0.117
+<sector>.light-industrial.product.rubber-and-plastics,38.6,7935,4863.9,process heat: process-heating,<sector>.light-industrial.service.heat.process-heating,188.085,GJ process heat per million 2017 CAD GDP,0.117
+<sector>.light-industrial.product.rubber-and-plastics,38.6,7935,4863.9,process heat: drying,<sector>.light-industrial.service.heat.drying,62.695,GJ process heat per million 2017 CAD GDP,0.117
+<sector>.light-industrial.product.transportation-equipment,27.72,14945,1854.6,off-road transport,<sector>.light-industrial.service.off-road-transport,1.919,GJ mobile work per million 2017 CAD GDP,0.058
+<sector>.light-industrial.product.transportation-equipment,27.72,14945,1854.6,steam,<sector>.light-industrial.service.steam,118.605,GJ steam per million 2017 CAD GDP,0.058
+<sector>.light-industrial.product.transportation-equipment,27.72,14945,1854.6,machine-drive,<sector>.light-industrial.service.machine-drive,177.908,GJ useful output per million 2017 CAD GDP,0.058
+<sector>.light-industrial.product.transportation-equipment,27.72,14945,1854.6,hvac heating,<sector>.light-industrial.service.hvac.heating,297.592,GJ heat per million 2017 CAD GDP,0.058
+<sector>.light-industrial.product.transportation-equipment,27.72,14945,1854.6,hvac cooling,<sector>.light-industrial.service.hvac.cooling,250.689,GJ cooling per million 2017 CAD GDP,0.058
+<sector>.light-industrial.product.transportation-equipment,27.72,14945,1854.6,refrigeration,<sector>.light-industrial.service.refrigeration,161.735,GJ cooling per million 2017 CAD GDP,0.058
+<sector>.light-industrial.product.transportation-equipment,27.72,14945,1854.6,lighting,<sector>.light-industrial.service.lighting,2695.576,Mlm-h per million 2017 CAD GDP,0.058
+<sector>.light-industrial.product.transportation-equipment,27.72,14945,1854.6,process heat: drying,<sector>.light-industrial.service.heat.drying,94.199,GJ process heat per million 2017 CAD GDP,0.058
+<sector>.light-industrial.product.transportation-equipment,27.72,14945,1854.6,process heat: heat-treatment,<sector>.light-industrial.service.heat.heat-treatment,58.875,GJ process heat per million 2017 CAD GDP,0.058
+<sector>.light-industrial.product.transportation-equipment,27.72,14945,1854.6,process heat: metal-melting,<sector>.light-industrial.service.heat.metal-melting,35.325,GJ process heat per million 2017 CAD GDP,0.058
+<sector>.light-industrial.product.transportation-equipment,27.72,14945,1854.6,process heat: process-heating,<sector>.light-industrial.service.heat.process-heating,47.1,GJ process heat per million 2017 CAD GDP,0.058
+<sector>.light-industrial.product.wood-products,62.77,4558,13772.1,off-road transport,<sector>.light-industrial.service.off-road-transport,229.232,GJ mobile work per million 2017 CAD GDP,0.074
+<sector>.light-industrial.product.wood-products,62.77,4558,13772.1,steam,<sector>.light-industrial.service.steam,0.0,GJ steam per million 2017 CAD GDP,0.074
+<sector>.light-industrial.product.wood-products,62.77,4558,13772.1,machine-drive,<sector>.light-industrial.service.machine-drive,1826.184,GJ useful output per million 2017 CAD GDP,0.074
+<sector>.light-industrial.product.wood-products,62.77,4558,13772.1,hvac heating,<sector>.light-industrial.service.hvac.heating,407.655,GJ heat per million 2017 CAD GDP,0.074
+<sector>.light-industrial.product.wood-products,62.77,4558,13772.1,hvac cooling,<sector>.light-industrial.service.hvac.cooling,241.701,GJ cooling per million 2017 CAD GDP,0.074
+<sector>.light-industrial.product.wood-products,62.77,4558,13772.1,refrigeration,<sector>.light-industrial.service.refrigeration,0.0,GJ cooling per million 2017 CAD GDP,0.074
+<sector>.light-industrial.product.wood-products,62.77,4558,13772.1,lighting,<sector>.light-industrial.service.lighting,3356.956,Mlm-h per million 2017 CAD GDP,0.074
+<sector>.light-industrial.product.wood-products,62.77,4558,13772.1,process heat: drying,<sector>.light-industrial.service.heat.drying,4851.094,GJ process heat per million 2017 CAD GDP,0.074
+<sector>.light-industrial.product.wood-products,62.77,4558,13772.1,process heat: forming-pressing,<sector>.light-industrial.service.heat.forming-pressing,909.58,GJ process heat per million 2017 CAD GDP,0.074
+<sector>.light-industrial.product.wood-products,62.77,4558,13772.1,process heat: process-heating,<sector>.light-industrial.service.heat.process-heating,303.193,GJ process heat per million 2017 CAD GDP,0.074

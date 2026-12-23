@@ -1,0 +1,17 @@
+archetype,parameter,target,grade,worst-input,rule,inputs
+autothermal-reformer_hydrogen_ccs-concentrated,efficiency,,identity,estimated,ccs-efficiency,autothermal-reformer_hydrogen_ccs-concentrated specific-energy-consumption (estimated); feed 1
+boiler_fuel-fired_ccs-diffuse,efficiency,,identity,estimated,ccs-efficiency,boiler_fuel-fired_ccs-diffuse specific-energy-consumption (estimated); feed 0
+boiler_fuel-fired_ccs-diffuse,efficiency,heat,identity,estimated,ccs-efficiency,boiler_fuel-fired_ccs-diffuse specific-energy-consumption (estimated); feed 0
+capture-unit_calcium-looping,emissions-captured,co2,identity,guess,id-emission-identity,specific-energy-consumption_natural-gas (guess); cf-ef-co2-natural-gas
+combined-cycle_ccs-diffuse,efficiency,,identity,estimated,ccs-efficiency,combined-cycle_ccs-diffuse specific-energy-consumption (estimated); feed 0
+combined-cycle_ccs-diffuse,efficiency,electricity,identity,estimated,ccs-efficiency,combined-cycle_ccs-diffuse specific-energy-consumption (estimated); feed 0
+direct-heater_refinery_ccs-diffuse,efficiency,,identity,guess,ccs-efficiency,direct-heater_refinery_ccs-diffuse specific-energy-consumption (guess); feed 0
+direct-heater_refinery_ccs-diffuse,efficiency,heat,identity,guess,ccs-efficiency,direct-heater_refinery_ccs-diffuse specific-energy-consumption (guess); feed 0
+fermenter_grain-dry-mill_ccs-concentrated,efficiency,,identity,guess,ccs-efficiency,fermenter_grain-dry-mill_ccs-concentrated specific-energy-consumption (guess); feed 1.761
+fermenter_grain-dry-mill_efficiency-moderate,feedstock-consumption,biomass,identity,estimated,efficiency-fix,fermenter_grain-dry-mill_efficiency-moderate efficiency (estimated); less energy use 0.2815
+gasifier_biomass-fischer-tropsch_ccs-concentrated,efficiency,,identity,guess,ccs-efficiency,gasifier_biomass-fischer-tropsch_ccs-concentrated specific-energy-consumption (guess); feed 1
+gasifier_coal-petroleum-coke_ccs-concentrated,efficiency,,identity,estimated,ccs-efficiency,gasifier_coal-petroleum-coke_ccs-concentrated specific-energy-consumption (estimated); feed 1
+reactor_co2-to-ethanol,efficiency,,identity,guess,efficiency-fix,reactor_co2-to-ethanol specific-energy-consumption (guess); feed 0
+reactor_co2-to-gasoline,efficiency,,identity,guess,efficiency-fix,reactor_co2-to-gasoline specific-energy-consumption (guess); feed 1.37
+steam-reformer_methane_ccs-concentrated,efficiency,,identity,estimated,ccs-efficiency,steam-reformer_methane_ccs-concentrated specific-energy-consumption (estimated); feed 1
+steam-reformer_methane_ccs-diffuse,efficiency,,identity,estimated,ccs-efficiency,steam-reformer_methane_ccs-diffuse specific-energy-consumption (estimated); feed 1

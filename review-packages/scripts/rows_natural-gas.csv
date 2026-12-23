@@ -9,8 +9,10 @@ capture-unit_cryogenic-condensation,"CO2 capture, concentrated streams"
 capture-unit_membrane-cryogenic,"CO2 capture, diffuse (dilute) streams"
 capture-unit_physical-solvent,"CO2 capture, concentrated streams"
 combustion-turbine_drive,"Compressor drive, gas turbine"
+combustion-turbine_drive,Pumps
 combustion-turbine_drive,combustion-turbine
 combustion-turbine_drive_efficiency-moderate,"Compressor drive, gas turbine"
+combustion-turbine_drive_efficiency-moderate,Pumps
 combustion-turbine_drive_efficiency-moderate,combustion-turbine
 compressor_blowdown-recovery,Venting: methane (t)
 compressor_electric,"Compressor drive, gas turbine"
@@ -54,10 +56,6 @@ mobile-equipment_diesel-electric,On-site mobile equipment
 mobile-equipment_hydrogen-combustion,On-site mobile equipment
 mobile-equipment_hydrogen-fuel-cell,On-site mobile equipment
 mobile-equipment_spark-ignition,On-site mobile equipment
-motor_induction-standard,motor
-motor_induction-standard_efficiency-moderate,motor
-motor_premium-efficiency,motor
-motor_variable-speed,motor
 no-abatement_methane,Drilling and well services: methane (t)
 no-abatement_methane,Fugitive emissions
 no-abatement_methane,Venting: methane (t)
@@ -69,11 +67,17 @@ process-improvement_low-emission-components,Fugitive emissions
 process-improvement_nru-optimization,Venting: methane (t)
 pump_artificial-lift,Conventional oil and gas production
 pump_plunger-lift,Venting: methane (t)
+pump_system,pump
+pump_system-low,pump
+pump_system_efficiency-moderate,pump
+pump_system_efficiency-strong,pump
 reciprocating-engine_drive,"Compressor drive, reciprocating"
+reciprocating-engine_drive,Pumps
 reciprocating-engine_drive,reciprocating-engine
 reciprocating-engine_drive_efficiency-moderate,"Compressor drive, reciprocating"
 reciprocating-engine_drive_efficiency-moderate,reciprocating-engine
 reciprocating-engine_dual-fuel,Drilling and well services: drilling (m)
 separator_reduced-emission-completion,Drilling and well services: methane (t)
+steam-turbine_drive,Pumps
 steam-turbine_drive,steam-turbine
 turboexpander_ngl-recovery,Natural gas processing: gas processed (1000-m3)

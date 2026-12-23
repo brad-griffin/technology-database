@@ -1,0 +1,3 @@
+archetype,parameter,target,central,low,high,n,grade,rule-id
+reciprocating-engine_chp,emissions-combustion,n2o,2.5123e-06,1.507e-06,2.512e-06,2,sourced,
+reciprocating-engine_chp,emissions-total,n2o,2.5123e-06,1.507e-06,2.512e-06,0,identity,id-co2e-consistency

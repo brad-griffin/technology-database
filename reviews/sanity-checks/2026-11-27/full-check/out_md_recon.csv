@@ -1,0 +1,531 @@
+archetype,total,carriers,elec,md,recon,type,family
+adsorber_direct-lithium,25.0,25.0,25.0,0.0,1.0,reference,mining
+adsorber_molecular-sieve,0.178,0.16986880000000001,0.0118688,0.00813124,1.0000002247191013,alternative,oil-and-gas
+adsorber_pressure-swing,1.1916,1.1916,1.1916,0.0,1.0,conventional,co2-capture
+air-separation-unit,1.50218,1.502179,1.38558,0.0,0.999999334300816,conventional,iron-and-steel
+anaerobic-digester,0.0829335,0.0829335,0.0210471,0.0,1.0,component,biofuels
+anaerobic-digester_biomethane-upgrading,0.04,0.00361333,0.00361333,0.03638672,1.00000125,alternative,biofuels
+anaerobic-digester_chp,3.7,3.7,,0.0,1.0,alternative,heat-supply
+anaerobic-digester_effluent,0.006,,,0.0,,alternative,pulp-and-paper
+annealing-furnace_batch-bell,0.986,0.9219189,0.0173319,0.06408092,0.9999998174442191,conventional,iron-and-steel
+annealing-furnace_continuous,0.962,0.834488,0.034488,0.12751200000000001,1.0,alternative,iron-and-steel
+annealing-furnace_hydrogen-bell,0.9108,,,0.0,,alternative,iron-and-steel
+autothermal-reformer_ammonia,9.19238,8.7474674,0.0590674,0.4449096,0.9999996736427346,prospective,chemicals
+autothermal-reformer_ammonia_ccs-concentrated,11.1017,10.656819,1.28424,0.4449096,1.0000025761820264,prospective,chemicals
+autothermal-reformer_hydrogen,0.291,0.26520963000000003,0.00468063,0.0515815,1.0886293127147768,prospective,hydrogen
+autothermal-reformer_hydrogen_ccs-concentrated,0.356652,0.33086150000000003,0.0468074,0.0515815,1.0723141886208405,prospective,hydrogen
+basic-oxygen-furnace,0.457304,0.3917345,0.0177345,0.06556951,1.0000000218672918,conventional,iron-and-steel
+basic-oxygen-furnace_efficiency-strong,0.444813,0.32142825,0.0333716,0.12338449,0.9999994154847094,efficient variant,iron-and-steel
+binder_alkali-activated,0.03,0.015903,0.015903,0.01409698,0.9999993333333335,alternative,cement-and-lime
+binder_blended-cement,0.0,,,0.0,,alternative,cement-and-lime
+binder_calcined-clay,0.0,,,0.0,,alternative,cement-and-lime
+binder_carbonated,2.9,2.75903,0.15903,0.1409698,0.9999999310344829,prospective,cement-and-lime
+binder_electrochemical,5.0,5.0,5.0,0.0,1.0,prospective,cement-and-lime
+binder_hydrothermal-silicate,2.43476,,,0.0,,prospective,cement-and-lime
+binder_portland-cement,0.0,,,0.0,,conventional,cement-and-lime
+binder_sulphoaluminate,2.57522,,,0.0,,alternative,cement-and-lime
+blast-furnace,14.3265,14.2356133,0.0245833,0.09089162,1.0000003434195375,conventional,iron-and-steel
+blast-furnace_biogenic-carbon,14.9,14.7,,0.0,0.9865771812080536,alternative,iron-and-steel
+blast-furnace_ccs-diffuse,15.8919,15.801033,0.182333,0.09089162,1.0000015492168968,prospective,iron-and-steel
+blast-furnace_efficiency-moderate,13.779,13.6915738,0.0236438,0.08741808,0.9999994106974383,efficient variant,iron-and-steel
+blast-furnace_efficiency-strong,10.7449,10.6767075,0.0184375,0.06816867,0.9999977822036501,efficient variant,iron-and-steel
+blast-furnace_top-gas-recycling,16.4104,16.169000399999998,0.0652974,0.24142361,1.000001463096573,prospective,iron-and-steel
+boiler_electric,1.01,1.01,1.01,0.0,1.0,alternative,heat-supply
+boiler_fuel-fired,1.22068,1.22068,,0.0,1.0,conventional,heat-supply
+boiler_fuel-fired_ccs-diffuse,1.45202,1.4520217,0.0233127,0.0,1.0000011707827714,prospective,heat-supply
+boiler_fuel-fired_efficiency-moderate,1.14659,1.14659,,0.0,1.0,efficient variant,heat-supply
+boiler_oxy-fuel,1.22387,1.2238699,0.0114199,0.0,0.9999999182919754,prospective,heat-supply
+boiler_recovery,16.143,16.050540599999998,0.0198006,0.09245735,0.9999998730099732,conventional,pulp-and-paper
+boiler_recovery-high-solids,13.125,13.125,,0.0,1.0,alternative,pulp-and-paper
+boiler_recovery_ccs-diffuse,20.2745,20.182017000000002,0.436137,0.09245735,0.9999987348639918,prospective,pulp-and-paper
+boiler_recovery_lignin-extraction,14.29,14.1753108,0.0262108,0.1223893,1.0005388453463961,alternative,pulp-and-paper
+boiler_solid-fuel,1.2001,1.20010328,0.00962328,0.0,1.0000027331055745,conventional,heat-supply
+calciner_clay-flash,3.13365,3.08666,0.05301,0.04698991,0.9999999712794986,conventional,cement-and-lime
+calciner_electric,3.158,3.158,3.158,0.0,1.0,prospective,non-ferrous-metals
+calciner_gas-suspension,3.09578,3.09578,,0.0,1.0,conventional,non-ferrous-metals
+calciner_gas-suspension_ccs-diffuse,3.63636,3.6363602000000004,0.0544752,0.0,1.0000000550000552,prospective,non-ferrous-metals
+calciner_gypsum,1.05,0.9825680999999999,0.0325681,0.06743191,1.0000000095238095,conventional,glass-and-ceramics
+calciner_hydrogen-fired,3.8545,3.8545,,0.0,1.0,prospective,non-ferrous-metals
+calciner_indirect,4.34054,4.34054,3.04054,0.0,1.0,prospective,cement-and-lime
+capture-unit_advanced-solvent,3.3,6.1,0.6,0.0,1.8484848484848484,alternative,co2-capture
+capture-unit_amine,4.15831,8.28602,0.41904,0.0,1.9926412412734982,conventional,co2-capture
+capture-unit_calcium-looping,0.770178,1.209158,0.331176,0.0,1.5699721363113461,prospective,co2-capture
+capture-unit_chemical-solvent,2.76683,2.766826,0.344106,0.0,0.9999985543022158,conventional,co2-capture
+capture-unit_cryogenic-condensation,1.19088,1.19088,1.19088,0.0,1.0,prospective,co2-capture
+capture-unit_dac-liquid-solvent,6.5676,6.5676000000000005,1.3176,0.0,1.0000000000000002,prospective,co2-capture
+capture-unit_dac-solid-sorbent,7.2,7.2,0.9,0.0,1.0,prospective,co2-capture
+capture-unit_membrane-cryogenic,1.2,1.2,1.2,0.0,1.0,prospective,co2-capture
+capture-unit_physical-solvent,0.6,0.6,0.265385,0.0,1.0,conventional,co2-capture
+caster_continuous,0.156,0.136005,0.0428174,0.01999499,0.9999999358974357,conventional,iron-and-steel
+caster_ingot,2.00035,1.81147,0.40447,0.1888807,1.0000003499387606,conventional,iron-and-steel
+caster_strip,0.2012,0.153069,0.103069,0.048131339999999995,1.000001689860835,alternative,iron-and-steel
+chiller_absorption,1.6,3.2,,0.0,2.0,alternative,food-and-beverage
+chiller_high-efficiency,0.15625,0.15625,0.15625,0.0,1.0,efficient variant,food-and-beverage
+chiller_hvac,0.263158,0.263158,0.263158,0.0,1.0,conventional,space-conditioning
+chiller_vapour-compression,0.243902,0.243902,0.243902,0.0,1.0,conventional,food-and-beverage
+cleaning-system,0.504742,0.43277327,0.00874927,0.0719682,0.9999989499585927,conventional,food-and-beverage
+cleaning-system_efficiency-strong,0.403794,0.34621943,0.00699943,0.0575747,1.000000321946339,efficient variant,food-and-beverage
+coating-line_electrolytic,1.20048,1.20048,0.77148,0.0,1.0,conventional,iron-and-steel
+coating-line_hot-dip,1.9174,1.30598,0.16537,0.6114224,1.0000012516950036,conventional,iron-and-steel
+coke-oven_by-product,4.11409,4.0173989,0.0261519,0.0966911,1.0,conventional,iron-and-steel
+coke-oven_by-product_efficiency-moderate,3.97022,3.8769113,0.0252373,0.09330971999999998,1.0000002569127153,efficient variant,iron-and-steel
+coke-oven_by-product_efficiency-strong,3.08557,3.0130469,0.0196139,0.07251831,0.9999984476125966,efficient variant,iron-and-steel
+coke-oven_heat-recovery,0.15,0.0319333,0.0319333,0.11806664,0.9999996,alternative,iron-and-steel
+combined-cycle,2.0002,2.0002,,0.0,1.0,conventional,power-generation
+combined-cycle_ccs-diffuse,2.40034,2.4003353,0.0403223,0.0,0.999998041944058,prospective,power-generation
+combined-cycle_efficiency-moderate,1.84,1.84,,0.0,1.0,efficient variant,power-generation
+combustion-turbine_chp,2.4827,2.4827,,0.0,1.0,conventional,heat-supply
+combustion-turbine_chp_ccs-diffuse,2.95322,2.953219,0.047415,0.0,0.9999996613865543,prospective,heat-supply
+combustion-turbine_drive,3.3624,3.3624,,0.0,1.0,conventional,machine-drive
+combustion-turbine_drive_efficiency-moderate,3.09341,3.09341,,0.0,1.0,efficient variant,machine-drive
+combustion-turbine_oxy-fuel,1.88679,1.88679,,0.0,1.0,prospective,power-generation
+combustion-turbine_simple-cycle,3.17029,3.17029,,0.0,1.0,conventional,power-generation
+compressor_air-system,15.625,15.625,15.625,0.0,1.0,conventional,machine-drive
+compressor_air-system-low,28.571,28.571,28.571,0.0,1.0,conventional,machine-drive
+compressor_air-system_efficiency-moderate,14.1475,14.1475,14.1475,0.0,1.0,efficient variant,machine-drive
+compressor_air-system_efficiency-strong,9.5238,9.5238,9.5238,0.0,1.0,efficient variant,machine-drive
+compressor_blowdown-recovery,0.596465,0.596465,,0.0,1.0,alternative,oil-and-gas
+compressor_co2-dehydration,0.377169,0.377169,0.377169,0.0,1.0,conventional,co2-capture
+compressor_electric,1.06326,1.06326,1.06326,0.0,1.0,alternative,machine-drive
+compressor_flare-gas-recovery,0.4,0.4,0.4,0.0,1.0,efficient variant,oil-and-gas
+compressor_low-emission-seal,0.05,0.05,0.05,0.0,1.0,alternative,oil-and-gas
+compressor_vapour-recovery,1.2,1.2,1.2,0.0,1.0,efficient variant,oil-and-gas
+converter_continuous,1.1,0.423381,0.128541,0.6714582,0.9953083636363635,efficient variant,non-ferrous-metals
+converter_peirce-smith,1.5,1.0803384,0.0803384,0.4196615,0.9999999333333335,conventional,non-ferrous-metals
+conveyor_in-pit-crushing,0.006,0.006,0.006,0.0,1.0,efficient variant,mining
+cooling-tower_free-evaporative,0.04,0.04,0.04,0.0,1.0,efficient variant,space-conditioning
+debarker_drum,0.07956,0.0463423,0.0463423,0.03321771,1.000000125691302,conventional,pulp-and-paper
+digester_batch-kraft,4.99453,4.5427526,0.0967526,0.4517788,1.0000002803066554,alternative,pulp-and-paper
+digester_bayer,5.72,5.23628,0.20628,0.4807197,0.999475472027972,conventional,non-ferrous-metals
+digester_bayer_electric-heating,2.0448,2.0448,2.0448,0.0,1.0,alternative,non-ferrous-metals
+digester_continuous-kraft,2.33191,2.0879958999999997,0.0522359,0.2439125,0.999999313867173,conventional,pulp-and-paper
+digester_deep-eutectic-solvent,2.6,2.105831,0.105831,0.4941694,1.0000001538461538,prospective,pulp-and-paper
+digester_semi-chemical,4.0734,2.864102,0.258982,1.209298,0.9999999999999998,conventional,pulp-and-paper
+digester_sulphite,2.905,2.418243,0.104243,0.48675670000000004,0.9999998967297763,conventional,pulp-and-paper
+direct-heater_electric,1.01,1.01,1.01,0.0,1.0,alternative,heat-supply
+direct-heater_fuel-fired,1.26091,1.26091,,0.0,1.0,conventional,heat-supply
+direct-heater_fuel-fired_efficiency-moderate,1.16004,1.16004,,0.0,1.0,efficient variant,heat-supply
+direct-heater_line-heater,0.15,0.15,,0.0,1.0,conventional,oil-and-gas
+direct-heater_refinery,1.31469,1.3146,,0.0,0.9999315427971613,conventional,heat-supply
+direct-heater_refinery_ccs-diffuse,1.56054,1.5604475,0.0247745,0.0,0.9999407256462506,prospective,heat-supply
+direct-heater_refinery_efficiency-moderate,1.21268,1.2126000000000001,,0.0,0.9999340304119801,efficient variant,heat-supply
+direct-heater_solid-fuel,1.0526,1.0526,,0.0,1.0,conventional,heat-supply
+direct-heater_solid-fuel_efficiency-strong,1.03093,1.03093,,0.0,1.0,efficient variant,heat-supply
+distillation-column,3.9007,3.9007,,0.0,1.0,conventional,chemicals
+distillation-column_atmospheric-vacuum,0.684563,0.67153117,0.00236517,0.01303233,1.0000007303929659,conventional,petroleum-refining
+distillation-column_atmospheric-vacuum_efficiency-strong,0.399659,0.39205082,0.00138082,0.007608478,1.0000007456356543,efficient variant,petroleum-refining
+distillation-column_heat-integrated,2.44678,2.44678,,0.0,1.0,alternative,chemicals
+distillation-column_heat-pumped,0.498,0.498,0.332,0.0,1.0,alternative,chemicals
+distillery_beverage-spirits,23.97,23.96698,0.80838,0.0,0.9998740091781394,reference,food-and-beverage
+drilling-rig_battery-hybrid,0.49,0.49,0.02,0.0,1.0,efficient variant,oil-and-gas
+drilling-rig_diesel,0.58,0.58,,0.0,1.0,conventional,oil-and-gas
+drilling-rig_electric,0.22,0.22,0.22,0.0,1.0,alternative,oil-and-gas
+dryer_ceramic-hot-air,0.49658,0.47972201,0.00814201,0.01685798,0.9999999798622577,conventional,glass-and-ceramics
+dryer_direct-fired,6.74637,5.810018,0.200528,2.8090558,1.2775868800554966,conventional,other-industry
+dryer_direct-fired_efficiency-moderate,6.20666,5.349357,0.188627,0.857303,1.0,efficient variant,other-industry
+dryer_direct-fired_efficiency-strong,5.05978,4.360892,0.153772,0.698888,1.0,efficient variant,other-industry
+dryer_electric,0.221,0.221,0.221,0.0,1.0,alternative,glass-and-ceramics
+dryer_electric-paper,3.6,3.6,3.6,0.0,1.0,alternative,pulp-and-paper
+dryer_heat-pump,2.376,2.3760000000000003,1.116,0.0,1.0000000000000002,prospective,pulp-and-paper
+dryer_market-pulp,4.20653,3.6826119999999998,0.112202,0.5239192,1.0000002852707575,conventional,pulp-and-paper
+dryer_rotary-direct-fired,0.232625,0.2221035,0.0280525,0.03156549,1.0904631488447072,conventional,glass-and-ceramics
+dryer_solid-fuel,1.5,1.5,,0.0,1.0,conventional,other-industry
+dryer_solid-fuel_efficiency-strong,1.125,1.125,,0.0,1.0,efficient variant,other-industry
+dryer_steam-heated,4.176,3.9980991,0.0380991,0.17790099999999998,1.0000000239463602,conventional,pulp-and-paper
+dryer_steam-heated_efficiency-moderate,4.04714,3.8747335,0.0369235,0.1724115,1.0000012354403358,efficient variant,pulp-and-paper
+dryer_steam-heated_efficiency-strong,3.49907,3.3500031000000003,0.0319231,0.14906287000000001,0.9999988482653962,efficient variant,pulp-and-paper
+dryer_superheated-steam,0.95,0.8270516,0.0270516,0.122948,0.9999995789473685,alternative,other-industry
+dryer_through-air,7.7,5.888046,0.388046,1.811954,1.0,conventional,pulp-and-paper
+electric-arc-furnace,2.12,2.12,1.89,0.0,1.0,conventional,iron-and-steel
+electric-arc-furnace_reduced-iron-charge,3.603,3.603,2.49622,0.0,1.0,alternative,iron-and-steel
+electric-arc-furnace_scrap-preheating,1.79142,1.791424,1.20355,0.0,1.000002232865548,efficient variant,iron-and-steel
+electric-arc-furnace_smelting-open-arc-dc,14.2655,14.265450000000001,8.70545,0.0,0.9999964950404824,alternative,non-ferrous-metals
+electric-arc-furnace_smelting-submerged-arc,15.2174,15.2174,9.16742,0.0,1.0,conventional,non-ferrous-metals
+electric-arc-furnace_smelting-submerged-arc_biogenic-carbon,15.8,15.82,9.17,0.0,1.0012658227848101,alternative,non-ferrous-metals
+electric-arc-furnace_smelting-submerged-arc_efficiency-moderate,12.7,12.7,7.65086,0.0,1.0,efficient variant,non-ferrous-metals
+electric-arc-furnace_smelting-submerged-arc_pre-reduction,10.1891,10.18909,4.18909,0.0,0.9999990185590484,efficient variant,non-ferrous-metals
+electrolysis-cell_advanced-anodes,6.12,6.12,6.12,0.0,1.0,efficient variant,non-ferrous-metals
+electrolysis-cell_chlor-alkali-diaphragm,10.7519,10.7519,10.7519,0.0,1.0,conventional,chemicals
+electrolysis-cell_chlor-alkali-membrane,9.0,9.0,9.0,0.0,1.0,conventional,chemicals
+electrolysis-cell_chlor-alkali-mercury,12.204,12.204,12.204,0.0,1.0,conventional,chemicals
+electrolysis-cell_electrolytic-smelting,11.0,11.0,11.0,0.0,1.0,prospective,non-ferrous-metals
+electrolysis-cell_electrorefining,1.3446,1.3446,1.3446,0.0,1.0,conventional,non-ferrous-metals
+electrolysis-cell_inert-anode,65.6,65.6,65.6,0.0,1.0,prospective,non-ferrous-metals
+electrolysis-cell_iron-electrowinning,9.755,9.755,9.755,0.0,1.0,prospective,iron-and-steel
+electrolysis-cell_magnesium-chloride,48.6,48.6,48.6,0.0,1.0,conventional,non-ferrous-metals
+electrolysis-cell_molten-oxide,12.96,12.96,12.96,0.0,1.0,prospective,iron-and-steel
+electrolysis-cell_multipolar-chloride,46.0,46.0,46.0,0.0,1.0,reference,non-ferrous-metals
+electrolysis-cell_oxygen-depolarized,7.0,7.0,7.0,0.0,1.0,alternative,chemicals
+electrolysis-cell_prebaked-anode,53.0,53.0,50.774,0.0,1.0,conventional,non-ferrous-metals
+electrolysis-cell_prebaked-anode_ccs-diffuse,58.9131,58.91314,51.3699,0.0,1.0000006789661382,prospective,non-ferrous-metals
+electrolysis-cell_soderberg,61.0,61.0,61.0,0.0,1.0,conventional,non-ferrous-metals
+electrolysis-cell_sodium-chlorate,19.8,19.8,19.8,0.0,1.0,conventional,chemicals
+electrolysis-cell_zinc-electrowinning,14.6,14.600000000000001,13.3,0.0,1.0000000000000002,conventional,non-ferrous-metals
+electrolyzer_low-temperature,1.26948,1.26948,1.26948,0.0,1.0,alternative,petroleum-refining
+electrolyzer_low-temperature-central,1.35581,1.35581,1.35581,0.0,1.0,alternative,hydrogen
+electrolyzer_solid-oxide,1.26082,1.260819,1.01559,0.0,0.9999992068653732,prospective,hydrogen
+evaporator_caustic-soda,1.43872,1.2270338,0.0281038,0.21168425999999999,0.9999986515791816,conventional,chemicals
+evaporator_crystallizer,5.57104,5.530125,0.109085,0.0409152,1.0000000358999397,alternative,mining
+evaporator_crystallizer-produced-water,0.2,0.2,0.2,0.0,1.0,alternative,oil-and-gas
+evaporator_food,0.547,0.5469999999999999,0.170775,0.0,0.9999999999999998,reference,food-and-beverage
+evaporator_multiple-effect,2.6608,2.5777796,0.0177796,0.08302035999999999,0.9999999849669272,conventional,pulp-and-paper
+fan_activated-sludge,0.004,0.004,0.004,0.0,1.0,conventional,pulp-and-paper
+fan_activated-sludge_efficiency-moderate,0.0022,0.0022,0.0022,0.0,1.0,efficient variant,pulp-and-paper
+fan_mine-ventilation,0.149778,0.149778,0.149778,0.0,1.0,conventional,mining
+fan_system,2.5,2.5,2.5,0.0,1.0,conventional,machine-drive
+fan_system-low,4.4444,4.4444,4.4444,0.0,1.0,conventional,machine-drive
+fan_system_efficiency-moderate,2.2523,2.2523,2.2523,0.0,1.0,efficient variant,machine-drive
+fan_system_efficiency-strong,1.8282,1.8282,1.8282,0.0,1.0,efficient variant,machine-drive
+fermenter_grain-dry-mill,0.305941,0.27097071,0.00347271,0.0349706,1.0000010132672639,conventional,biofuels
+fermenter_grain-dry-mill_ccs-concentrated,0.340487,0.30551680000000003,0.0256398,0.0349706,1.0000011747878776,alternative,biofuels
+fermenter_grain-dry-mill_efficiency-moderate,0.281466,0.24929289000000002,0.00319489,0.0321729,0.9999992539063333,efficient variant,biofuels
+fermenter_syngas,0.74115,0.74115,,0.0,1.0,prospective,biofuels
+flare,0.6,0.6,,0.0,1.0,conventional,oil-and-gas
+flotation-cell_froth,0.675,0.490882,0.490882,0.1841181,1.000000148148148,conventional,mining
+flotation-cell_potash,2.37454,2.37454,,0.0,1.0,conventional,mining
+fracturing-fleet_diesel,3.21005,3.21005,,0.0,1.0,conventional,oil-and-gas
+fracturing-fleet_dual-fuel,3.34656,3.346561,,0.0,1.0000002988143049,alternative,oil-and-gas
+fracturing-fleet_electric,5.07299,5.07299,,0.0,1.0,alternative,oil-and-gas
+fuel-cell_chp,3.02546,3.02546,,0.0,1.0,alternative,heat-supply
+furnace_anode-baking,2.9,2.550131,0.150131,0.34986880000000004,0.9999999310344827,conventional,non-ferrous-metals
+furnace_anode-baking-electric,2.5,2.5,2.0,0.0,1.0,prospective,non-ferrous-metals
+furnace_anode-baking_biogenic-carbon,4.4,3.8691649999999997,0.227785,0.5308347,0.9999999318181816,prospective,non-ferrous-metals
+furnace_electric,4.2,4.2,4.2,0.0,1.0,alternative,glass-and-ceramics
+furnace_heat-treatment,3.31933,3.1688411000000003,0.0331111,0.150489,1.0000000301265617,conventional,other-industry
+furnace_homogenizing,1.16508,1.16508,0.234974,0.0,1.0,reference,non-ferrous-metals
+furnace_hybrid-electric,4.7,4.7,1.2,0.0,1.0,efficient variant,glass-and-ceramics
+furnace_hybrid-majority-electric,4.6,4.6,3.0,0.0,1.0,alternative,glass-and-ceramics
+furnace_ladle-metallurgy,0.48,0.48,0.13,0.0,1.0,conventional,iron-and-steel
+furnace_lehr,2.1285,1.9481196,0.0871196,0.1803805,1.0000000469814425,conventional,glass-and-ceramics
+furnace_lehr-electric,1.0,1.0,1.0,0.0,1.0,alternative,glass-and-ceramics
+furnace_oxy-fuel,4.57419,4.407119,0.080689,0.1670661,0.9999989287720885,alternative,glass-and-ceramics
+furnace_oxy-fuel-thermochemical,3.8,3.327976,0.227976,0.4720227,0.9999996578947369,prospective,glass-and-ceramics
+furnace_regenerative,5.20458,4.8605089999999995,0.166179,0.34407340000000003,1.0000004611323103,conventional,glass-and-ceramics
+furnace_regenerative_ccs-diffuse,6.739,6.394925,0.320805,0.34407340000000003,0.9999997625760498,prospective,glass-and-ceramics
+furnace_reheating,1.6896,1.66976479,0.00536479,0.019835196,0.9999999917140152,conventional,iron-and-steel
+furnace_reheating_efficiency-moderate,1.55344,1.53520246,0.00493246,0.018236735,0.9999994817952416,efficient variant,iron-and-steel
+furnace_reheating_efficiency-strong,1.27204,1.25710897,0.00403897,0.014933237,1.000001735008333,efficient variant,iron-and-steel
+furnace_rotary-hearth-direct-reduction,18.0,17.687691,0.084481,0.3123512,1.0000023444444444,alternative,iron-and-steel
+furnace_tempering,4.873,4.873,0.221,0.0,1.0,reference,glass-and-ceramics
+gas-treatment-unit_acid-gas-advanced,0.35,0.34186880000000003,0.0118688,0.00813124,1.0000001142857144,efficient variant,petroleum-refining
+gas-treatment-unit_amine-sweetening,0.512853,0.5055133,0.0107133,0.00733963,0.9999998635086469,conventional,oil-and-gas
+gas-treatment-unit_amine-sweetening_ccs-concentrated,0.55812,0.5507804000000001,0.0397598,0.00733963,1.0000000537518816,alternative,oil-and-gas
+gas-treatment-unit_glycol-dehydration,0.01027,0.01027,,0.0,1.0,conventional,oil-and-gas
+gas-treatment-unit_sulphur-recovery,1.6928,1.549365,0.209365,0.28687,1.0847323960302457,conventional,petroleum-refining
+gas-treatment-unit_thermal-oxidiser,0.08,0.0802,0.0162,0.0,1.0025,reference,chemicals
+gas-treatment-unit_vam-oxidiser,1.4,0.12728,0.12728,1.2727209,1.0000006428571429,alternative,mining
+gasifier_biomass-ammonia,42.0,42.0,,0.0,1.0,prospective,chemicals
+gasifier_biomass-chp,1.87964,1.87964,,0.0,1.0,prospective,heat-supply
+gasifier_biomass-ethylene,26.5116,26.511599999999998,5.04,0.0,0.9999999999999999,reference,chemicals
+gasifier_biomass-fischer-tropsch,1.98507,1.98507,,0.0,1.0,prospective,biofuels
+gasifier_biomass-fischer-tropsch_ccs-concentrated,2.09228,2.0922815999999997,0.0687944,0.0,1.0000007647160034,prospective,biofuels
+gasifier_biomass-methanation,0.0257606,0.00232704,0.00232704,0.02343358,1.000000776379432,prospective,biofuels
+gasifier_biomass-methanol,13.4803,13.4803,,0.0,1.0,prospective,chemicals
+gasifier_biomass-waste,0.889266,0.86731536,0.00217976,0.02195044,0.9999997750954157,prospective,hydrogen
+gasifier_black-liquor,22.9585,22.376690999999997,0.124591,0.5817707000000001,0.9999983317725459,alternative,pulp-and-paper
+gasifier_black-liquor-fuels,20.1981,20.198059999999998,1.39766,0.0,0.9999980196157063,reference,pulp-and-paper
+gasifier_coal-ammonia,21.5,18.155875,0.443975,3.3441241,0.999999958139535,conventional,chemicals
+gasifier_coal-fischer-tropsch,1.04082,1.04082,,0.0,1.0,alternative,oil-and-gas
+gasifier_coal-methanation,0.58105,0.58105,,0.0,1.0,reference,oil-and-gas
+gasifier_coal-methanol,25.2624,25.2624,,0.0,1.0,alternative,chemicals
+gasifier_coal-methanol_ccs-concentrated,27.8831,27.883128,1.68164,0.0,1.0000010041925038,prospective,chemicals
+gasifier_coal-petroleum-coke,0.498504,0.47896592,0.00354592,0.03907676,1.0391946303339592,conventional,petroleum-refining
+gasifier_coal-petroleum-coke_ccs-concentrated,0.63801,0.6184719,0.0930626,0.01953838,1.0000004388645944,prospective,hydrogen
+geothermal-well_binary-power,7.14286,7.14286,,0.0,1.0,alternative,power-generation
+geothermal-well_direct-use,1.08,1.08,0.03,0.0,1.0,prospective,heat-supply
+geothermal-well_flash-power,4.21941,4.21941,,0.0,1.0,alternative,power-generation
+grinding-mill_ball,0.213992,0.19336,0.19336,0.02063165,0.9999983644248384,conventional,cement-and-lime
+grinding-mill_hpgr,0.06156,0.0588526,0.0588526,0.00270735,0.9999991877842754,alternative,mining
+grinding-mill_sag-ball,0.0666,0.063671,0.063671,0.00292901,1.00000015015015,conventional,mining
+grinding-mill_slag,0.75752,0.742094,0.144574,0.01542611,1.0000001452106877,conventional,cement-and-lime
+grinding-mill_stirred,0.0435,0.0415869,0.0415869,0.00191309,0.9999997701149427,efficient variant,mining
+grinding-mill_vertical-roller,0.1224,0.110599,0.110599,0.011800979999999999,0.9999998366013073,alternative,cement-and-lime
+haul-truck_battery-electric,0.008709,0.0087086,0.007741,0.0,0.9999540705017799,prospective,mining
+haul-truck_diesel,0.0226425,0.022642457,0.000198357,0.0,0.9999981009164183,conventional,mining
+haul-truck_dual-fuel,0.02342,0.023419000000000002,,0.0,0.9999573014517508,alternative,mining
+haul-truck_hydrogen-fuel-cell,0.01355,0.01355,,0.0,1.0,prospective,mining
+haul-truck_trolley-assist,0.01548,0.015484,0.004064,0.0,1.0002583979328166,alternative,mining
+heat-exchanger_aseptic-uht,0.77404,0.77404,,0.0,1.0,alternative,food-and-beverage
+heat-exchanger_steam-heated,0.327966,0.3276538853,3.78853e-05,0.00031163,0.999998522102901,conventional,food-and-beverage
+heat-exchanger_steam-heated_efficiency-strong,0.180381,0.18020983689999998,2.08369e-05,0.000171396,1.000001291155942,efficient variant,food-and-beverage
+heat-pump_heat-transformer,2.08333,2.08333,,0.0,1.0,alternative,heat-supply
+heat-pump_hvac,0.285714,0.285714,0.285714,0.0,1.0,alternative,space-conditioning
+heat-pump_industrial,0.487805,0.487805,0.487805,0.0,1.0,alternative,heat-supply
+heat-pump_oil-treating,0.05,0.05,0.05,0.0,1.0,alternative,oil-and-gas
+heat-pump_very-high-temperature,0.719424,0.719424,0.719424,0.0,1.0,alternative,heat-supply
+heat-recovery-unit_waste-heat,1.25,1.25,,0.0,1.0,efficient variant,heat-supply
+hoist,0.045198,0.045198,0.045198,0.0,1.0,conventional,mining
+hvac-heater_fuel-fired,1.23289,1.232858,0.054928,0.0,0.9999740447241846,conventional,space-conditioning
+hvac-heater_fuel-fired_efficiency-moderate,1.13426,1.1342338,0.0505338,0.0,0.9999769012395747,efficient variant,space-conditioning
+hvac-heater_fuel-fired_efficiency-strong,1.03093,1.0309032,0.0459302,0.0,0.9999740040545916,efficient variant,space-conditioning
+induction-heater_reheating,1.8,1.8,1.8,0.0,1.0,alternative,iron-and-steel
+induction-heater_strip-heating,0.6,0.6,0.6,0.0,1.0,alternative,iron-and-steel
+kiln_calcium-looping,6.25583,6.004951,0.283021,0.2508795,1.0000000799254456,prospective,cement-and-lime
+kiln_calcium-silicate-feed,4.0,3.5301,0.5301,0.4698991,0.999999775,prospective,cement-and-lime
+kiln_ceramic-electric,2.5,2.5,2.5,0.0,1.0,alternative,glass-and-ceramics
+kiln_ceramic-microwave-assisted,2.8,2.8,0.7,0.0,1.0,prospective,glass-and-ceramics
+kiln_charcoal-retort,40.0,39.917638499999995,0.0176385,0.0823615,0.9999999999999998,conventional,other-industry
+kiln_clay-calcination,3.70956,3.6531721,0.0636121,0.0563879,0.9999999999999999,conventional,cement-and-lime
+kiln_dry-precalciner,4.045,3.895577,0.168572,0.149428,1.0000012360939432,conventional,cement-and-lime
+kiln_dry-precalciner_ccs-diffuse,6.96785,6.818428,0.463113,0.149428,1.0000008610977562,prospective,cement-and-lime
+kiln_dry-precalciner_efficiency-moderate,3.84275,3.700797,0.160143,0.1419567,1.0000009628521243,efficient variant,cement-and-lime
+kiln_dry-precalciner_efficiency-strong,3.08647,2.9724599,0.128626,0.1140186,1.0000027539551657,efficient variant,cement-and-lime
+kiln_electric-plasma,4.4,4.4,4.4,0.0,1.0,prospective,cement-and-lime
+kiln_fluidized-bed,3.26515,3.2651545,0.1296,0.0,1.0000013781908947,reference,cement-and-lime
+kiln_intermittent,8.43296,8.43296,,0.0,1.0,conventional,glass-and-ceramics
+kiln_legacy,4.71247,4.563871,0.167632,0.1485946,0.9999990663070535,conventional,cement-and-lime
+kiln_lime-electric,5.49,5.49,5.49,0.0,1.0,prospective,pulp-and-paper
+kiln_lime-long-rotary,6.31376,6.266769999999999,0.05301,0.04698991,0.9999999857454194,conventional,cement-and-lime
+kiln_lime-oxy-fuel,5.6,5.31806,0.31806,0.2819399,0.9999999821428572,prospective,cement-and-lime
+kiln_lime-rotary,7.21668,6.9311490000000004,0.061149,0.2855307,0.999999958429638,conventional,pulp-and-paper
+kiln_lime-rotary-preheater,6.10344,6.0509992,0.0591592,0.05244068,0.9999999803389563,conventional,cement-and-lime
+kiln_lime-rotary-preheater_ccs-diffuse,10.1765,10.124014,0.469604,0.10488136,1.0051486621136934,prospective,cement-and-lime
+kiln_lime-rotary_efficiency-strong,5.57417,5.3536296,0.0472316,0.2205445,1.0000007355355147,efficient variant,pulp-and-paper
+kiln_lime-shaft,4.31648,4.269489999999999,0.05301,0.04698991,0.9999999791496772,conventional,cement-and-lime
+kiln_lumber-continuous,3.55,3.5500000000000003,,0.0,1.0000000000000002,efficient variant,other-industry
+kiln_lumber-heat-pump,1.94706,1.94706,1.94706,0.0,1.0,alternative,other-industry
+kiln_lumber-steam,4.48,3.848865,0.138865,0.631135,1.0,conventional,other-industry
+kiln_oxy-fuel,3.937,3.5648400000000002,0.41984,0.3721603,1.0000000762001524,prospective,cement-and-lime
+kiln_rotary-expanded-clay,1.3,1.3005600000000002,0.08,0.0,1.0004307692307692,reference,glass-and-ceramics
+kiln_tunnel-roller,4.14874,4.0345494,0.0551494,0.11418650000000001,0.9999990117481452,conventional,glass-and-ceramics
+kiln_tunnel-roller_efficiency-strong,3.11156,3.0259121,0.0413621,0.08564,0.9999974610806157,efficient variant,glass-and-ceramics
+leaching-vessel_heap-atmospheric,7.56,7.56,7.56,0.0,1.0,conventional,mining
+leaching-vessel_high-pressure-acid,35.0,35.0,,0.0,1.0,alternative,mining
+leaching-vessel_in-situ,236.0,76.0,40.0,160.0,1.0,alternative,mining
+lighting_fluorescent-high-bay,0.0476821,0.0476821,0.0476821,0.0,1.0,alternative,lighting
+lighting_fluorescent-t12,0.0585261,0.0585261,0.0585261,0.0,1.0,conventional,lighting
+lighting_fluorescent-t8,0.0454985,0.0454985,0.0454985,0.0,1.0,alternative,lighting
+lighting_hid,0.0636042,0.0636042,0.0636042,0.0,1.0,conventional,lighting
+lighting_led,0.0360581,0.0360581,0.0360581,0.0,1.0,alternative,lighting
+lighting_led-controls,0.019,0.019,0.019,0.0,1.0,efficient variant,lighting
+lighting_led-high-bay,0.0293887,0.0293887,0.0293887,0.0,1.0,alternative,lighting
+liquefaction-train_base-load,3.43516,3.43516,0.5,0.0,1.0,conventional,oil-and-gas
+liquefaction-train_base-load_efficiency-moderate,3.16035,3.1603499999999998,0.46,0.0,0.9999999999999999,efficient variant,oil-and-gas
+liquefaction-train_electric,1.09134,1.09134,1.09134,0.0,1.0,alternative,oil-and-gas
+liquefaction-train_floating,3.5,3.5,,0.0,1.0,alternative,oil-and-gas
+liquefaction-train_hydrogen,0.229751,0.3028732,0.229751,0.0,1.318267167498727,alternative,hydrogen
+liquefaction-train_small-scale,8.8,8.80823,1.1,0.0,1.0009352272727272,alternative,oil-and-gas
+melting-furnace_crucible-gas-fired,10.467,10.467,,0.0,1.0,conventional,other-industry
+melting-furnace_cupola,3.78936,3.78936,,0.0,1.0,conventional,other-industry
+melting-furnace_electric-smelting,1.98416,1.98416,1.98416,0.0,1.0,prospective,iron-and-steel
+melting-furnace_hot-blast-cupola,7.47346,7.47346,,0.0,1.0,reference,glass-and-ceramics
+melting-furnace_induction,1.73625,1.73625,1.73625,0.0,1.0,alternative,other-industry
+melting-furnace_isothermal,1.28395,1.28395,1.28395,0.0,1.0,alternative,other-industry
+melting-furnace_regenerative-oxy-fuel,2.326,2.326,,0.0,1.0,alternative,non-ferrous-metals
+melting-furnace_reverberatory-rotary,6.0932,5.3234889999999995,0.330289,5.3879758,1.7579375041029344,conventional,non-ferrous-metals
+melting-furnace_reverberatory-rotary_efficiency-strong,4.97611,4.347516,0.269736,0.6285979,1.0000007837447322,efficient variant,other-industry
+melting-furnace_rotary-oxy-fuel,2.79619,2.79619,,0.0,1.0,alternative,other-industry
+melting-furnace_twin-chamber,3.71716,3.71716,,0.0,1.0,efficient variant,non-ferrous-metals
+mine_open-pit-coal,0.41,0.35545485,0.00545485,0.05454517,1.0000000487804879,conventional,mining
+mine_open-pit-coal-excavation,0.12,0.12,0.06,0.0,1.0,conventional,mining
+mine_open-pit-oil-sands,2.44781,2.447806,0.313706,0.0,0.9999983658862411,reference,oil-and-gas
+mine_underground-coal,0.16,0.0418188,0.0118188,0.11818122,1.0000001250000001,conventional,mining
+mine_underground-coal-cutting,0.03,0.03,0.03,0.0,1.0,conventional,mining
+mobile-equipment_battery-electric,1.17647,1.17647,1.17647,0.0,1.0,alternative,mobile-equipment
+mobile-equipment_diesel,3.89851,3.89851,,0.0,1.0,conventional,mobile-equipment
+mobile-equipment_diesel-electric,3.33333,3.33,,0.0,0.999000999000999,efficient variant,mobile-equipment
+mobile-equipment_hydrogen-combustion,5.55556,5.55556,,0.0,1.0,prospective,mobile-equipment
+mobile-equipment_hydrogen-fuel-cell,3.07013,3.07013,,0.0,1.0,prospective,mobile-equipment
+mobile-equipment_spark-ignition,5.40541,5.40541,,0.0,1.0,conventional,mobile-equipment
+motor_induction-premium,1.06553,1.06553,1.06553,0.0,1.0,conventional,machine-drive
+motor_induction-standard,1.10375,1.10375,1.10375,0.0,1.0,conventional,machine-drive
+motor_premium-efficiency,1.05152,1.05152,1.05152,0.0,1.0,efficient variant,machine-drive
+motor_variable-speed,1.09649,1.09649,1.09649,0.0,1.0,efficient variant,machine-drive
+no-abatement_coal-mine-methane,0.0,,,0.0,,conventional,mining
+no-abatement_methane,0.0,,,0.0,,conventional,oil-and-gas
+no-abatement_n2o,0.0,,,0.0,,conventional,chemicals
+no-abatement_sf6,0.0,,,0.0,,conventional,non-ferrous-metals
+oven_electric,0.45,0.45,0.45,0.0,1.0,alternative,food-and-beverage
+oven_fuel-fired,0.877188,0.85117097,0.00316297,0.0260174,1.000000421802396,conventional,food-and-beverage
+oven_fuel-fired_efficiency-moderate,0.836976,0.81215198,0.00301798,0.0248247,1.0000008124486246,efficient variant,food-and-beverage
+paper-machine,2.35872,1.843591,0.718661,0.5151291,1.000000042395876,conventional,pulp-and-paper
+paper-machine_efficiency-moderate,2.29374,1.792802,0.698862,0.5009373,0.9999996948215577,efficient variant,pulp-and-paper
+paper-machine_efficiency-strong,1.9902,1.555556,0.606382,0.4346482,1.0000021103406693,efficient variant,pulp-and-paper
+paper-machine_waterless,8.16731,6.99095,1.64115,1.1763605,1.0000000612196671,prospective,pulp-and-paper
+paper-machine_with-dryer-section,7.59,7.59,2.34,0.0,1.0,reference,pulp-and-paper
+pellet-plant_induration,0.831554,0.6996696,0.0356706,0.13188449,1.000000108231095,conventional,iron-and-steel
+pellet-plant_induration_efficiency-moderate,0.76503,0.6436959999999999,0.032817,0.12133398,0.9999999738572343,efficient variant,iron-and-steel
+pellet-plant_plasma-electric,0.65,0.65,0.65,0.0,1.0,prospective,iron-and-steel
+pellet-plant_wood,3.6,3.349489,0.349489,0.2505104,0.9999998333333333,conventional,other-industry
+pickling-line_acid,0.2163,0.18481555000000002,0.00851555,0.03148442,0.9999998613037449,conventional,iron-and-steel
+pipeline_crude-oil,0.0,,,0.0,,conventional,oil-and-gas
+pipeline_hydrogen,0.02,0.02,0.02,0.0,1.0,conventional,hydrogen
+pipeline_natural-gas,0.0,,,0.0,,conventional,oil-and-gas
+preheater_ladle,0.022192,0.022192,,0.0,1.0,conventional,iron-and-steel
+press_high-pressure-processing,0.1,0.0328962,0.0328962,0.0671038,1.0,alternative,food-and-beverage
+press_hot-platen,1.3,1.3,,0.0,1.0,conventional,other-industry
+process-improvement_coal-mine-methane-drainage,0.7,0.7,0.7,0.0,1.0,alternative,mining
+process-improvement_hydrogen-blending,0.02,0.02,0.02,0.0,1.0,reference,hydrogen
+process-improvement_landfill-gas-recovery,0.06,0.06,0.06,0.0,1.0,conventional,biofuels
+process-improvement_log-thawing,0.05,0.05,,0.0,1.0,reference,pulp-and-paper
+process-improvement_magnesium-cover-gas,0.0,,,0.0,,alternative,non-ferrous-metals
+process-improvement_pfc-anode-effect-control,53.2,53.2,53.2,0.0,1.0,reference,non-ferrous-metals
+pulp-mill_kraft,14.6,14.59999,2.11919,0.0,0.9999993150684932,reference,pulp-and-paper
+pulper_chemi-thermomechanical,6.3,3.8951000000000002,3.3551,2.404904,1.000000634920635,alternative,pulp-and-paper
+pulper_fibreboard-refiner,4.23,3.9101609999999996,0.634161,0.319839,0.9999999999999998,conventional,other-industry
+pulper_groundwood,8.4636,4.9299,4.9299,3.5337120000000004,1.0000014178363819,conventional,pulp-and-paper
+pulper_recycled-fibre,1.99593,1.4423270000000001,0.772331,0.5535991,0.9999980460236583,conventional,pulp-and-paper
+pulper_refiner-low-energy,7.1,4.13562,4.13562,2.964378,0.9999997183098592,efficient variant,pulp-and-paper
+pulper_thermomechanical,8.9617,5.50165,4.82715,3.46005,1.0,conventional,pulp-and-paper
+pump_artificial-lift,0.17,0.17,0.17,0.0,1.0,conventional,oil-and-gas
+pump_electric-station,5e-05,5e-05,5e-05,0.0,1.0,conventional,oil-and-gas
+pump_electric-station_efficiency-moderate,4.6e-05,4.6e-05,4.6e-05,0.0,1.0,efficient variant,oil-and-gas
+pump_plunger-lift,0.01,0.01,0.01,0.0,1.0,efficient variant,oil-and-gas
+pump_system,2.5,2.5,2.5,0.0,1.0,conventional,machine-drive
+pump_system-low,5.0,5.0,5.0,0.0,1.0,conventional,machine-drive
+pump_system_efficiency-moderate,2.1739,2.1739,2.1739,0.0,1.0,efficient variant,machine-drive
+pump_system_efficiency-strong,1.53265,1.53265,1.53265,0.0,1.0,efficient variant,machine-drive
+radio-frequency-heater_food,0.25,0.25,0.25,0.0,1.0,alternative,food-and-beverage
+reactor_adipic-acid,18.4808,18.07293,0.05415,0.4078697,0.9999999837669366,conventional,chemicals
+reactor_alcohol-to-jet,0.129767,0.10519718,0.00243988,0.02456979,0.9999997688164173,prospective,biofuels
+reactor_alkylation,1.66834,1.5974293,0.0128693,0.07091111,1.0000002457532637,conventional,petroleum-refining
+reactor_ammonium-nitrate,0.264947,0.23994973,0.00331873,0.024997456,1.000000702027198,conventional,chemicals
+reactor_anthraquinone-autoxidation,14.1746,,,0.0,,conventional,chemicals
+reactor_biomass-flash-pyrolysis,31.4391,31.091891,0.046091,0.34716823,0.9999987032071529,prospective,chemicals
+reactor_catalytic-n2o,3.5,3.5,3.5,0.0,1.0,efficient variant,chemicals
+reactor_catalytic-reforming,1.49836,1.3571057,0.0256357,0.1412553,1.0000006673963535,conventional,petroleum-refining
+reactor_catalytic-reforming_electric-heating,2.69122,2.69122,1.33186,0.0,1.0,reference,petroleum-refining
+reactor_chemical-depolymerization,10.18,10.18,1.4,0.0,1.0,reference,chemicals
+reactor_co2-to-dme,1.5,1.5,1.5,0.0,1.0,reference,chemicals
+reactor_co2-to-ethanol,2.0,2.0,2.0,0.0,1.0,prospective,biofuels
+reactor_co2-to-fischer-tropsch,1.43166,1.43166,1.43166,0.0,1.0,prospective,biofuels
+reactor_co2-to-gasoline,0.085,0.0130566,0.0130566,0.07194337,0.9999996470588236,prospective,biofuels
+reactor_co2-to-higher-alcohols,0.05545,0.00851753,0.00851753,0.04693247,1.0,prospective,chemicals
+reactor_co2-to-methanol,38.833,38.833000000000006,37.06,0.0,1.0000000000000002,prospective,chemicals
+reactor_co2-to-ome1,0.05862,0.00687042,0.00687042,0.05174967,1.00000153531218,prospective,chemicals
+reactor_co2-to-ome3-5,0.118581,0.013898,0.013898,0.10468297,0.999999747008374,prospective,chemicals
+reactor_delayed-coking,0.767211,0.6483872,0.0215648,0.23764839999999998,1.1548786448578032,conventional,petroleum-refining
+reactor_ebullated-bed-hydrocracking,1.05,0.8225833,0.0225833,0.22741699999999998,1.0000002857142856,conventional,oil-and-gas
+reactor_ecf-bleaching,2.24426,1.908043,0.072003,0.3362132,0.999998306791548,conventional,pulp-and-paper
+reactor_ethanol-to-ethylene,0.875,0.875,,0.0,1.0,alternative,chemicals
+reactor_ethylene-oxidation,4.45662,3.5028550000000003,0.126625,0.9537652000000001,1.0000000448770594,conventional,chemicals
+reactor_ethylene-oxidation_ccs-concentrated,4.83774,3.883973,0.371175,0.9537652000000001,0.9999996279254363,prospective,chemicals
+reactor_fluid-catalytic-cracking,0.401077,0.28859001,0.0204147,0.11248720000000001,1.0000005235902334,conventional,petroleum-refining
+reactor_fluid-catalytic-cracking_ccs-diffuse,1.42369,1.3112083,0.123466,0.11248720000000001,1.0000038632005563,prospective,petroleum-refining
+reactor_fluid-catalytic-cracking_ccs-oxy-fuel,0.609365,0.4968781,0.180415,0.11248720000000001,1.0000004923157713,prospective,petroleum-refining
+reactor_fluid-coking,0.861794,0.24385649999999998,0.0613635,0.6179379,1.0000004641480447,conventional,oil-and-gas
+reactor_gas-to-liquids,0.892552,0.892552,,0.0,1.0,alternative,oil-and-gas
+reactor_haber-bosch-electrolytic,39.7,39.7,39.7,0.0,1.0,prospective,chemicals
+reactor_haber-bosch-loop,3.24,3.24,3.24,0.0,1.0,component,chemicals
+reactor_hydroprocessing,0.975087,0.8336452,0.0256695,0.4243245,1.2901102158063842,conventional,petroleum-refining
+reactor_hydroprocessing_electric-heating,3.69484,3.69484,2.54342,0.0,1.0,reference,petroleum-refining
+reactor_hydroprocessing_hydrogen-fuel,1.01248,1.0124792,0.0988152,0.0,0.9999992098609355,reference,petroleum-refining
+reactor_hydrothermal-liquefaction,0.216469,0.16377288999999998,0.00523289,0.052695809999999996,0.9999986141202665,prospective,biofuels
+reactor_hydrotreating-lipids,0.0540927,0.04595897,0.00080771,0.008133724,0.9999998890793028,conventional,biofuels
+reactor_integrated-upgrader,4.42929,4.42929,0.27172,0.0,1.0,reference,oil-and-gas
+reactor_isomerization,1.16024,1.1164308699999999,0.00795087,0.04381016,1.0000008877473625,conventional,petroleum-refining
+reactor_methane-pyrolysis,0.50218,0.50218,0.253897,0.0,1.0,prospective,hydrogen
+reactor_methanol-loop,2.448,2.448,0.36,0.0,1.0,component,chemicals
+reactor_methanol-to-olefins,7.29677,7.1712509,0.0166639,0.12551617,0.999999598452466,alternative,chemicals
+reactor_nitric-acid,0.17125,0.14264737,0.00379737,0.028602638,1.0000000467153285,conventional,chemicals
+reactor_oxygen-delignification,1.18956,1.0346796999999999,0.0331697,0.1548833,1.0000025219408857,alternative,pulp-and-paper
+reactor_partial-upgrading,0.316378,0.27518190000000003,0.0040909,0.04119584,0.9999991781982314,prospective,oil-and-gas
+reactor_plastics-pyrolysis,6.62744,6.62744,2.3,0.0,1.0,alternative,chemicals
+reactor_polymerization-extrusion,2.66431,2.48311,0.35166,0.18120229999999998,1.0000008632629085,conventional,chemicals
+reactor_polymerization-extrusion_efficiency-strong,2.40494,2.241376,0.317426,0.1635624,0.9999993347027368,efficient variant,chemicals
+reactor_propane-dehydrogenation,14.9574,14.024235000000001,0.124235,0.9357661,1.0001739005442123,alternative,chemicals
+reactor_pyrolysis-oil,0.19243,0.19242979999999998,0.0334368,0.0,0.9999989606610196,reference,biofuels
+reactor_silicothermic,150.0,150.0,30.0,0.0,1.0,conventional,non-ferrous-metals
+reactor_small-nuclear,1.05263,1.05263,,0.0,1.0,prospective,heat-supply
+reactor_small-nuclear-power,2.70398,2.70398,,0.0,1.0,prospective,power-generation
+reactor_steel-offgas-chemicals,6.24825,6.24825,,0.0,1.0,reference,iron-and-steel
+reactor_sulphuric-acid-metallurgical,0.32,0.0514166,0.0514166,0.2685834,1.0,conventional,non-ferrous-metals
+reactor_thermal-n2o-destruction,5.0,5.0,,0.0,1.0,alternative,chemicals
+reactor_torrefaction,3.8,3.465986,0.465986,0.3340147,1.0000001842105264,prospective,other-industry
+reactor_urea-synthesis,2.6176,2.2680123,0.0464123,0.34958757,0.9999999503361859,conventional,chemicals
+reciprocating-engine_chp,2.39984,2.39984,,0.0,1.0,conventional,heat-supply
+reciprocating-engine_diesel-field,2.65,2.65,,0.0,1.0,conventional,machine-drive
+reciprocating-engine_drive,3.27486,3.27486,,0.0,1.0,conventional,machine-drive
+reciprocating-engine_drive_efficiency-moderate,3.01287,3.01287,,0.0,1.0,efficient variant,machine-drive
+reciprocating-engine_dual-fuel,0.6,0.6,,0.0,1.0,alternative,oil-and-gas
+reciprocating-engine_gasoline-propane,3.5,3.5,,0.0,1.0,conventional,machine-drive
+refinery_alumina,9.91795,9.917954,0.686704,0.0,1.0000004033091516,reference,non-ferrous-metals
+refinery_conversion,2.8,2.8,,0.0,1.0,reference,petroleum-refining
+refinery_deep-conversion,2.89861,2.898604,0.237846,0.0,0.9999979300423306,reference,petroleum-refining
+refinery_hydroskimming,2.19934,2.1993336,0.0411566,0.0,0.9999970900361018,reference,petroleum-refining
+refinery_nickel-matte,24.12,24.119999999999997,12.6,0.0,0.9999999999999999,conventional,non-ferrous-metals
+refinery_sugar-beet,0.793213,0.7932133,0.0987483,0.0,1.0000003782086275,reference,food-and-beverage
+resistance-heater_hvac,1.0,1.0,1.0,0.0,1.0,conventional,space-conditioning
+rolling-mill_cold,0.5,0.404501,0.204501,0.09549857,0.99999914,conventional,iron-and-steel
+rolling-mill_cold_efficiency-moderate,0.46,0.372141,0.188141,0.08785877,0.9999995,efficient variant,iron-and-steel
+rolling-mill_continuous-casting,4.76099,4.760988,0.690488,0.0,0.9999995799193027,reference,non-ferrous-metals
+rolling-mill_hot,0.4458,0.373603,0.154603,0.07219706000000001,1.0000001345895022,conventional,iron-and-steel
+rolling-mill_hot_efficiency-moderate,0.437243,0.366432,0.151636,0.07081129,1.0000006632467529,efficient variant,iron-and-steel
+rolling-mill_ring,2.6,2.6,0.8,0.0,1.0,reference,non-ferrous-metals
+rolling-mill_thin-slab,0.4,0.320776,0.169651,0.07922393999999999,0.9999998499999999,alternative,iron-and-steel
+separator_aromatics-extraction,3.97656,3.94622401,0.00402701,0.030332359,0.9999990868992295,conventional,chemicals
+separator_aromatics-extraction_efficiency-moderate,2.51684,2.49763977,0.00254877,0.019197934,0.99999908774495,efficient variant,chemicals
+separator_biogas-upgrading,0.112028,0.11202799999999999,0.0173564,0.0,0.9999999999999999,component,biofuels
+separator_clarifier,0.0015,,,0.0,,conventional,pulp-and-paper
+separator_dry-stack-tailings,0.015,0.0109085,0.0109085,0.01227456,1.5455373333333333,alternative,oil-and-gas
+separator_gravity-magnetic,0.04,0.0290893,0.0290893,0.02182142,1.272768,conventional,mining
+separator_lignin-extraction,0.5,0.5,0.5,0.0,1.0,reference,pulp-and-paper
+separator_membrane-bioreactor,0.01296,0.00228594,0.00228594,0.010674053999999999,0.999999537037037,alternative,pulp-and-paper
+separator_naphthenic-froth-treatment,0.35,0.30451667,0.00451667,0.04548336,1.000000085714286,conventional,oil-and-gas
+separator_non-aqueous,0.9,0.5361333,0.0361333,0.3638672,1.0000005555555556,prospective,oil-and-gas
+separator_ore-sorting,0.0072,0.00523607,0.00523607,0.00392785,1.2727666666666666,alternative,mining
+separator_paraffinic-froth-treatment,0.6,0.50903334,0.00903334,0.09096663,0.9999999500000001,alternative,oil-and-gas
+separator_produced-water-recycling,0.01,0.01,0.01,0.0,1.0,alternative,oil-and-gas
+separator_reduced-emission-completion,0.3,0.3,,0.0,1.0,alternative,oil-and-gas
+separator_reverse-osmosis,0.01224,0.01224,0.01224,0.0,1.0,reference,mining
+separator_thickening-filtration,0.007893,0.00574004,0.00574004,0.006458865,1.5455346509565435,conventional,mining
+separator_warm-lime-softening,0.015,,,0.0,,conventional,oil-and-gas
+separator_warm-water-extraction,1.75,1.4316167,0.0316167,0.3183836,1.0000001714285713,conventional,oil-and-gas
+shaft-furnace_direct-reduction,10.8752,10.623944499999999,0.0679445,0.2512105,0.999995862145064,conventional,iron-and-steel
+shaft-furnace_direct-reduction_ccs-concentrated,11.1593,10.908055,0.250249,0.2512105,0.9999969084082335,alternative,iron-and-steel
+shaft-furnace_electrolytic-hydrogen,13.5779,13.57786,12.5,0.0,0.9999970540363384,reference,iron-and-steel
+shaft-furnace_hydrogen-direct-reduction,10.6265,9.192254,0.387904,1.4341946,0.9999951630358067,prospective,iron-and-steel
+sinter-plant,1.70634,1.6261914999999998,0.0216782,0.08015073,1.0000013068907718,conventional,iron-and-steel
+sinter-plant_efficiency-moderate,1.67435,1.595707,0.0212718,0.07864805999999999,1.0000030220682652,efficient variant,iron-and-steel
+sinter-plant_efficiency-strong,1.44236,1.3746061,0.0183245,0.06775091,0.9999979270085138,efficient variant,iron-and-steel
+smelting-vessel_bath-tuyere,0.25,0.0401692,0.0401692,0.2098308,1.0,conventional,non-ferrous-metals
+smelting-vessel_bottom-blowing,0.25,0.0401692,0.0401692,0.2098308,1.0,alternative,non-ferrous-metals
+smelting-vessel_flash,0.36,0.225109,0.025823,0.13489099999999998,1.0,conventional,non-ferrous-metals
+smelting-vessel_flash_efficiency-moderate,0.3312,0.2071002,0.0237572,0.1240998,1.0,efficient variant,non-ferrous-metals
+smelting-vessel_flash_efficiency-strong,0.27,0.1688322,0.0193672,0.10116776,0.9999998518518517,efficient variant,non-ferrous-metals
+smelting-vessel_low-shaft,17.0,16.99995,,0.0,0.9999970588235293,prospective,iron-and-steel
+smelting-vessel_smelting-reduction,13.6,13.4147068,0.0501068,0.18525928,0.9999975058823529,alternative,iron-and-steel
+smelting-vessel_smelting-reduction_ccs-concentrated,14.7912,14.605946999999999,0.814489,0.18525928,1.0000004245767753,prospective,iron-and-steel
+smelting-vessel_top-submerged-lance,1.0,0.7901692,0.0401692,0.2098308,1.0,conventional,non-ferrous-metals
+solar-collector,2.22222,2.22222,,0.0,1.0,alternative,heat-supply
+solar-concentrator_line-focus,1.8,1.8,,0.0,1.0,alternative,heat-supply
+solar-concentrator_point-focus,2.3,2.3,,0.0,1.0,prospective,heat-supply
+steam-cracker_catalytic-naphtha,10.5,,,0.0,,alternative,chemicals
+steam-cracker_electric,15.7226,15.722629999999999,12.7846,0.0,1.0000019080813605,prospective,chemicals
+steam-cracker_fired-tubular,12.8231,12.678678600000001,0.0191786,0.1444574,1.0000028074334602,conventional,chemicals
+steam-cracker_fired-tubular_ccs-diffuse,14.6814,14.536961,0.206441,0.1444574,1.0000012532864713,prospective,chemicals
+steam-cracker_fired-tubular_efficiency-moderate,10.5558,10.436887500000001,0.0157875,0.11891543,1.0000002775725194,efficient variant,chemicals
+steam-cracker_fired-tubular_hydrogen-fuel,15.622,15.0729751,0.0728851,0.5489869,0.9999975675329663,alternative,chemicals
+steam-reformer_ammonia,16.8564,16.414648200000002,0.0586482,0.44175180000000003,1.0,conventional,chemicals
+steam-reformer_ammonia_ccs-concentrated,18.0979,17.656159000000002,0.855288,0.44175180000000003,1.0000005967543197,alternative,chemicals
+steam-reformer_ammonia_efficiency-moderate,13.9599,13.5940704,0.0485704,0.36584313,1.0000009692046505,efficient variant,chemicals
+steam-reformer_ammonia_efficiency-strong,10.8314,10.5475856,0.0376856,0.28385604,1.0000038443783812,efficient variant,chemicals
+steam-reformer_methane,0.30511,0.302291582,0.000511582,0.008456619,1.0184792402739995,conventional,petroleum-refining
+steam-reformer_methane_ccs-concentrated,0.347302,0.3444836,0.0275849,0.008456619,1.0162343407178767,alternative,petroleum-refining
+steam-reformer_methane_ccs-diffuse,0.542661,0.5398419999999999,0.02445,0.008456619,1.0103888412839692,prospective,petroleum-refining
+steam-reformer_methane_efficiency-moderate,0.280701,0.278108654,0.000470654,0.002593354,1.000003591009651,efficient variant,petroleum-refining
+steam-reformer_methanol,12.409,12.0963115,0.0415115,0.31267482999999996,0.999998898380208,conventional,chemicals
+steam-turbine_back-pressure,1.47487,1.47487,,0.0,1.0,conventional,heat-supply
+steam-turbine_condensing,2.73403,2.73403,,0.0,1.0,conventional,power-generation
+steam-turbine_drive,1.54,1.54,,0.0,1.0,conventional,machine-drive
+steam-turbine_waste-heat,9.00901,,,0.0,,alternative,power-generation
+storage-cavern_hydrogen,0.03,0.03,0.03,0.0,1.0,reference,hydrogen
+thermal-storage_electric,1.05219,1.05219,1.05219,0.0,1.0,prospective,heat-supply
+thermal-storage_heat-charged,1.25,,,0.0,,alternative,heat-supply
+transesterification-unit_acid-catalyzed,0.0801839,0.07182124000000001,0.00083044,0.008362621,0.9999995136180705,alternative,biofuels
+transesterification-unit_alkali-catalyzed,0.057753,0.053924852,0.000380152,0.0038281640000000002,1.0000002770418854,conventional,biofuels
+transesterification-unit_heterogeneous-catalyst,0.0658836,0.0658836,,0.0,1.0,alternative,biofuels
+transesterification-unit_supercritical-methanol,0.213483,0.213483,,0.0,1.0,prospective,biofuels
+turboexpander_ngl-recovery,0.0585,0.0585,0.0585,0.0,1.0,conventional,oil-and-gas
+turboexpander_pressure-let-down,1.04167,1.04167,,0.0,1.0,efficient variant,power-generation
+ultraviolet-curer_infrared,0.3,0.3,0.3,0.0,1.0,alternative,other-industry
+valve_pressure-let-down,0.1,0.1,,0.0,1.0,conventional,oil-and-gas
+vapour-recompressor_evaporation,0.222642,0.22264199999999998,0.193842,0.0,0.9999999999999999,alternative,pulp-and-paper
+well_co2-storage,0.05,0.05,0.05,0.0,1.0,conventional,co2-capture
+well_cyclic-steam,8.1172,8.1172,,0.0,1.0,conventional,oil-and-gas
+well_disposal-injection,0.015,,,0.0,,conventional,oil-and-gas
+well_electromagnetic-heating,1.13896,1.13896,0.688106,0.0,1.0,prospective,oil-and-gas
+well_in-situ-oxy-combustion,5.98826,5.9882599999999995,0.34,0.0,0.9999999999999999,prospective,oil-and-gas
+well_sagd,7.0699,7.069896,0.256156,0.0,0.9999994342211347,conventional,oil-and-gas
+well_solvent-assisted,3.91478,3.91478,,0.0,1.0,prospective,oil-and-gas
+well_solvent-only,0.6,0.6,0.6,0.0,1.0,prospective,oil-and-gas

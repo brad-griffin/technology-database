@@ -18,7 +18,7 @@ def rd(p):
 
 # one record per archetype from output/archetype.csv, with the count of guessed cells on the
 # archetypes sheet from archetype-parameter.csv (the wide CSVs are gone, Brad 2026-11-06)
-from CIMS.data_processing.technology_database.pipeline.placement import placement  # noqa: E402
+from technology_database.pipeline.placement import placement  # noqa: E402
 wide = {r["archetype"]: dict(r, guesses=0) for r in rd(OUTPUT / "archetype.csv")}
 for r in rd(OUTPUT / "archetype-parameter.csv"):
     if r.get("grade") == "guess" and r["archetype"] in wide and placement(r["parameter"], r["target"]) == "main":
