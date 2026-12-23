@@ -301,7 +301,7 @@ The restructure of 2026-09-23 is recorded in the commit history from tag
 | 2026-09-23 | Examples map to archetypes in one file, `source-example.csv`. The rename chain (canon_tech, R1–R7, the design crosswalk, adopt.py) is retired. | current | this restructure |
 | 2026-09-23 | Each archetype has one `product-unit`. Examples in another unit are excluded with a reason, never converted through specific energy. | current | this restructure |
 | 2026-09-23 | Rationale lives in archived records; the current documents state rules only. | current | this restructure |
-| 2026-09-22 | `cims-hierarchy.csv` is the definitive list of CIMS services and end uses. | current | [HH] |
+| 2026-09-22 | `cims-hierarchy.csv` is the definitive list of CIMS services and end uses. | superseded 2026-12-22 (B2: the database's own `service-hierarchy.csv`) | [HH] |
 | 2026-09-22 | CIMS model-input technologies are not used to decide database technologies. They are parked for a later comparison stage. | current | `cims/comparison/README.md` |
 | 2026-09-22 | Database and model technologies are archetypes that provide end uses; sources give examples of them. The database summarises and does not keep every source detail. | current | this restructure |
 | 2026-09-22 | One row per archetype in the wide view. Supersedes one row per (technology, sector, end use). | current | this restructure |

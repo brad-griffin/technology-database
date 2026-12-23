@@ -39,7 +39,8 @@ All energy is on a higher heating value (HHV) basis, all costs are in 2025 Canad
 
 | File | Use it for |
 | - | - |
-| `cims-hierarchy.csv` | The CIMS hierarchy snapshot the build used. |
+| `cims-hierarchy.csv` | The service hierarchy the build used (`records/service-hierarchy.csv`; the output name changes with the data package). |
+| `archetype-service-unit.csv` | Node units per product unit for each archetype at a node that restates it (a number, a conversion factor, or process heat), with how it was found; absent pairs are 1. |
 | `cims_hierarchy_technology.csv` | The same, with each node repeated once per archetype serving it (blank where none does). |
 | `hierarchy-stamp.csv` | The snapshot's hash and the nodes added or removed since the last build. |
 

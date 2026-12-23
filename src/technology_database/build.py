@@ -12,7 +12,7 @@
                                                pooled numbers (default: every archetype)
 
 Stages (src/technology_database/docs/pipeline.md):
-  1. hierarchy   stamp records/cims-hierarchy.csv, report what changed, and hold
+  1. hierarchy   stamp records/service-hierarchy.csv, report what changed, and hold
                  every path in the records to it
   2. records     load the archetypes and vocabularies and hold them to the rules
   3. extract     read every extraction as reported (layer 1 -> facts)
@@ -466,6 +466,9 @@ def main(argv) -> int:
     from .pipeline import sector_cop
     app_rows = read(OUTPUT / "archetype-application.csv")
     print(f"  sector heat-pump COPs for the export to CIMS: {sector_cop.write_cops(psum, app_rows, OUTPUT)} rows")
+    # node units per product unit, for models that restate an archetype at a node (repo split 2026-12-22)
+    from .pipeline import service_unit
+    print(f"  node units per product unit: {service_unit.write_units(OUTPUT)} rows (archetype-service-unit.csv)")
     print("reports")
     srcs = sources.source_list(rec, L.examples, (L.facts, L.flows, L.cons))
     sources.citation_review(srcs)

@@ -1,6 +1,6 @@
 [project]
 name = "technology-database"
-version = "0.2.0"
+version = "0.2.1"
 description = "The industrial technology database: archetypes of the technologies that serve each industrial end use, summarised from published sources, and the build that makes them"
 readme = "README.md"
 requires-python = ">=3.11"

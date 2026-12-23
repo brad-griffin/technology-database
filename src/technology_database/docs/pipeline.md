@@ -22,7 +22,7 @@ gate a commit.
 
 | # | Stage | Module | What it does |
 | -: | - | - | - |
-| 1 | hierarchy | `pipeline/hierarchy.py` | Loads `records/cims-hierarchy.csv`, stamps it (`output/hierarchy-stamp.csv`), and lists the nodes added and removed since the last build against `output/cims-hierarchy.csv`, the copy the last build wrote. |
+| 1 | hierarchy | `pipeline/hierarchy.py` | Loads `records/service-hierarchy.csv`, stamps it (`output/hierarchy-stamp.csv`), and lists the nodes added and removed since the last build against `output/cims-hierarchy.csv`, the copy the last build wrote. |
 | 2 | records | `pipeline/records.py` | Loads the archetypes, service links, annotations and vocabularies, and checks each archetype key and path. |
 | 3 | extract | `pipeline/extract.py` | Reads every extraction as reported and keeps each source's own technology name. |
 | 4 | clean | `pipeline/facts.py` | Evaluates arithmetic-only formulas, spells each unit one way, writes fractions as %, links derived rows to their source rows, flags missing bases, and numbers records within each source. |
@@ -57,7 +57,7 @@ gate a commit.
 | `records/source-example.csv` | example | `example-id` = `<source-id>:<source-technology>[@<process>]` |
 | `records/family.csv` | display family | `family` |
 | `records/hierarchy-annotation.csv` | annotation group of hierarchy paths | `annotation` |
-| `records/cims-hierarchy.csv` | hierarchy node (the CIMS snapshot) | `branch` |
+| `records/service-hierarchy.csv` | hierarchy node (the database's service hierarchy) | `branch` |
 | `records/vocabulary/*.csv` | term: equipment, discriminator, modifier, carrier, the other lists, parameter, commodity | the term |
 | `records/reference/*.csv` | source priority, source citations, TRL scale map, unit conversions, currency references, conversion factors (with class and source-id), the heating-value streams per archetype and the sources' default basis (`source-heating-basis.csv`), the efficiency-bridge review, rows ruled out (`excluded-row.csv`), figures a source prints wrongly and their assumed corrections (`source-correction.csv`), capture energy on hosts (`ccs-host-energy.csv`) | |
 | `records/fill/fill-rule.csv` | fill rule: grade, method, scope, formula, rationale, status | `rule-id` |
@@ -136,7 +136,7 @@ add a row to `data/extracted/background-register.csv`, and keep its `_meta.csv` 
 3. A new equipment term is a modelling decision. Add it to `vocabulary/equipment.csv` deliberately.
 
 **Update the hierarchy.**
-1. Replace `records/cims-hierarchy.csv` and build.
+1. Edit `records/service-hierarchy.csv` and build.
 2. `mapping-review.md` lists the nodes added and removed.
 3. The build fails on any service link or annotation whose path has gone. Repoint those, then rebuild.
 

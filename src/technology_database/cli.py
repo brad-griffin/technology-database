@@ -4,6 +4,7 @@
     techdb check-manifest
     techdb check-names
     techdb register-source SPEC.json
+    techdb release --minimal [--allow-dirty]
 
 Each command runs the module that `python -m technology_database.<module>` runs,
 with the same arguments.
@@ -18,6 +19,7 @@ COMMANDS = {
     "check-manifest": "technology_database.extraction.check_manifest",
     "check-names": "technology_database.extraction.check_names",
     "register-source": "technology_database.extraction.register_source",
+    "release": "technology_database.package.release",
 }
 
 

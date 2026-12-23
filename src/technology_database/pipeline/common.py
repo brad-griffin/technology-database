@@ -22,7 +22,7 @@ VOCAB = RECORDS / "vocabulary"            # controlled vocabularies
 REFERENCE = RECORDS / "reference"         # conversion and ranking tables
 OUTPUT = paths.OUTPUT                     # everything the build writes
 DB = DATA                                 # paths in messages are shown relative to data/
-HIERARCHY = RECORDS / "cims-hierarchy.csv"
+HIERARCHY = RECORDS / "service-hierarchy.csv"   # the database's own service hierarchy (B2, 2026-12-22)
 
 def find_file(rel: str) -> Path | None:
     """A manifest path: under the extractions, then the source documents, then the

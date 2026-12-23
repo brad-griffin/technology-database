@@ -215,7 +215,7 @@ and unit values keep `_` as their separator: `2013_GBP`.
 ## 4. Services: the CIMS hierarchy
 
 **The hierarchy.**
-- `records/cims-hierarchy.csv` is the definitive list of services and end uses.
+- `records/service-hierarchy.csv` is the database's definitive list of services and end uses (B2, 2026-12-22). Each model maps its own nodes to it; CIMS keeps the mapping in its adapter.
 - Replace the file with the latest copy whenever it changes.
 - The build stamps the snapshot it used, reports the nodes added and removed since
   the last build, and fails on any record pointing at a path the snapshot lacks.
@@ -954,18 +954,6 @@ compilation cites it as an original.
 
 ## 10. The CIMS YAML layer
 
-| Database | CIMS YAML |
-| - | - |
-| `capex` (with `cost-basis`); on a host-with-capture variant its `host-plant` part, plus any `ccs-addon-extra.csv` cost | `fcc` |
-| `opex-fixed` (+ `opex-variable` x annual output); on a host-with-capture variant the `host-plant` parts | `fom`, `vom` |
-| a host-with-capture variant's CO2 to capture | `service-request` to the CCS node |
-| `lifetime` | `lifetime` |
-| `annual-output` | `output` |
-| `efficiency`, or input flows (on a host-with-capture variant, the host plant's, plus any `ccs-addon-extra.csv` energy) | `service-request`, one per carrier |
-| `feedstock-consumption` by carrier | `service-request`, one per carrier |
-| `records/reference/service-request.csv` (`output/archetype-service-request.csv`) | `service-request` to the named node, including zero and negative requests |
-| `emissions-*` | `emissions`, `emissions-biomass`, `emissions-removal` |
-| `trl` → rule above | `available` |
-| constraint shares | `market-share-new-max`, `market-share-new-min`, `market-share-total` |
-
-Field names for the YAML files are in `cims/service-technology-map/README.md`.
+How CIMS turns the release into its model files now lives with the adapter, in the CIMS
+repository: `src/CIMS/data_processing/docs/technology-database-adapter.md` (repo split,
+2026-12-22).
