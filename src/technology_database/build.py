@@ -1,17 +1,17 @@
 """Build the harmonized technology database. The one entry point.
 
-    python -m CIMS.data_processing.technology_database.build            everything
-    python -m CIMS.data_processing.technology_database.build --check    stop after the checks (no outputs)
-    python -m CIMS.data_processing.technology_database.build --record-keys
+    python -m technology_database.build            everything
+    python -m technology_database.build --check    stop after the checks (no outputs)
+    python -m technology_database.build --record-keys
                                                first add the key of every newly keyed record
                                                to records/reference/record-key.csv
-    python -m CIMS.data_processing.technology_database.build --quantified-only
-    python -m CIMS.data_processing.technology_database.build --save-extract PATH --check, then
+    python -m technology_database.build --quantified-only
+    python -m technology_database.build --save-extract PATH --check, then
         ... build --load-extract PATH   (two runs, for a slow shared folder)
                                                the wide view lists only archetypes with
                                                pooled numbers (default: every archetype)
 
-Stages (src/CIMS/data_processing/technology_database/docs/pipeline.md):
+Stages (src/technology_database/docs/pipeline.md):
   1. hierarchy   stamp records/cims-hierarchy.csv, report what changed, and hold
                  every path in the records to it
   2. records     load the archetypes and vocabularies and hold them to the rules
@@ -25,11 +25,11 @@ Stages (src/CIMS/data_processing/technology_database/docs/pipeline.md):
                  and not-applicable markers (records/fill/); the summaries before
                  the fill are also written, to output/unfilled/
   9. views       archetype, application, and the wide views (for the workbook only)
- 10. reports     source list, citation review, mapping review, data/processed/technology-database/vocabulary.md
+ 10. reports     source list, citation review, mapping review, data/processed/vocabulary.md
  11. workbook    the Excel workbook, last, from the outputs
 
-Reads data/extracted/technology-database/ and data/config/technology-database/. Writes data/processed/technology-database/
-and data/processed/technology-database/vocabulary.md, and appends new examples to records/source-example.csv.
+Reads data/extracted/ and data/config/. Writes data/processed/
+and data/processed/vocabulary.md, and appends new examples to records/source-example.csv.
 """
 from __future__ import annotations
 
@@ -472,7 +472,7 @@ def main(argv) -> int:
     reports.mapping_review(rec, hier, L, {"rows": len(hier.nodes), "sha": hier.digest, **stamp},
                            v, ex)
     reports.vocabulary_md(rec, hier, v)
-    print("  mapping-review.md, citation-review.md, data/processed/technology-database/vocabulary.md")
+    print("  mapping-review.md, citation-review.md, data/processed/vocabulary.md")
     print("workbook")
     fam = {f: r["label"] for f, r in rec.families.items()}
     W = v["wide"]

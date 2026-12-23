@@ -2,9 +2,9 @@
 tables, and add its loader line. Idempotent: existing rows for the source-id are
 replaced.
 
-    python src/CIMS/data_processing/technology_database/extraction/register_source.py spec.json      (run from anywhere)
+    python src/technology_database/extraction/register_source.py spec.json      (run from anywhere)
 
-spec.json: {"source_id", "folder" (the publisher folder, the same under data/extracted/technology-database/ and primary-sources/), "stem", "doc_ext",
+spec.json: {"source_id", "folder" (the publisher folder, the same under data/extracted/ and primary-sources/), "stem", "doc_ext",
             "original_name", "author", "institution", "title", "description",
             "year", "licence", "citation" (full), "doi", "url",
             "short_name", "breadth", "rank", "priority_note", "region",
