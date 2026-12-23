@@ -29,9 +29,8 @@ def f(x):
     except (TypeError, ValueError):
         return None
 
-# Build outputs live in a CIMS worktree (plan D6); take their paths
-# from the CIMS package, so they follow whichever CIMS this environment installs.
-from CIMS.data_processing.technology_database.pipeline.common import OUTPUT as _OUTPUT  # noqa: E402
+# Build outputs: the package's own output folder (technology_database/paths.py).
+from technology_database.pipeline.common import OUTPUT as _OUTPUT  # noqa: E402
 H = str(_OUTPUT)
 arch = {r['archetype']: r for r in csv.DictReader(open(os.path.join(H, 'archetype.csv'), encoding='utf-8-sig'))}
 par = collections.defaultdict(dict)

@@ -5,22 +5,22 @@ import csv
 import re
 from pathlib import Path
 
-from CIMS.data_processing.common import paths
+from .. import paths
 
 HERE = Path(__file__).resolve().parent
-PACKAGE = HERE.parent                     # src/technology_database (src/CIMS/data_processing/technology_database in CIMS)
+PACKAGE = HERE.parent                     # src/technology_database
 
 
-# The data layers come from common/paths.py, like every other stage (plan Phase 2,
-# step 10), so CIMS_DATA_ROOT now applies to the database build too.
-ROOT = paths.REPO_ROOT
-DATA = paths.DATA_ROOT
-RAW = paths.TECHDB_EXTRACTED                               # the extractions and the manifest (FRDR)
-PRIMARY = paths.PRIMARY_SOURCES / "technology-database"    # the source documents (local only, may be absent)
-RECORDS = paths.TECHDB_RECORDS                             # hand-edited records
+# The data layers come from technology_database/paths.py (TECHDB_DATA_ROOT and
+# TECHDB_EXTRACTED override them).
+ROOT = paths.ROOT
+DATA = paths.DATA
+RAW = paths.RAW                           # the extractions and the manifest (FRDR)
+PRIMARY = paths.PRIMARY                   # the source documents (local only, may be absent)
+RECORDS = paths.RECORDS                   # hand-edited records
 VOCAB = RECORDS / "vocabulary"            # controlled vocabularies
 REFERENCE = RECORDS / "reference"         # conversion and ranking tables
-OUTPUT = paths.TECHDB_OUTPUT                               # everything the build writes
+OUTPUT = paths.OUTPUT                     # everything the build writes
 DB = DATA                                 # paths in messages are shown relative to data/
 HIERARCHY = RECORDS / "cims-hierarchy.csv"
 

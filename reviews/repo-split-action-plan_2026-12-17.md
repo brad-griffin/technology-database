@@ -666,6 +666,7 @@ These rulings replace the recommendations in the table above where they differ. 
   - tech_data `src/technology_database/` holds only stale `__pycache__` folders.
   - tech_data `pyproject.toml` points at `../cims/techdb-into-cims`, while the README names `data-processing-calibration`.
   - `output/techdb-extract.pkl` (26 MB) sits among the outputs; keep it out of releases.
+  - `build --record-keys` writes `reference/record-key.csv` with CRLF line ends on Windows (seen 2026-12-22), unlike every other file the build writes; route it through `common.write` or `newline="\n"`.
   - `docs/outputs.md` omits five files the build writes: `archetype-sector-cop.csv`, `archetype-sector-size.csv`, `carbon-balance-check.csv`, `levelized-check.csv`, and `vocabulary.md`.
 - After each phase, add a dated note to the project (`claude/`) and update the summary.
 

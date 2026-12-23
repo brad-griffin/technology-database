@@ -27,7 +27,7 @@ import csv
 import sys
 from pathlib import Path
 
-from CIMS.data_processing.technology_database.extraction.paths import OUTPUT, PRIMARY, RAW, RECORDS, ROOT
+from technology_database.extraction.paths import OUTPUT, PRIMARY, RAW, RECORDS, ROOT
 
 SOURCES = RAW / "source-details_sources.csv"
 FILES = RAW / "source-details_files.csv"

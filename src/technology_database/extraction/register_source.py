@@ -16,7 +16,7 @@ import re
 import sys
 from pathlib import Path
 
-from CIMS.data_processing.technology_database.extraction.paths import RAW, RECORDS
+from technology_database.extraction.paths import RAW, RECORDS
 
 REF = RECORDS / "reference"
 EXTRACT = Path(__file__).resolve().parents[1] / "pipeline" / "extract.py"

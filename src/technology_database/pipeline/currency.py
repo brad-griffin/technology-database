@@ -32,30 +32,19 @@ import re
 from .common import OUTPUT, RAW, read, write
 
 # The currency tables are built at each build from the raw downloads in the deposit
-# (data/extracted/technology-database/currency/), with CIMS's deflator_exchange builder:
-# CIMS's own module inside CIMS, a copy of it (pipeline/deflator_exchange.py) in the
-# technology-database repo. Nothing comes from outside the repo and the deposit
-# (Brad 2026-11-06).
+# (RAW/currency/), with the shared deflator-exchange package (EMRG-SFU/deflator-exchange),
+# the same builder CIMS uses. Nothing comes from outside the repo and the deposit
+# (Brad 2026-11-06; package 2026-12-22).
 CURRENCY_RAW = RAW / "currency"
 CURRENCY = OUTPUT / "currency"
 
 
-def _builder():
-    try:
-        from ...source.deflator_exchange import deflator_exchange as dx   # in CIMS
-    except ImportError:
-        from . import deflator_exchange as dx                             # standalone copy
-    return dx
-
-
 def build_tables() -> None:
     """Write currency/currency_deflator.csv and currency_exchange.csv under the outputs,
-    as CIMS's builder writes them (the same rounding), from the deposit's raw files."""
-    dx = _builder()
-    dx._write(dx.build_deflator_table(raw_dir=CURRENCY_RAW), CURRENCY / "currency_deflator.csv",
-              f".{dx.DEFLATOR_DECIMALS}f")
-    dx._write(dx.build_exchange_table(raw_dir=CURRENCY_RAW), CURRENCY / "currency_exchange.csv",
-              f".{dx.EXCHANGE_SIG_DIGITS}g")
+    with the package's standard rounding, from the deposit's raw files."""
+    import deflator_exchange as dx
+    dx.write_table(dx.build_deflator_table(raw_dir=CURRENCY_RAW), CURRENCY / "currency_deflator.csv", "deflator")
+    dx.write_table(dx.build_exchange_table(raw_dir=CURRENCY_RAW), CURRENCY / "currency_exchange.csv", "exchange")
 
 TARGET_YEAR, TARGET_CUR = 2025, "CAD"
 TARGET = f"{TARGET_YEAR}_{TARGET_CUR}"
